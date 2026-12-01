@@ -279,11 +279,11 @@ msgstr ""
 msgid "Reboot recommended."
 msgstr "recommandé"
 
-#: YQPkgChangeLogView.cc:74 YQPkgFileListView.cc:62
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
 msgid "Information only available for installed packages."
 msgstr "Ces informations ne sont disponibles que pour les paquets installés."
 
-#: YQPkgChangeLogView.cc:116
+#: YQPkgChangeLogView.cc:175
 #, fuzzy, qt-format
 msgid "(%1 more; run \"%2\" to see the complete change log)"
 msgstr ""
@@ -501,11 +501,11 @@ msgstr "Description du paquet"
 msgid "&OK"
 msgstr "&Vu"
 
-#: YQPkgDescriptionView.cc:88
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Références :"
 
-#: YQPkgDescriptionView.cc:237
+#: YQPkgDescriptionView.cc:227
 msgid "This package contains: "
 msgstr "Ce paquet contient;: "
 

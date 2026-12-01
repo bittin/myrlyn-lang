@@ -285,11 +285,11 @@ msgstr "(さらに %1 件)"
 msgid "Reboot recommended."
 msgstr "再起動をお勧めします。"
 
-#: YQPkgChangeLogView.cc:74 YQPkgFileListView.cc:62
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
 msgid "Information only available for installed packages."
 msgstr "情報は、パッケージがインストール済みである場合にのみ表示されます。"
 
-#: YQPkgChangeLogView.cc:116
+#: YQPkgChangeLogView.cc:175
 #, qt-format
 msgid "(%1 more; run \"%2\" to see the complete change log)"
 msgstr ""
@@ -496,11 +496,11 @@ msgstr "パッケージの説明"
 msgid "&OK"
 msgstr "OK(&O)"
 
-#: YQPkgDescriptionView.cc:88
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "参照:"
 
-#: YQPkgDescriptionView.cc:237
+#: YQPkgDescriptionView.cc:227
 msgid "This package contains: "
 msgstr "このパッケージに含まれるもの: "
 

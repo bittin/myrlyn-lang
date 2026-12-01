@@ -285,11 +285,11 @@ msgstr "(%1 lisää)"
 msgid "Reboot recommended."
 msgstr "Suositellaan käynnistämään uudelleen."
 
-#: YQPkgChangeLogView.cc:74 YQPkgFileListView.cc:62
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
 msgid "Information only available for installed packages."
 msgstr "Tiedot ovat saatavilla vain asennetuista paketeista."
 
-#: YQPkgChangeLogView.cc:116
+#: YQPkgChangeLogView.cc:175
 #, qt-format
 msgid "(%1 more; run \"%2\" to see the complete change log)"
 msgstr "(%1 lisää; suorita komento ”%2” nähdäksesi täydellisen muutoslokin)"
@@ -496,11 +496,11 @@ msgstr "Paketin Kuvaus"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:88
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Viittaukset:"
 
-#: YQPkgDescriptionView.cc:237
+#: YQPkgDescriptionView.cc:227
 msgid "This package contains: "
 msgstr "Tämä paketti sisältää: "
 

@@ -286,11 +286,11 @@ msgstr "(%1 więcej)"
 msgid "Reboot recommended."
 msgstr "Zalecane ponowne uruchomienie."
 
-#: YQPkgChangeLogView.cc:74 YQPkgFileListView.cc:62
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
 msgid "Information only available for installed packages."
 msgstr "Informacje dostępne tylko dla zainstalowanych pakietów."
 
-#: YQPkgChangeLogView.cc:116
+#: YQPkgChangeLogView.cc:175
 #, qt-format
 msgid "(%1 more; run \"%2\" to see the complete change log)"
 msgstr "(dodatkowo: %1; Uruchom \"%2\", aby zobaczyć pełny dziennik zmian)"
@@ -499,11 +499,11 @@ msgstr "Opis pakietu"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:88
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Powiązania:"
 
-#: YQPkgDescriptionView.cc:237
+#: YQPkgDescriptionView.cc:227
 msgid "This package contains: "
 msgstr "Ten pakiet zawiera: "
 

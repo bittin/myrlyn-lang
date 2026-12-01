@@ -285,11 +285,11 @@ msgstr "(%1 mer)"
 msgid "Reboot recommended."
 msgstr "Omstart rekommenderas."
 
-#: YQPkgChangeLogView.cc:74 YQPkgFileListView.cc:62
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
 msgid "Information only available for installed packages."
 msgstr "Information är endast tillgänglig för installerade paket."
 
-#: YQPkgChangeLogView.cc:116
+#: YQPkgChangeLogView.cc:175
 #, qt-format
 msgid "(%1 more; run \"%2\" to see the complete change log)"
 msgstr "(%1 mer; kör \"%2\" för att se hela ändringsloggen)"
@@ -495,11 +495,11 @@ msgstr "Paketbeskrivning"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:88
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Referenser:"
 
-#: YQPkgDescriptionView.cc:237
+#: YQPkgDescriptionView.cc:227
 msgid "This package contains: "
 msgstr "Detta paket innehåller: "
 

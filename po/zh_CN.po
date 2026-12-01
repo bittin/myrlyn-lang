@@ -273,11 +273,11 @@ msgstr ""
 msgid "Reboot recommended."
 msgstr "推荐"
 
-#: YQPkgChangeLogView.cc:74 YQPkgFileListView.cc:62
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
 msgid "Information only available for installed packages."
 msgstr "信息仅适用于已安装的软件包。"
 
-#: YQPkgChangeLogView.cc:116
+#: YQPkgChangeLogView.cc:175
 #, fuzzy, qt-format
 msgid "(%1 more; run \"%2\" to see the complete change log)"
 msgstr "（%1 个更改条目未显示。运行“%2”可查看完整的变更历史。）"
@@ -487,11 +487,11 @@ msgstr "软件包描述"
 msgid "&OK"
 msgstr "确定(&O)"
 
-#: YQPkgDescriptionView.cc:88
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "引用:"
 
-#: YQPkgDescriptionView.cc:237
+#: YQPkgDescriptionView.cc:227
 msgid "This package contains: "
 msgstr "软件包内容: "
 
