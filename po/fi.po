@@ -285,11 +285,11 @@ msgstr "(%1 lisää)"
 msgid "Reboot recommended."
 msgstr "Suositellaan käynnistämään uudelleen."
 
-#: YQPkgChangeLogView.cc:74 YQPkgFileListView.cc:62
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
 msgid "Information only available for installed packages."
 msgstr "Tiedot ovat saatavilla vain asennetuista paketeista."
 
-#: YQPkgChangeLogView.cc:116
+#: YQPkgChangeLogView.cc:175
 #, qt-format
 msgid "(%1 more; run \"%2\" to see the complete change log)"
 msgstr "(%1 lisää; suorita komento ”%2” nähdäksesi täydellisen muutoslokin)"
@@ -394,7 +394,7 @@ msgstr ""
 "hakemistoon <br><tt>%1</tt></p>"
 
 #: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1299 YQPkgSelector.cc:1351
-#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:627
+#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "&Jatka"
 
@@ -496,11 +496,11 @@ msgstr "Paketin Kuvaus"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:88
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Viittaukset:"
 
-#: YQPkgDescriptionView.cc:237
+#: YQPkgDescriptionView.cc:227
 msgid "This package contains: "
 msgstr "Tämä paketti sisältää: "
 
@@ -566,7 +566,7 @@ msgstr "Saatavilla oleva Versio"
 msgid "Inst. Ver."
 msgstr "Asennettu Versio"
 
-#: YQPkgList.cc:67 YQPkgProductList.cc:37 YQPkgVersionsView.cc:241
+#: YQPkgList.cc:67 YQPkgProductList.cc:37 YQPkgVersionsView.cc:268
 #: zypp-history-browser.ui:162
 msgid "Version"
 msgstr "Versio"
@@ -729,7 +729,7 @@ msgstr "Riippuvuudet"
 msgid "Product"
 msgstr "Tuote"
 
-#: YQPkgProductList.cc:38 YQPkgVersionsView.cc:244
+#: YQPkgProductList.cc:38 YQPkgVersionsView.cc:271
 msgid "Vendor"
 msgstr "Valmistaja"
 
@@ -1203,23 +1203,23 @@ msgstr "Lähdepaketti:"
 msgid "Authors:"
 msgstr "Tekijät:"
 
-#: YQPkgVersionsView.cc:242
+#: YQPkgVersionsView.cc:269
 msgid "Architecture"
 msgstr "Arkkitehtuuri"
 
-#: YQPkgVersionsView.cc:243
+#: YQPkgVersionsView.cc:270
 msgid "Repository"
 msgstr "Asennuslähde"
 
-#: YQPkgVersionsView.cc:289 YQPkgVersionsView.cc:744
+#: YQPkgVersionsView.cc:316 YQPkgVersionsView.cc:771
 msgid "[RETRACTED]"
 msgstr "[TAKAISINVEDETTY]"
 
-#: YQPkgVersionsView.cc:412
+#: YQPkgVersionsView.cc:439
 msgid "(installed)"
 msgstr "(asennettu)"
 
-#: YQPkgVersionsView.cc:599
+#: YQPkgVersionsView.cc:626
 msgid ""
 "You are trying to install multiversion-capable\n"
 "and non-multiversion-capable versions of this\n"
@@ -1228,7 +1228,7 @@ msgstr ""
 "Yrität asentaa yhtä aikaa moniversiokykyistä\n"
 "ja ei-moniversiokykyistä versiota tästä paketista."
 
-#: YQPkgVersionsView.cc:607
+#: YQPkgVersionsView.cc:634
 msgid ""
 "This version is multiversion-capable.\n"
 "\n"
@@ -1242,7 +1242,7 @@ msgstr ""
 "versio napsauttamalla \"Jatka\" tai poista tämä ja pidä\n"
 "ei-moniversiokykyinen versio napsauttamalla \"Peru\"."
 
-#: YQPkgVersionsView.cc:616
+#: YQPkgVersionsView.cc:643
 msgid ""
 "This version is not multiversion-capable.\n"
 "\n"
@@ -1256,7 +1256,7 @@ msgstr ""
 "versio napsauttamalla \"Jatka\" tai poista tämä ja pidä\n"
 "useampiversiokykyinen versio napsauttamalla \"Peru\"."
 
-#: YQPkgVersionsView.cc:625
+#: YQPkgVersionsView.cc:652
 msgid "Incompatible Package Versions"
 msgstr "Yhteensopimattomat Paketin Versiot"
 
