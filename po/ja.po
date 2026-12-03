@@ -395,7 +395,7 @@ msgstr ""
 "す。このログはディレクトリ <br><tt>%1</tt> に保存されます。</p>"
 
 #: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1299 YQPkgSelector.cc:1351
-#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:627
+#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "続行(&O)"
 
@@ -566,7 +566,7 @@ msgstr "利用可能バージョン"
 msgid "Inst. Ver."
 msgstr "インストール済みバージョン"
 
-#: YQPkgList.cc:67 YQPkgProductList.cc:37 YQPkgVersionsView.cc:241
+#: YQPkgList.cc:67 YQPkgProductList.cc:37 YQPkgVersionsView.cc:268
 #: zypp-history-browser.ui:162
 msgid "Version"
 msgstr "バージョン"
@@ -729,7 +729,7 @@ msgstr "依存関係"
 msgid "Product"
 msgstr "製品"
 
-#: YQPkgProductList.cc:38 YQPkgVersionsView.cc:244
+#: YQPkgProductList.cc:38 YQPkgVersionsView.cc:271
 msgid "Vendor"
 msgstr "製造元"
 
@@ -1205,23 +1205,23 @@ msgstr "ソースパッケージ:"
 msgid "Authors:"
 msgstr "著者:"
 
-#: YQPkgVersionsView.cc:242
+#: YQPkgVersionsView.cc:269
 msgid "Architecture"
 msgstr "アーキテクチャ"
 
-#: YQPkgVersionsView.cc:243
+#: YQPkgVersionsView.cc:270
 msgid "Repository"
 msgstr "リポジトリ"
 
-#: YQPkgVersionsView.cc:289 YQPkgVersionsView.cc:744
+#: YQPkgVersionsView.cc:316 YQPkgVersionsView.cc:771
 msgid "[RETRACTED]"
 msgstr "[撤回済み]"
 
-#: YQPkgVersionsView.cc:412
+#: YQPkgVersionsView.cc:439
 msgid "(installed)"
 msgstr "(インストール済み)"
 
-#: YQPkgVersionsView.cc:599
+#: YQPkgVersionsView.cc:626
 msgid ""
 "You are trying to install multiversion-capable\n"
 "and non-multiversion-capable versions of this\n"
@@ -1231,7 +1231,7 @@ msgstr ""
 "対応していないパッケージの両方を、\n"
 "同時にインストールしようとしています。"
 
-#: YQPkgVersionsView.cc:607
+#: YQPkgVersionsView.cc:634
 msgid ""
 "This version is multiversion-capable.\n"
 "\n"
@@ -1246,7 +1246,7 @@ msgstr ""
 "このバージョンの選択を外すには、 \"キャンセル\" を押して他のものを選択してく"
 "ださい。"
 
-#: YQPkgVersionsView.cc:616
+#: YQPkgVersionsView.cc:643
 msgid ""
 "This version is not multiversion-capable.\n"
 "\n"
@@ -1261,7 +1261,7 @@ msgstr ""
 "このバージョンの選択を外すには、 \"キャンセル\" を押して他のものを選択してく"
 "ださい。"
 
-#: YQPkgVersionsView.cc:625
+#: YQPkgVersionsView.cc:652
 msgid "Incompatible Package Versions"
 msgstr "互換性のないパッケージバージョン"
 

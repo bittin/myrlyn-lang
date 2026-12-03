@@ -368,7 +368,7 @@ msgid ""
 msgstr ""
 
 #: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1299 YQPkgSelector.cc:1351
-#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:627
+#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr ""
 
@@ -537,7 +537,7 @@ msgstr ""
 msgid "Inst. Ver."
 msgstr ""
 
-#: YQPkgList.cc:67 YQPkgProductList.cc:37 YQPkgVersionsView.cc:241
+#: YQPkgList.cc:67 YQPkgProductList.cc:37 YQPkgVersionsView.cc:268
 #: zypp-history-browser.ui:162
 msgid "Version"
 msgstr ""
@@ -700,7 +700,7 @@ msgstr ""
 msgid "Product"
 msgstr ""
 
-#: YQPkgProductList.cc:38 YQPkgVersionsView.cc:244
+#: YQPkgProductList.cc:38 YQPkgVersionsView.cc:271
 msgid "Vendor"
 msgstr ""
 
@@ -1149,30 +1149,30 @@ msgstr ""
 msgid "Authors:"
 msgstr ""
 
-#: YQPkgVersionsView.cc:242
+#: YQPkgVersionsView.cc:269
 msgid "Architecture"
 msgstr ""
 
-#: YQPkgVersionsView.cc:243
+#: YQPkgVersionsView.cc:270
 msgid "Repository"
 msgstr ""
 
-#: YQPkgVersionsView.cc:289 YQPkgVersionsView.cc:744
+#: YQPkgVersionsView.cc:316 YQPkgVersionsView.cc:771
 msgid "[RETRACTED]"
 msgstr ""
 
-#: YQPkgVersionsView.cc:412
+#: YQPkgVersionsView.cc:439
 msgid "(installed)"
 msgstr ""
 
-#: YQPkgVersionsView.cc:599
+#: YQPkgVersionsView.cc:626
 msgid ""
 "You are trying to install multiversion-capable\n"
 "and non-multiversion-capable versions of this\n"
 "package at the same time."
 msgstr ""
 
-#: YQPkgVersionsView.cc:607
+#: YQPkgVersionsView.cc:634
 msgid ""
 "This version is multiversion-capable.\n"
 "\n"
@@ -1181,7 +1181,7 @@ msgid ""
 "\"Cancel\" to unselect this version and keep the other one."
 msgstr ""
 
-#: YQPkgVersionsView.cc:616
+#: YQPkgVersionsView.cc:643
 msgid ""
 "This version is not multiversion-capable.\n"
 "\n"
@@ -1190,7 +1190,7 @@ msgid ""
 "\"Cancel\" to unselect this version and keep the other ones."
 msgstr ""
 
-#: YQPkgVersionsView.cc:625
+#: YQPkgVersionsView.cc:652
 msgid "Incompatible Package Versions"
 msgstr ""
 
