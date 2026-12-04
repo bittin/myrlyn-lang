@@ -285,7 +285,7 @@ msgstr "(さらに %1 件)"
 msgid "Reboot recommended."
 msgstr "再起動をお勧めします。"
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "情報は、パッケージがインストール済みである場合にのみ表示されます。"
 
@@ -496,11 +496,11 @@ msgstr "パッケージの説明"
 msgid "&OK"
 msgstr "OK(&O)"
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr "参照:"
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr "このパッケージに含まれるもの: "
 
@@ -516,10 +516,14 @@ msgstr "<b>警告: </b> ディスク容量を使い切りました！"
 msgid "Disk Space Warning"
 msgstr "ディスク容量の警告"
 
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
 msgstr "合計 %1 個のファイル"
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
+msgstr ""
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"

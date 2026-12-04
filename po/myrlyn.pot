@@ -262,7 +262,7 @@ msgstr ""
 msgid "Reboot recommended."
 msgstr ""
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr ""
 
@@ -467,11 +467,11 @@ msgstr ""
 msgid "&OK"
 msgstr ""
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr ""
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr ""
 
@@ -487,9 +487,13 @@ msgstr ""
 msgid "Disk Space Warning"
 msgstr ""
 
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
+msgstr ""
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
 msgstr ""
 
 #: YQPkgFilterTab.cc:124

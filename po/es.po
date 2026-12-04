@@ -307,7 +307,7 @@ msgstr "(%1 más)"
 msgid "Reboot recommended."
 msgstr "Reinicio recomendado."
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "Información disponible sólo para paquetes instalados."
 
@@ -521,11 +521,11 @@ msgstr "Descripción del paquete"
 msgid "&OK"
 msgstr "&Aceptar"
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr "Referencias:"
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr "Este paquete contiene: "
 
@@ -541,10 +541,14 @@ msgstr "<b>Advertencia:</b> ¡el espacio en disco se está agotando!"
 msgid "Disk Space Warning"
 msgstr "Advertencia de espacio en disco"
 
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
 msgstr "%1 archivos en total"
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
+msgstr ""
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"

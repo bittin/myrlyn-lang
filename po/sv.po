@@ -285,7 +285,7 @@ msgstr "(%1 mer)"
 msgid "Reboot recommended."
 msgstr "Omstart rekommenderas."
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "Information är endast tillgänglig för installerade paket."
 
@@ -495,11 +495,11 @@ msgstr "Paketbeskrivning"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr "Referenser:"
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr "Detta paket innehåller: "
 
@@ -515,10 +515,14 @@ msgstr "<b>Varning:</b> Diskutrymmet börjar ta slut!"
 msgid "Disk Space Warning"
 msgstr "Varning för diskutrymme"
 
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
 msgstr "%1 filer totalt"
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
+msgstr ""
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"
