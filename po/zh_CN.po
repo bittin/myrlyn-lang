@@ -273,7 +273,7 @@ msgstr ""
 msgid "Reboot recommended."
 msgstr "推荐"
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "信息仅适用于已安装的软件包。"
 
@@ -487,11 +487,11 @@ msgstr "软件包描述"
 msgid "&OK"
 msgstr "确定(&O)"
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr "引用:"
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr "软件包内容: "
 
@@ -507,10 +507,14 @@ msgstr "<b>警告:</b> 磁盘空间即将不足!"
 msgid "Disk Space Warning"
 msgstr "磁盘空间警告"
 
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
 msgstr "共 %1 个文件"
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
+msgstr ""
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"

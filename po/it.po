@@ -281,7 +281,7 @@ msgstr ""
 msgid "Reboot recommended."
 msgstr "consigliato"
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "Informazioni disponibili solo per i pacchetti installati."
 
@@ -512,11 +512,11 @@ msgstr "Descrizione pacchetto"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr "Riferimenti:"
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr "Questo pacchetto contiene: "
 
@@ -534,10 +534,14 @@ msgstr "Avviso riguardo allo spazio sul disco"
 
 # #-#-#-#-#  qt-pkg.it.po (qt-pkg)  #-#-#-#-#
 # TLABEL modules/inst_custom_part.ycp:1834
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
 msgstr "%1 file in totale"
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
+msgstr ""
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"

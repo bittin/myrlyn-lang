@@ -285,7 +285,7 @@ msgstr "(%1 lisää)"
 msgid "Reboot recommended."
 msgstr "Suositellaan käynnistämään uudelleen."
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "Tiedot ovat saatavilla vain asennetuista paketeista."
 
@@ -496,11 +496,11 @@ msgstr "Paketin Kuvaus"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr "Viittaukset:"
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr "Tämä paketti sisältää: "
 
@@ -516,10 +516,14 @@ msgstr "<b>Varoitus:</b> Levytila on loppumassa!"
 msgid "Disk Space Warning"
 msgstr "Levytilan Varoitus"
 
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
 msgstr "%1 tiedostoa yhteensä"
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
+msgstr ""
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"

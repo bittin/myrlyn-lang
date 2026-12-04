@@ -285,7 +285,7 @@ msgstr "(nog %1)"
 msgid "Reboot recommended."
 msgstr "Opnieuw starten aanbevolen."
 
-#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:63
+#: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "Informatie alleen voor geïnstalleerde pakketten."
 
@@ -497,11 +497,11 @@ msgstr "Packetbeschrijving"
 msgid "&OK"
 msgstr "&Oké"
 
-#: YQPkgDescriptionView.cc:82
+#: YQPkgDescriptionView.cc:81
 msgid "References:"
 msgstr "Verwijst naar:"
 
-#: YQPkgDescriptionView.cc:227
+#: YQPkgDescriptionView.cc:203
 msgid "This package contains: "
 msgstr "Dit pakket bevat: "
 
@@ -517,10 +517,14 @@ msgstr "<b>Waarschuwing:</b> Schijfruimte raakt op!"
 msgid "Disk Space Warning"
 msgstr "Waarschuwing over schijfruimte"
 
-#: YQPkgFileListView.cc:98
+#: YQPkgFileListView.cc:119
 #, qt-format
 msgid "%1 files total"
 msgstr "Totaal %1 bestanden"
+
+#: YQPkgFileListView.cc:179
+msgid "Open package in QDirStat"
+msgstr ""
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"
