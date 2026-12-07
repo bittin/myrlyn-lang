@@ -682,11 +682,11 @@ msgstr "Actualizar incondicionalmente"
 msgid "Update if newer version available"
 msgstr "Actualizar si hay una nueva versión disponible"
 
-#: YQPkgObjList.cc:1283
+#: YQPkgObjList.cc:1291
 msgid "(by a software selection)"
 msgstr "(por una selección de software)"
 
-#: YQPkgObjList.cc:1285
+#: YQPkgObjList.cc:1293
 msgid "(by dependencies)"
 msgstr "(por dependencias)"
 

@@ -648,11 +648,11 @@ msgstr "立即更新"
 msgid "Update if newer version available"
 msgstr "在新版本时更新"
 
-#: YQPkgObjList.cc:1283
+#: YQPkgObjList.cc:1291
 msgid "(by a software selection)"
 msgstr "(由软件选择)"
 
-#: YQPkgObjList.cc:1285
+#: YQPkgObjList.cc:1293
 msgid "(by dependencies)"
 msgstr "(由依赖决定)"
 
