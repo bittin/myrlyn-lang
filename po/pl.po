@@ -660,11 +660,11 @@ msgstr "Aktualizuj bezwarunkowo"
 msgid "Update if newer version available"
 msgstr "Aktualizuj, jeśli jest dostępna nowsza wersja"
 
-#: YQPkgObjList.cc:1283
+#: YQPkgObjList.cc:1291
 msgid "(by a software selection)"
 msgstr "(poprzez wybór)"
 
-#: YQPkgObjList.cc:1285
+#: YQPkgObjList.cc:1293
 msgid "(by dependencies)"
 msgstr "(poprzez zależności)"
 

@@ -662,11 +662,11 @@ msgstr "Forcer l'actualisation"
 msgid "Update if newer version available"
 msgstr "Actualiser si une nouvelle version est disponible"
 
-#: YQPkgObjList.cc:1283
+#: YQPkgObjList.cc:1291
 msgid "(by a software selection)"
 msgstr "(par le biais d'une sélection de logiciels)"
 
-#: YQPkgObjList.cc:1285
+#: YQPkgObjList.cc:1293
 msgid "(by dependencies)"
 msgstr "(par dépendances)"
 

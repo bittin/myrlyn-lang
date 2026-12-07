@@ -656,11 +656,11 @@ msgstr "Uppdatera villkorslöst"
 msgid "Update if newer version available"
 msgstr "Uppdatera om en nyare version finns tillgänglig"
 
-#: YQPkgObjList.cc:1283
+#: YQPkgObjList.cc:1291
 msgid "(by a software selection)"
 msgstr "(genom ett programval)"
 
-#: YQPkgObjList.cc:1285
+#: YQPkgObjList.cc:1293
 msgid "(by dependencies)"
 msgstr "(efter beroenden)"
 
