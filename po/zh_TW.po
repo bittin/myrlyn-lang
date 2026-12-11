@@ -78,6 +78,23 @@ msgstr ""
 msgid "Warning"
 msgstr "警告"
 
+#: PkgCategory.cc:222
+msgid "Lib"
+msgstr ""
+
+#: PkgCategory.cc:231
+msgid "GUI App"
+msgstr ""
+
+#: PkgCategory.cc:233
+#, fuzzy
+msgid "Desktop App"
+msgstr "KDE 桌面"
+
+#: PkgCategory.cc:236
+msgid "App"
+msgstr ""
+
 #: PkgCommitPage.cc:145 pkg-commit-page.ui:113
 msgid "To Do"
 msgstr "待辦事項"
@@ -90,37 +107,37 @@ msgstr "下載"
 msgid "Done"
 msgstr "完成"
 
-#: PkgCommitPage.cc:292 pkg-commit-page.ui:61
+#: PkgCommitPage.cc:298 pkg-commit-page.ui:61
 msgid "Hide &Details"
 msgstr "隱藏詳細資訊(&D)"
 
-#: PkgCommitPage.cc:292
+#: PkgCommitPage.cc:298
 msgid "Show &Details"
 msgstr "顯示詳細資訊(&D)"
 
-#: PkgCommitPage.cc:337
+#: PkgCommitPage.cc:343
 msgid "Really cancel the current package actions?"
 msgstr "您確定要取消目前的套件動作？"
 
-#: PkgCommitPage.cc:538
+#: PkgCommitPage.cc:544
 msgid "Checking File Conflicts..."
 msgstr "正在檢查檔案衝突..."
 
-#: PkgCommitPage.cc:707
+#: PkgCommitPage.cc:713
 #, qt-format
 msgid "Error downloading package %1"
 msgstr "下載套件 %1 時發生錯誤"
 
-#: PkgCommitPage.cc:755 PkgCommitPage.cc:784
+#: PkgCommitPage.cc:761 PkgCommitPage.cc:790
 #, qt-format
 msgid "Error installing package %1"
 msgstr "安裝套件 %1 時發生錯誤"
 
-#: PkgCommitPage.cc:972
+#: PkgCommitPage.cc:978
 msgid "[Post-transaction scripts]"
 msgstr "[處理事項後命令稿]"
 
-#: PkgCommitPage.cc:1122
+#: PkgCommitPage.cc:1128
 msgid "File Conflict"
 msgstr "檔案衝突"
 
@@ -433,52 +450,52 @@ msgstr "衝突解決："
 msgid "<a href='/'>%1 more...</a>"
 msgstr "<a href='/'>%1 更多...</a>"
 
-#: YQPkgDependenciesView.cc:81 YQPkgDependenciesView.cc:111
-#: YQPkgTechnicalDetailsView.cc:128 YQPkgTechnicalDetailsView.cc:174
+#: YQPkgDependenciesView.cc:82 YQPkgDependenciesView.cc:112
+#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
 msgid "Version:"
 msgstr "版本："
 
-#: YQPkgDependenciesView.cc:83 YQPkgDependenciesView.cc:113
+#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
 msgid "Provides:"
 msgstr "提供："
 
-#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
+#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
 msgid "Prerequires:"
 msgstr "先決條件︰"
 
-#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
+#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
 msgid "Requires:"
 msgstr "需要︰"
 
-#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
+#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
 msgid "Conflicts:"
 msgstr "衝突："
 
-#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
+#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
 msgid "Obsoletes:"
 msgstr "過時︰"
 
-#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
+#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
 msgid "Recommends:"
 msgstr "推薦："
 
-#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
+#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
 msgid "Suggests:"
 msgstr "建議︰"
 
-#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
+#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
 msgid "Enhances:"
 msgstr "增強："
 
-#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
+#: YQPkgDependenciesView.cc:92 YQPkgDependenciesView.cc:122
 msgid "Supplements:"
 msgstr "補充︰"
 
-#: YQPkgDependenciesView.cc:104 YQPkgTechnicalDetailsView.cc:167
+#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
 msgid "<b>Alternate Version</b>"
 msgstr "<b>替換版本</b>"
 
-#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
+#: YQPkgDependenciesView.cc:106 YQPkgTechnicalDetailsView.cc:169
 msgid "<b>Installed Version</b>"
 msgstr "<b>安裝的版本</b>"
 
@@ -494,11 +511,11 @@ msgstr "套件描述"
 msgid "&OK"
 msgstr "確定(&O)"
 
-#: YQPkgDescriptionView.cc:81
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "參考："
 
-#: YQPkgDescriptionView.cc:203
+#: YQPkgDescriptionView.cc:204
 msgid "This package contains: "
 msgstr "此套件包含： "
 
@@ -1148,56 +1165,56 @@ msgstr "產品： "
 msgid "Repositories:"
 msgstr "軟體庫："
 
-#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
+#: YQPkgTechnicalDetailsView.cc:130 YQPkgTechnicalDetailsView.cc:176
 msgid "Build Time:"
 msgstr "建立時間："
 
-#: YQPkgTechnicalDetailsView.cc:133 YQPkgTechnicalDetailsView.cc:176
+#: YQPkgTechnicalDetailsView.cc:134 YQPkgTechnicalDetailsView.cc:177
 msgid "Install Time:"
 msgstr "安裝時間："
 
-#: YQPkgTechnicalDetailsView.cc:138 YQPkgTechnicalDetailsView.cc:182
+#: YQPkgTechnicalDetailsView.cc:139 YQPkgTechnicalDetailsView.cc:183
 msgid "RPM Group:"
 msgstr "RPM 群組："
 
-#: YQPkgTechnicalDetailsView.cc:140 YQPkgTechnicalDetailsView.cc:184
+#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
 msgid "License:"
 msgstr "授權："
 
-#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
+#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
 msgid "Installed Size:"
 msgstr "安裝的大小："
 
-#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
+#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
 msgid "Download Size:"
 msgstr "下載大小："
 
-#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
+#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
 msgid "Distribution:"
 msgstr "配送："
 
-#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
+#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
 msgid "Vendor:"
 msgstr "廠商："
 
-#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
+#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
 msgid "Packager:"
 msgstr "製作套件者："
 
-#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
+#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
 msgid "Architecture:"
 msgstr "架構："
 
-#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
+#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
 #: repo-config.ui:128
 msgid "URL:"
 msgstr "URL："
 
-#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
+#: YQPkgTechnicalDetailsView.cc:149 YQPkgTechnicalDetailsView.cc:193
 msgid "Source Package:"
 msgstr "來源套件："
 
-#: YQPkgTechnicalDetailsView.cc:151 YQPkgTechnicalDetailsView.cc:196
+#: YQPkgTechnicalDetailsView.cc:152 YQPkgTechnicalDetailsView.cc:197
 msgid "Authors:"
 msgstr "原著者："
 
@@ -2368,9 +2385,6 @@ msgstr "套件庫加入 / 移除 / 變更網址 / 變更別名(&A)"
 
 #~ msgid "GNOME Desktop"
 #~ msgstr "GNOME 桌面"
-
-#~ msgid "KDE Desktop"
-#~ msgstr "KDE 桌面"
 
 #~ msgid "XFCE Desktop"
 #~ msgstr "XFCE 桌面"

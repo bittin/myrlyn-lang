@@ -78,6 +78,23 @@ msgstr ""
 msgid "Warning"
 msgstr "Warnung"
 
+#: PkgCategory.cc:222
+msgid "Lib"
+msgstr ""
+
+#: PkgCategory.cc:231
+msgid "GUI App"
+msgstr ""
+
+#: PkgCategory.cc:233
+#, fuzzy
+msgid "Desktop App"
+msgstr "KDE-Desktop"
+
+#: PkgCategory.cc:236
+msgid "App"
+msgstr ""
+
 #: PkgCommitPage.cc:145 pkg-commit-page.ui:113
 msgid "To Do"
 msgstr "Aufgabenwarteschlange"
@@ -90,37 +107,37 @@ msgstr "Herunterladen"
 msgid "Done"
 msgstr "Abgearbeitete Aufgaben"
 
-#: PkgCommitPage.cc:292 pkg-commit-page.ui:61
+#: PkgCommitPage.cc:298 pkg-commit-page.ui:61
 msgid "Hide &Details"
 msgstr "&Details ausblenden"
 
-#: PkgCommitPage.cc:292
+#: PkgCommitPage.cc:298
 msgid "Show &Details"
 msgstr "&Details anzeigen"
 
-#: PkgCommitPage.cc:337
+#: PkgCommitPage.cc:343
 msgid "Really cancel the current package actions?"
 msgstr "Möchten Sie die aktuellen Aktionen wirklich abbrechen?"
 
-#: PkgCommitPage.cc:538
+#: PkgCommitPage.cc:544
 msgid "Checking File Conflicts..."
 msgstr "Dateikonflikte werden überprüft..."
 
-#: PkgCommitPage.cc:707
+#: PkgCommitPage.cc:713
 #, qt-format
 msgid "Error downloading package %1"
 msgstr "Fehler beim Herunterladen des Pakets %1"
 
-#: PkgCommitPage.cc:755 PkgCommitPage.cc:784
+#: PkgCommitPage.cc:761 PkgCommitPage.cc:790
 #, qt-format
 msgid "Error installing package %1"
 msgstr "Fehler beim Installieren des Pakets %1"
 
-#: PkgCommitPage.cc:972
+#: PkgCommitPage.cc:978
 msgid "[Post-transaction scripts]"
 msgstr "[Post-Transaktions-Skripte]"
 
-#: PkgCommitPage.cc:1122
+#: PkgCommitPage.cc:1128
 msgid "File Conflict"
 msgstr "Datei-Konflikt"
 
@@ -437,52 +454,52 @@ msgstr "Konfliktlösung:"
 msgid "<a href='/'>%1 more...</a>"
 msgstr "<a href='/'>%1 mehr...</a>"
 
-#: YQPkgDependenciesView.cc:81 YQPkgDependenciesView.cc:111
-#: YQPkgTechnicalDetailsView.cc:128 YQPkgTechnicalDetailsView.cc:174
+#: YQPkgDependenciesView.cc:82 YQPkgDependenciesView.cc:112
+#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
 msgid "Version:"
 msgstr "Version:"
 
-#: YQPkgDependenciesView.cc:83 YQPkgDependenciesView.cc:113
+#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
 msgid "Provides:"
 msgstr "Bietet:"
 
-#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
+#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
 msgid "Prerequires:"
 msgstr "Voraussetzungen:"
 
-#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
+#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
 msgid "Requires:"
 msgstr "Erfordert:"
 
-#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
+#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
 msgid "Conflicts:"
 msgstr "Konflikte:"
 
-#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
+#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
 msgid "Obsoletes:"
 msgstr "Veraltet:"
 
-#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
+#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
 msgid "Recommends:"
 msgstr "Empfohlen:"
 
-#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
+#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
 msgid "Suggests:"
 msgstr "Vorschläge:"
 
-#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
+#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
 msgid "Enhances:"
 msgstr "Verbessert:"
 
-#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
+#: YQPkgDependenciesView.cc:92 YQPkgDependenciesView.cc:122
 msgid "Supplements:"
 msgstr "Ergänzungen:"
 
-#: YQPkgDependenciesView.cc:104 YQPkgTechnicalDetailsView.cc:167
+#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
 msgid "<b>Alternate Version</b>"
 msgstr "<b>Alternative Version</b>"
 
-#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
+#: YQPkgDependenciesView.cc:106 YQPkgTechnicalDetailsView.cc:169
 msgid "<b>Installed Version</b>"
 msgstr "<b>Installierte Version</b>"
 
@@ -498,11 +515,11 @@ msgstr "Paketbeschreibung"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:81
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Referenziert:"
 
-#: YQPkgDescriptionView.cc:203
+#: YQPkgDescriptionView.cc:204
 msgid "This package contains: "
 msgstr "Dieses Paket enthält: "
 
@@ -1156,56 +1173,56 @@ msgstr "Produkt: "
 msgid "Repositories:"
 msgstr "Repositories:"
 
-#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
+#: YQPkgTechnicalDetailsView.cc:130 YQPkgTechnicalDetailsView.cc:176
 msgid "Build Time:"
 msgstr "Erstelldatum:"
 
-#: YQPkgTechnicalDetailsView.cc:133 YQPkgTechnicalDetailsView.cc:176
+#: YQPkgTechnicalDetailsView.cc:134 YQPkgTechnicalDetailsView.cc:177
 msgid "Install Time:"
 msgstr "Installationsdatum:"
 
-#: YQPkgTechnicalDetailsView.cc:138 YQPkgTechnicalDetailsView.cc:182
+#: YQPkgTechnicalDetailsView.cc:139 YQPkgTechnicalDetailsView.cc:183
 msgid "RPM Group:"
 msgstr "RPM-Gruppe:"
 
-#: YQPkgTechnicalDetailsView.cc:140 YQPkgTechnicalDetailsView.cc:184
+#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
 msgid "License:"
 msgstr "Lizenz:"
 
-#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
+#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
 msgid "Installed Size:"
 msgstr "Installierte Größe:"
 
-#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
+#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
 msgid "Download Size:"
 msgstr "Download-Größe:"
 
-#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
+#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
 msgid "Distribution:"
 msgstr "Distribution:"
 
-#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
+#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
 msgid "Vendor:"
 msgstr "Anbieter:"
 
-#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
+#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
 msgid "Packager:"
 msgstr "Packager:"
 
-#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
+#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
 msgid "Architecture:"
 msgstr "Architektur:"
 
-#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
+#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
 #: repo-config.ui:128
 msgid "URL:"
 msgstr "URL:"
 
-#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
+#: YQPkgTechnicalDetailsView.cc:149 YQPkgTechnicalDetailsView.cc:193
 msgid "Source Package:"
 msgstr "Quellpaket:"
 
-#: YQPkgTechnicalDetailsView.cc:151 YQPkgTechnicalDetailsView.cc:196
+#: YQPkgTechnicalDetailsView.cc:152 YQPkgTechnicalDetailsView.cc:197
 msgid "Authors:"
 msgstr "Authoren:"
 
@@ -2500,9 +2517,6 @@ msgstr "Hinzufügen/Löschen/Änderung der URL/des &Alias eines Repos"
 
 #~ msgid "GNOME Desktop"
 #~ msgstr "GNOME-Desktop"
-
-#~ msgid "KDE Desktop"
-#~ msgstr "KDE-Desktop"
 
 #~ msgid "XFCE Desktop"
 #~ msgstr "XFCE-Desktop"

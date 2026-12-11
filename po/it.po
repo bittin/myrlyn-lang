@@ -62,6 +62,23 @@ msgstr ""
 msgid "Warning"
 msgstr "Avviso"
 
+#: PkgCategory.cc:222
+msgid "Lib"
+msgstr ""
+
+#: PkgCategory.cc:231
+msgid "GUI App"
+msgstr ""
+
+#: PkgCategory.cc:233
+#, fuzzy
+msgid "Desktop App"
+msgstr "Desktop KDE"
+
+#: PkgCategory.cc:236
+msgid "App"
+msgstr ""
+
 #: PkgCommitPage.cc:145 pkg-commit-page.ui:113
 msgid "To Do"
 msgstr ""
@@ -77,42 +94,42 @@ msgstr ""
 
 # #-#-#-#-#  qt-pkg.it.po (qt-pkg)  #-#-#-#-#
 # TLABEL modules/inst_sw_select.ycp:266
-#: PkgCommitPage.cc:292 pkg-commit-page.ui:61
+#: PkgCommitPage.cc:298 pkg-commit-page.ui:61
 #, fuzzy
 msgid "Hide &Details"
 msgstr "&Dettagli..."
 
 # #-#-#-#-#  qt-pkg.it.po (qt-pkg)  #-#-#-#-#
 # TLABEL modules/inst_sw_select.ycp:266
-#: PkgCommitPage.cc:292
+#: PkgCommitPage.cc:298
 #, fuzzy
 msgid "Show &Details"
 msgstr "&Dettagli..."
 
-#: PkgCommitPage.cc:337
+#: PkgCommitPage.cc:343
 msgid "Really cancel the current package actions?"
 msgstr ""
 
-#: PkgCommitPage.cc:538
+#: PkgCommitPage.cc:544
 #, fuzzy
 msgid "Checking File Conflicts..."
 msgstr "Controllo delle dipendenze in corso..."
 
-#: PkgCommitPage.cc:707
+#: PkgCommitPage.cc:713
 #, fuzzy, qt-format
 msgid "Error downloading package %1"
 msgstr "Errore durante il caricamento dell'elenco di pacchetti da: %1"
 
-#: PkgCommitPage.cc:755 PkgCommitPage.cc:784
+#: PkgCommitPage.cc:761 PkgCommitPage.cc:790
 #, fuzzy, qt-format
 msgid "Error installing package %1"
 msgstr "Errore durante l'esportazione dell'elenco di pacchetti in %1"
 
-#: PkgCommitPage.cc:972
+#: PkgCommitPage.cc:978
 msgid "[Post-transaction scripts]"
 msgstr ""
 
-#: PkgCommitPage.cc:1122
+#: PkgCommitPage.cc:1128
 #, fuzzy
 msgid "File Conflict"
 msgstr "Elenco file"
@@ -446,54 +463,54 @@ msgstr "Risoluzione del conflitto:"
 msgid "<a href='/'>%1 more...</a>"
 msgstr "<a href='/'>Ulteriori %1…</a>"
 
-#: YQPkgDependenciesView.cc:81 YQPkgDependenciesView.cc:111
-#: YQPkgTechnicalDetailsView.cc:128 YQPkgTechnicalDetailsView.cc:174
+#: YQPkgDependenciesView.cc:82 YQPkgDependenciesView.cc:112
+#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
 msgid "Version:"
 msgstr "Versione:"
 
-#: YQPkgDependenciesView.cc:83 YQPkgDependenciesView.cc:113
+#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
 msgid "Provides:"
 msgstr "Fornisce:"
 
-#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
+#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
 msgid "Prerequires:"
 msgstr "Prerequisiti:"
 
-#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
+#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
 msgid "Requires:"
 msgstr "Richiede:"
 
-#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
+#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
 msgid "Conflicts:"
 msgstr "Conflitti:"
 
-#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
+#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
 msgid "Obsoletes:"
 msgstr "Rende obsoleti:"
 
-#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
+#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
 msgid "Recommends:"
 msgstr "Consigli:"
 
 # #-#-#-#-#  yast2-gtk.it.po (yast2-gtk)  #-#-#-#-#
 # TLABEL modules/inst_user.ycp:35-1
-#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
+#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
 msgid "Suggests:"
 msgstr "Suggerimenti:"
 
-#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
+#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
 msgid "Enhances:"
 msgstr "Miglioramenti:"
 
-#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
+#: YQPkgDependenciesView.cc:92 YQPkgDependenciesView.cc:122
 msgid "Supplements:"
 msgstr "Supplementi:"
 
-#: YQPkgDependenciesView.cc:104 YQPkgTechnicalDetailsView.cc:167
+#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
 msgid "<b>Alternate Version</b>"
 msgstr "<b>Versione alternativa</b>"
 
-#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
+#: YQPkgDependenciesView.cc:106 YQPkgTechnicalDetailsView.cc:169
 msgid "<b>Installed Version</b>"
 msgstr "<b>Versione installata</b>"
 
@@ -512,11 +529,11 @@ msgstr "Descrizione pacchetto"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:81
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Riferimenti:"
 
-#: YQPkgDescriptionView.cc:203
+#: YQPkgDescriptionView.cc:204
 msgid "This package contains: "
 msgstr "Questo pacchetto contiene: "
 
@@ -1239,63 +1256,63 @@ msgstr "Prodotto: "
 msgid "Repositories:"
 msgstr "Repository:"
 
-#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
+#: YQPkgTechnicalDetailsView.cc:130 YQPkgTechnicalDetailsView.cc:176
 msgid "Build Time:"
 msgstr "Creato il:"
 
 # #-#-#-#-#  qt-pkg.it.po (qt-pkg)  #-#-#-#-#
 # TLABEL modules/inst_target_part.ycp:680
-#: YQPkgTechnicalDetailsView.cc:133 YQPkgTechnicalDetailsView.cc:176
+#: YQPkgTechnicalDetailsView.cc:134 YQPkgTechnicalDetailsView.cc:177
 msgid "Install Time:"
 msgstr "Installato il:"
 
-#: YQPkgTechnicalDetailsView.cc:138 YQPkgTechnicalDetailsView.cc:182
+#: YQPkgTechnicalDetailsView.cc:139 YQPkgTechnicalDetailsView.cc:183
 #, fuzzy
 msgid "RPM Group:"
 msgstr "Gruppi &RPM"
 
-#: YQPkgTechnicalDetailsView.cc:140 YQPkgTechnicalDetailsView.cc:184
+#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
 msgid "License:"
 msgstr "Licenza:"
 
 # #-#-#-#-#  qt-pkg.it.po (qt-pkg)  #-#-#-#-#
 # TLABEL modules/inst_target_part.ycp:680
-#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
+#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
 msgid "Installed Size:"
 msgstr "Dimensione installata:"
 
-#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
+#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
 msgid "Download Size:"
 msgstr "Dimensioni download:"
 
-#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
+#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
 msgid "Distribution:"
 msgstr "Distribuzione:"
 
-#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
+#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
 msgid "Vendor:"
 msgstr "Fornitore:"
 
 # #-#-#-#-#  qt-pkg.it.po (qt-pkg)  #-#-#-#-#
 # TLABEL modules/inst_sw_single.ycp:745
-#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
+#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
 msgid "Packager:"
 msgstr "Packager:"
 
-#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
+#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
 msgid "Architecture:"
 msgstr "Architettura:"
 
-#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
+#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
 #: repo-config.ui:128
 msgid "URL:"
 msgstr "URL:"
 
-#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
+#: YQPkgTechnicalDetailsView.cc:149 YQPkgTechnicalDetailsView.cc:193
 msgid "Source Package:"
 msgstr "Pacchetto sorgente:"
 
-#: YQPkgTechnicalDetailsView.cc:151 YQPkgTechnicalDetailsView.cc:196
+#: YQPkgTechnicalDetailsView.cc:152 YQPkgTechnicalDetailsView.cc:197
 msgid "Authors:"
 msgstr "Autori:"
 
@@ -2624,9 +2641,6 @@ msgstr ""
 
 #~ msgid "GNOME Desktop"
 #~ msgstr "Desktop GNOME"
-
-#~ msgid "KDE Desktop"
-#~ msgstr "Desktop KDE"
 
 #~ msgid "XFCE Desktop"
 #~ msgstr "Desktop XFCE"
