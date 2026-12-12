@@ -78,6 +78,22 @@ msgstr ""
 msgid "Warning"
 msgstr "Varning"
 
+#: PkgCategory.cc:222
+msgid "Lib"
+msgstr ""
+
+#: PkgCategory.cc:231
+msgid "GUI App"
+msgstr ""
+
+#: PkgCategory.cc:233
+msgid "Desktop App"
+msgstr ""
+
+#: PkgCategory.cc:236
+msgid "App"
+msgstr ""
+
 #: PkgCommitPage.cc:145 pkg-commit-page.ui:113
 msgid "To Do"
 msgstr "Att göra"
@@ -90,37 +106,37 @@ msgstr "Nedladdningar"
 msgid "Done"
 msgstr "Klart"
 
-#: PkgCommitPage.cc:292 pkg-commit-page.ui:61
+#: PkgCommitPage.cc:298 pkg-commit-page.ui:61
 msgid "Hide &Details"
 msgstr "Dölj &detaljer"
 
-#: PkgCommitPage.cc:292
+#: PkgCommitPage.cc:298
 msgid "Show &Details"
 msgstr "Visa &detaljer"
 
-#: PkgCommitPage.cc:337
+#: PkgCommitPage.cc:343
 msgid "Really cancel the current package actions?"
 msgstr "Vill du verkligen avbryta de aktuella paketåtgärderna?"
 
-#: PkgCommitPage.cc:538
+#: PkgCommitPage.cc:544
 msgid "Checking File Conflicts..."
 msgstr "Kontrollerar filkonflikter..."
 
-#: PkgCommitPage.cc:707
+#: PkgCommitPage.cc:713
 #, qt-format
 msgid "Error downloading package %1"
 msgstr "Fel vid nedladdning av paket %1"
 
-#: PkgCommitPage.cc:755 PkgCommitPage.cc:784
+#: PkgCommitPage.cc:761 PkgCommitPage.cc:790
 #, qt-format
 msgid "Error installing package %1"
 msgstr "Fel vid installation av paket %1"
 
-#: PkgCommitPage.cc:972
+#: PkgCommitPage.cc:978
 msgid "[Post-transaction scripts]"
 msgstr "[Skript efter transaktioner]"
 
-#: PkgCommitPage.cc:1122
+#: PkgCommitPage.cc:1128
 msgid "File Conflict"
 msgstr "Filkonflikt"
 
@@ -434,52 +450,52 @@ msgstr "Konfliktlösning:"
 msgid "<a href='/'>%1 more...</a>"
 msgstr "<a href='/'>%1 mer...</a>"
 
-#: YQPkgDependenciesView.cc:81 YQPkgDependenciesView.cc:111
-#: YQPkgTechnicalDetailsView.cc:128 YQPkgTechnicalDetailsView.cc:174
+#: YQPkgDependenciesView.cc:82 YQPkgDependenciesView.cc:112
+#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
 msgid "Version:"
 msgstr "Version:"
 
-#: YQPkgDependenciesView.cc:83 YQPkgDependenciesView.cc:113
+#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
 msgid "Provides:"
 msgstr "Tillhandahåller:"
 
-#: YQPkgDependenciesView.cc:84 YQPkgDependenciesView.cc:114
+#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
 msgid "Prerequires:"
 msgstr "Förkrav:"
 
-#: YQPkgDependenciesView.cc:85 YQPkgDependenciesView.cc:115
+#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
 msgid "Requires:"
 msgstr "Kräver:"
 
-#: YQPkgDependenciesView.cc:86 YQPkgDependenciesView.cc:116
+#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
 msgid "Conflicts:"
 msgstr "Konflikter:"
 
-#: YQPkgDependenciesView.cc:87 YQPkgDependenciesView.cc:117
+#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
 msgid "Obsoletes:"
 msgstr "Föråldrade:"
 
-#: YQPkgDependenciesView.cc:88 YQPkgDependenciesView.cc:118
+#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
 msgid "Recommends:"
 msgstr "Rekommenderar:"
 
-#: YQPkgDependenciesView.cc:89 YQPkgDependenciesView.cc:119
+#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
 msgid "Suggests:"
 msgstr "Föreslår:"
 
-#: YQPkgDependenciesView.cc:90 YQPkgDependenciesView.cc:120
+#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
 msgid "Enhances:"
 msgstr "Förbättrar:"
 
-#: YQPkgDependenciesView.cc:91 YQPkgDependenciesView.cc:121
+#: YQPkgDependenciesView.cc:92 YQPkgDependenciesView.cc:122
 msgid "Supplements:"
 msgstr "Tillskott:"
 
-#: YQPkgDependenciesView.cc:104 YQPkgTechnicalDetailsView.cc:167
+#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
 msgid "<b>Alternate Version</b>"
 msgstr "<b>Alternativ version</b>"
 
-#: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
+#: YQPkgDependenciesView.cc:106 YQPkgTechnicalDetailsView.cc:169
 msgid "<b>Installed Version</b>"
 msgstr "<b>Installerad version</b>"
 
@@ -495,11 +511,11 @@ msgstr "Paketbeskrivning"
 msgid "&OK"
 msgstr "&OK"
 
-#: YQPkgDescriptionView.cc:81
+#: YQPkgDescriptionView.cc:82
 msgid "References:"
 msgstr "Referenser:"
 
-#: YQPkgDescriptionView.cc:203
+#: YQPkgDescriptionView.cc:204
 msgid "This package contains: "
 msgstr "Detta paket innehåller: "
 
@@ -1151,56 +1167,56 @@ msgstr "Produkt: "
 msgid "Repositories:"
 msgstr "Förråd:"
 
-#: YQPkgTechnicalDetailsView.cc:129 YQPkgTechnicalDetailsView.cc:175
+#: YQPkgTechnicalDetailsView.cc:130 YQPkgTechnicalDetailsView.cc:176
 msgid "Build Time:"
 msgstr "Byggtid:"
 
-#: YQPkgTechnicalDetailsView.cc:133 YQPkgTechnicalDetailsView.cc:176
+#: YQPkgTechnicalDetailsView.cc:134 YQPkgTechnicalDetailsView.cc:177
 msgid "Install Time:"
 msgstr "Installationstid:"
 
-#: YQPkgTechnicalDetailsView.cc:138 YQPkgTechnicalDetailsView.cc:182
+#: YQPkgTechnicalDetailsView.cc:139 YQPkgTechnicalDetailsView.cc:183
 msgid "RPM Group:"
 msgstr "RPM grupp:"
 
-#: YQPkgTechnicalDetailsView.cc:140 YQPkgTechnicalDetailsView.cc:184
+#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
 msgid "License:"
 msgstr "Licens:"
 
-#: YQPkgTechnicalDetailsView.cc:141 YQPkgTechnicalDetailsView.cc:185
+#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
 msgid "Installed Size:"
 msgstr "Installerad storlek:"
 
-#: YQPkgTechnicalDetailsView.cc:142 YQPkgTechnicalDetailsView.cc:186
+#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
 msgid "Download Size:"
 msgstr "Nedladdningsstorlek:"
 
-#: YQPkgTechnicalDetailsView.cc:143 YQPkgTechnicalDetailsView.cc:187
+#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
 msgid "Distribution:"
 msgstr "Distribution:"
 
-#: YQPkgTechnicalDetailsView.cc:144 YQPkgTechnicalDetailsView.cc:188
+#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
 msgid "Vendor:"
 msgstr "Leverantör:"
 
-#: YQPkgTechnicalDetailsView.cc:145 YQPkgTechnicalDetailsView.cc:189
+#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
 msgid "Packager:"
 msgstr "Paketerare:"
 
-#: YQPkgTechnicalDetailsView.cc:146 YQPkgTechnicalDetailsView.cc:190
+#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
 msgid "Architecture:"
 msgstr "Arkitektur:"
 
-#: YQPkgTechnicalDetailsView.cc:147 YQPkgTechnicalDetailsView.cc:191
+#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
 #: repo-config.ui:128
 msgid "URL:"
 msgstr "URL:"
 
-#: YQPkgTechnicalDetailsView.cc:148 YQPkgTechnicalDetailsView.cc:192
+#: YQPkgTechnicalDetailsView.cc:149 YQPkgTechnicalDetailsView.cc:193
 msgid "Source Package:"
 msgstr "Källpaket:"
 
-#: YQPkgTechnicalDetailsView.cc:151 YQPkgTechnicalDetailsView.cc:196
+#: YQPkgTechnicalDetailsView.cc:152 YQPkgTechnicalDetailsView.cc:197
 msgid "Authors:"
 msgstr "Författare:"
 
