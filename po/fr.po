@@ -62,21 +62,21 @@ msgstr ""
 msgid "Warning"
 msgstr "Avertissement"
 
-#: PkgCategory.cc:222
+#: PkgCategory.cc:273
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:231
+#: PkgCategory.cc:280
 msgid "GUI App"
 msgstr ""
 
 # TLABEL packages_2002_01_04_0147__75
-#: PkgCategory.cc:233
+#: PkgCategory.cc:281
 #, fuzzy
 msgid "Desktop App"
 msgstr "Bureau 'KDE'"
 
-#: PkgCategory.cc:236
+#: PkgCategory.cc:282
 msgid "App"
 msgstr ""
 
