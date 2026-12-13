@@ -62,20 +62,20 @@ msgstr ""
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: PkgCategory.cc:222
+#: PkgCategory.cc:273
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:231
+#: PkgCategory.cc:280
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:233
+#: PkgCategory.cc:281
 #, fuzzy
 msgid "Desktop App"
 msgstr "Рабочий стол KDE"
 
-#: PkgCategory.cc:236
+#: PkgCategory.cc:282
 msgid "App"
 msgstr ""
 
