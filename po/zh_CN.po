@@ -62,20 +62,38 @@ msgstr ""
 msgid "Warning"
 msgstr "警告"
 
-#: PkgCategory.cc:273
+#: PkgCategory.cc:306
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:280
+#: PkgCategory.cc:315
+#, fuzzy
+msgid "Graphics Game"
+msgstr "图形"
+
+#: PkgCategory.cc:316
+msgid "Text Mode Game"
+msgstr ""
+
+#: PkgCategory.cc:317
+#, fuzzy
+msgid "Game"
+msgstr "游戏"
+
+#: PkgCategory.cc:321
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:281
+#: PkgCategory.cc:322
 #, fuzzy
 msgid "Desktop App"
 msgstr "KDE 桌面"
 
-#: PkgCategory.cc:282
+#: PkgCategory.cc:323
+msgid "TUI App"
+msgstr ""
+
+#: PkgCategory.cc:324
 msgid "App"
 msgstr ""
 
@@ -347,7 +365,7 @@ msgstr "已撤回的软件包"
 msgid "Retracted Installed Packages"
 msgstr "已安装且已撤回的软件包"
 
-#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:88
+#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:110
 #: YQPkgSelector.cc:750
 msgid "All Packages"
 msgstr "所有软件包"
@@ -783,25 +801,25 @@ msgstr "无结果。"
 msgid "Query Error"
 msgstr "查询错误"
 
-#: YQPkgSecondaryFilterView.cc:77
+#: YQPkgSecondaryFilterView.cc:82
 msgid "&Secondary Filter:"
 msgstr "次级筛选(&S):"
 
-#: YQPkgSecondaryFilterView.cc:97
+#: YQPkgSecondaryFilterView.cc:121
 #, fuzzy
 msgid "Installed Packages"
 msgstr "已安装且已撤回的软件包"
 
-#: YQPkgSecondaryFilterView.cc:106
+#: YQPkgSecondaryFilterView.cc:132
 #, fuzzy
 msgid "Not Installed Packages"
 msgstr "已安装且已撤回的软件包"
 
-#: YQPkgSecondaryFilterView.cc:116
+#: YQPkgSecondaryFilterView.cc:148
 msgid "Search"
 msgstr "搜索"
 
-#: YQPkgSecondaryFilterView.cc:132
+#: YQPkgSecondaryFilterView.cc:163
 msgid "Status"
 msgstr "状态"
 
@@ -2390,12 +2408,6 @@ msgstr ""
 
 #~ msgid "Education"
 #~ msgstr "教育"
-
-#~ msgid "Games"
-#~ msgstr "游戏"
-
-#~ msgid "Graphics"
-#~ msgstr "图形"
 
 #~ msgid "Internet"
 #~ msgstr "互联网"

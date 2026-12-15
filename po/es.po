@@ -78,20 +78,38 @@ msgstr ""
 msgid "Warning"
 msgstr "Advertencia"
 
-#: PkgCategory.cc:273
+#: PkgCategory.cc:306
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:280
+#: PkgCategory.cc:315
+#, fuzzy
+msgid "Graphics Game"
+msgstr "Gráficos"
+
+#: PkgCategory.cc:316
+msgid "Text Mode Game"
+msgstr ""
+
+#: PkgCategory.cc:317
+#, fuzzy
+msgid "Game"
+msgstr "Juegos"
+
+#: PkgCategory.cc:321
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:281
+#: PkgCategory.cc:322
 #, fuzzy
 msgid "Desktop App"
 msgstr "Escritorio KDE"
 
-#: PkgCategory.cc:282
+#: PkgCategory.cc:323
+msgid "TUI App"
+msgstr ""
+
+#: PkgCategory.cc:324
 msgid "App"
 msgstr ""
 
@@ -381,7 +399,7 @@ msgstr "Paquetes retirados"
 msgid "Retracted Installed Packages"
 msgstr "Paquetes instalados retirados"
 
-#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:88
+#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:110
 #: YQPkgSelector.cc:750
 msgid "All Packages"
 msgstr "Todos los paquetes"
@@ -822,24 +840,24 @@ msgstr "Sin resultados."
 msgid "Query Error"
 msgstr "Error en la consulta"
 
-#: YQPkgSecondaryFilterView.cc:77
+#: YQPkgSecondaryFilterView.cc:82
 msgid "&Secondary Filter:"
 msgstr "Filtro &secundario:"
 
-#: YQPkgSecondaryFilterView.cc:97
+#: YQPkgSecondaryFilterView.cc:121
 msgid "Installed Packages"
 msgstr "Paquetes instalados"
 
-#: YQPkgSecondaryFilterView.cc:106
+#: YQPkgSecondaryFilterView.cc:132
 msgid "Not Installed Packages"
 msgstr "Paquetes no instalados"
 
-#: YQPkgSecondaryFilterView.cc:116
+#: YQPkgSecondaryFilterView.cc:148
 msgid "Search"
 msgstr "Buscar"
 
 # clients/lan_inetd_custom.ycp:748
-#: YQPkgSecondaryFilterView.cc:132
+#: YQPkgSecondaryFilterView.cc:163
 msgid "Status"
 msgstr "Estado"
 
@@ -2537,12 +2555,6 @@ msgstr "&Añadir / eliminar / cambiar URL / cambiar alias de repositorio"
 
 #~ msgid "Education"
 #~ msgstr "Educación"
-
-#~ msgid "Games"
-#~ msgstr "Juegos"
-
-#~ msgid "Graphics"
-#~ msgstr "Gráficos"
 
 #~ msgid "Internet"
 #~ msgstr "Internet"

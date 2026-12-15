@@ -78,20 +78,38 @@ msgstr ""
 msgid "Warning"
 msgstr "警告"
 
-#: PkgCategory.cc:273
+#: PkgCategory.cc:306
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:280
+#: PkgCategory.cc:315
+#, fuzzy
+msgid "Graphics Game"
+msgstr "グラフィクス"
+
+#: PkgCategory.cc:316
+msgid "Text Mode Game"
+msgstr ""
+
+#: PkgCategory.cc:317
+#, fuzzy
+msgid "Game"
+msgstr "ゲーム"
+
+#: PkgCategory.cc:321
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:281
+#: PkgCategory.cc:322
 #, fuzzy
 msgid "Desktop App"
 msgstr "KDE デスクトップ"
 
-#: PkgCategory.cc:282
+#: PkgCategory.cc:323
+msgid "TUI App"
+msgstr ""
+
+#: PkgCategory.cc:324
 msgid "App"
 msgstr ""
 
@@ -361,7 +379,7 @@ msgstr "撤回されたパッケージ"
 msgid "Retracted Installed Packages"
 msgstr "撤回されたインストール済みパッケージ"
 
-#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:88
+#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:110
 #: YQPkgSelector.cc:750
 msgid "All Packages"
 msgstr "すべてのパッケージ"
@@ -789,23 +807,23 @@ msgstr "該当するものはありません。"
 msgid "Query Error"
 msgstr "問い合わせエラー"
 
-#: YQPkgSecondaryFilterView.cc:77
+#: YQPkgSecondaryFilterView.cc:82
 msgid "&Secondary Filter:"
 msgstr "セカンダリフィルタ (&S):"
 
-#: YQPkgSecondaryFilterView.cc:97
+#: YQPkgSecondaryFilterView.cc:121
 msgid "Installed Packages"
 msgstr "インストール済みパッケージ"
 
-#: YQPkgSecondaryFilterView.cc:106
+#: YQPkgSecondaryFilterView.cc:132
 msgid "Not Installed Packages"
 msgstr "インストールされていないパッケージ"
 
-#: YQPkgSecondaryFilterView.cc:116
+#: YQPkgSecondaryFilterView.cc:148
 msgid "Search"
 msgstr "検索"
 
-#: YQPkgSecondaryFilterView.cc:132
+#: YQPkgSecondaryFilterView.cc:163
 msgid "Status"
 msgstr "状態"
 
@@ -2457,12 +2475,6 @@ msgstr "リポジトリの追加／削除／URL 変更／別名変更"
 
 #~ msgid "Education"
 #~ msgstr "教育・教養"
-
-#~ msgid "Games"
-#~ msgstr "ゲーム"
-
-#~ msgid "Graphics"
-#~ msgstr "グラフィクス"
 
 #~ msgid "Internet"
 #~ msgstr "インターネット"
