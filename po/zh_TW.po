@@ -78,38 +78,38 @@ msgstr ""
 msgid "Warning"
 msgstr "警告"
 
-#: PkgCategory.cc:306
+#: PkgCategory.cc:324
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:315
+#: PkgCategory.cc:333
 #, fuzzy
 msgid "Graphics Game"
 msgstr "繪圖"
 
-#: PkgCategory.cc:316
+#: PkgCategory.cc:334
 msgid "Text Mode Game"
 msgstr ""
 
-#: PkgCategory.cc:317
+#: PkgCategory.cc:335
 #, fuzzy
 msgid "Game"
 msgstr "遊戲"
 
-#: PkgCategory.cc:321
+#: PkgCategory.cc:339
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:322
+#: PkgCategory.cc:340
 #, fuzzy
 msgid "Desktop App"
 msgstr "KDE 桌面"
 
-#: PkgCategory.cc:323
+#: PkgCategory.cc:341
 msgid "TUI App"
 msgstr ""
 
-#: PkgCategory.cc:324
+#: PkgCategory.cc:342
 msgid "App"
 msgstr ""
 
@@ -320,6 +320,11 @@ msgstr "（還有 %1 個）"
 msgid "Reboot recommended."
 msgstr "建議重新啟動。"
 
+#: YQPkgAppFilterView.cc:125
+#, fuzzy
+msgid "Analyzing Packages..."
+msgstr "所有套件"
+
 #: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
 msgstr "資訊僅針對已安裝套件提供。"
@@ -377,8 +382,8 @@ msgstr "已收回的套件"
 msgid "Retracted Installed Packages"
 msgstr "安裝的已收回套件"
 
-#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:110
-#: YQPkgSelector.cc:750
+#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:111
+#: YQPkgSelector.cc:764
 msgid "All Packages"
 msgstr "所有套件"
 
@@ -398,7 +403,7 @@ msgstr "進階(&E)"
 msgid "&Save This List to a File..."
 msgstr "儲存此清單到檔案(&S)..."
 
-#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:659 YQPkgSelector.cc:1300
+#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:673 YQPkgSelector.cc:1315
 #: YQPkgSelectorBase.cc:148 YQPkgSelectorBase.cc:271 YQPkgTextDialog.cc:235
 #: expired-gpg-key-dialog.ui:298 ../aux/myrlyn-askpass.ui:165
 #: pkg-commit-page.ui:489 repo-edit-add.ui:362
@@ -427,7 +432,7 @@ msgstr ""
 "<p>使用此功能產生大量記錄以協助追蹤相依性解析程式中的錯誤。記錄會存放在目錄 "
 "<br><tt>%1</tt> 中</p>"
 
-#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1299 YQPkgSelector.cc:1351
+#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1314 YQPkgSelector.cc:1366
 #: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "繼續(&O)"
@@ -522,8 +527,8 @@ msgid "Package Description"
 msgstr "套件描述"
 
 #: YQPkgDescriptionDialog.cc:93 YQPkgDiskUsageList.cc:124
-#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1590
-#: YQPkgSelector.cc:1760 YQPkgSelectorBase.cc:166 YQPkgTextDialog.cc:43
+#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1605
+#: YQPkgSelector.cc:1775 YQPkgSelectorBase.cc:166 YQPkgTextDialog.cc:43
 #: ../aux/myrlyn-askpass.ui:188 repo-edit-add.ui:369
 #: zypp-history-filter-dialog.ui:298
 msgid "&OK"
@@ -682,11 +687,11 @@ msgstr "自動安裝"
 msgid "Autoupdate"
 msgstr "自動更新"
 
-#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:755
+#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:769
 msgid "Update unconditionally"
 msgstr "無條件更新"
 
-#: YQPkgObjList.cc:368 YQPkgSelector.cc:752
+#: YQPkgObjList.cc:368 YQPkgSelector.cc:766
 msgid "Update if newer version available"
 msgstr "如果有較新版本，則更新"
 
@@ -758,7 +763,7 @@ msgstr "不可見"
 msgid "Products"
 msgstr "產品"
 
-#: YQPkgProductDialog.cc:80 YQPkgSelector.cc:584
+#: YQPkgProductDialog.cc:80 YQPkgSelector.cc:598
 msgid "Dependencies"
 msgstr "相依項"
 
@@ -805,255 +810,260 @@ msgstr "沒有結果。"
 msgid "Query Error"
 msgstr "查詢錯誤"
 
-#: YQPkgSecondaryFilterView.cc:82
+#: YQPkgSecondaryFilterView.cc:83
 msgid "&Secondary Filter:"
 msgstr "次要過濾器(&S)︰"
 
-#: YQPkgSecondaryFilterView.cc:121
+#: YQPkgSecondaryFilterView.cc:122
 msgid "Installed Packages"
 msgstr "已安裝的套件"
 
-#: YQPkgSecondaryFilterView.cc:132
+#: YQPkgSecondaryFilterView.cc:133
 msgid "Not Installed Packages"
 msgstr "未安裝的套件"
 
-#: YQPkgSecondaryFilterView.cc:148
+#: YQPkgSecondaryFilterView.cc:149
 msgid "Search"
 msgstr "搜尋"
 
-#: YQPkgSecondaryFilterView.cc:163
+#: YQPkgSecondaryFilterView.cc:164
 msgid "Status"
 msgstr "狀態"
 
-#: YQPkgSelector.cc:327 search-filter-view.ui:53
+#: YQPkgSelector.cc:331 search-filter-view.ui:53
 msgid "&Search"
 msgstr "搜尋(&S)"
 
-#: YQPkgSelector.cc:341 YQPkgSelector.cc:1316
+#: YQPkgSelector.cc:345 YQPkgSelector.cc:1331
 msgid "Patc&hes"
 msgstr "修補程式(&H)"
 
-#: YQPkgSelector.cc:353 YQPkgSelector.cc:1317
+#: YQPkgSelector.cc:357 YQPkgSelector.cc:1332
 msgid "&Updates"
 msgstr "更新(&U)"
 
-#: YQPkgSelector.cc:363
+#: YQPkgSelector.cc:367
 msgid "&Repositories"
 msgstr "套件庫(&R)"
 
-#: YQPkgSelector.cc:373
+#: YQPkgSelector.cc:377
 msgid "RPM &Groups"
 msgstr "RPM 群組(&G)"
 
-#: YQPkgSelector.cc:386
+#: YQPkgSelector.cc:390
 msgid "Repository Index Ser&vices"
 msgstr "套件庫索引服務(&V)"
 
-#: YQPkgSelector.cc:399
+#: YQPkgSelector.cc:403
 msgid "Pa&tterns"
 msgstr "樣式(&T)"
 
-#: YQPkgSelector.cc:410
+#: YQPkgSelector.cc:414
+#, fuzzy
+msgid "App &Explorer"
+msgstr "進階(&E)"
+
+#: YQPkgSelector.cc:424
 msgid "Package Classi&fication"
 msgstr "套件分類(&F)"
 
-#: YQPkgSelector.cc:421
+#: YQPkgSelector.cc:435
 msgid "&Languages"
 msgstr "語言(&L)"
 
-#: YQPkgSelector.cc:431
+#: YQPkgSelector.cc:445
 msgid "Installation Su&mmary"
 msgstr "安裝摘要(&M)"
 
-#: YQPkgSelector.cc:559
+#: YQPkgSelector.cc:573
 msgid "Description"
 msgstr "描述"
 
-#: YQPkgSelector.cc:571
+#: YQPkgSelector.cc:585
 msgid "Technical Data"
 msgstr "技術資料"
 
-#: YQPkgSelector.cc:598
+#: YQPkgSelector.cc:612
 msgid "Versions"
 msgstr "版本"
 
-#: YQPkgSelector.cc:616
+#: YQPkgSelector.cc:630
 msgid "File List"
 msgstr "檔案清單"
 
-#: YQPkgSelector.cc:632
+#: YQPkgSelector.cc:646
 msgid "Change Log"
 msgstr "變更記錄"
 
-#: YQPkgSelector.cc:653
+#: YQPkgSelector.cc:667
 msgid "Resolver: ??"
 msgstr "解析程式：??"
 
-#: YQPkgSelector.cc:669 YQPkgTextDialog.cc:235
+#: YQPkgSelector.cc:683 YQPkgTextDialog.cc:235
 msgid "&Accept"
 msgstr "接受(&A)"
 
-#: YQPkgSelector.cc:708
+#: YQPkgSelector.cc:722
 msgid "&File"
 msgstr "檔案(&F)"
 
-#: YQPkgSelector.cc:711
+#: YQPkgSelector.cc:725
 msgid "&Accept Changes"
 msgstr "接受變更(&A)"
 
-#: YQPkgSelector.cc:713
+#: YQPkgSelector.cc:727
 msgid "&Quit - Discard Changes"
 msgstr "退出(&Q) - 捨棄變更"
 
-#: YQPkgSelector.cc:725
+#: YQPkgSelector.cc:739
 msgid "&Package"
 msgstr "套件(&P)"
 
-#: YQPkgSelector.cc:774
+#: YQPkgSelector.cc:788
 msgid "Patch"
 msgstr "修補程式"
 
-#: YQPkgSelector.cc:800
+#: YQPkgSelector.cc:814
 msgid "&Dependencies"
 msgstr "相依性(&D)"
 
-#: YQPkgSelector.cc:802
+#: YQPkgSelector.cc:816
 msgid "&Check Now"
 msgstr "立即檢查(&C)"
 
-#: YQPkgSelector.cc:804
+#: YQPkgSelector.cc:818
 msgid "&Autocheck"
 msgstr "自動檢查(&A)"
 
-#: YQPkgSelector.cc:808
+#: YQPkgSelector.cc:822
 msgid "Install &Recommended Packages"
 msgstr "安裝推薦的套件(&R)"
 
-#: YQPkgSelector.cc:821
+#: YQPkgSelector.cc:835
 msgid "&Options"
 msgstr "選項(&O)"
 
-#: YQPkgSelector.cc:824
+#: YQPkgSelector.cc:838
 msgid "Show -de&vel Packages"
 msgstr "顯示 -devel 套件(&V)"
 
-#: YQPkgSelector.cc:834
+#: YQPkgSelector.cc:848
 msgid "Show -&debuginfo/-debugsource Packages"
 msgstr "顯示 -debuginfo/-debugsource 套件(&D)"
 
-#: YQPkgSelector.cc:844
+#: YQPkgSelector.cc:858
 msgid "&System Verification Mode"
 msgstr "系統驗證模式(&S)"
 
-#: YQPkgSelector.cc:851
+#: YQPkgSelector.cc:865
 msgid "Options for this run only"
 msgstr "僅用於此次執行的選項"
 
-#: YQPkgSelector.cc:853
+#: YQPkgSelector.cc:867
 msgid "&Cleanup when deleting packages"
 msgstr "刪除套件時清理(&C)"
 
-#: YQPkgSelector.cc:857
+#: YQPkgSelector.cc:871
 msgid "&Allow vendor change"
 msgstr "允許廠商變更(&A)"
 
-#: YQPkgSelector.cc:869
+#: YQPkgSelector.cc:883
 msgid "E&xtras"
 msgstr "額外(&X)"
 
-#: YQPkgSelector.cc:873
+#: YQPkgSelector.cc:887
 msgid "C&onfigure Repositories..."
 msgstr "設定套件庫(&O)..."
 
-#: YQPkgSelector.cc:879
+#: YQPkgSelector.cc:893
 msgid "Show &Products"
 msgstr "顯示產品(&P)"
 
-#: YQPkgSelector.cc:880
+#: YQPkgSelector.cc:894
 msgid "Show Package &Changes"
 msgstr "顯示套件變更(&C)"
 
-#: YQPkgSelector.cc:882
+#: YQPkgSelector.cc:896
 msgid "Show &History"
 msgstr "顯示歷史記錄(&H)"
 
-#: YQPkgSelector.cc:889
+#: YQPkgSelector.cc:903
 msgid "Install All Matching -devel Packages"
 msgstr "安裝所有相符的 -devel 套件"
 
-#: YQPkgSelector.cc:892
+#: YQPkgSelector.cc:906
 msgid "Install All Matching -debuginfo Packages"
 msgstr "安裝所有相符的 -debuginfo 套件"
 
-#: YQPkgSelector.cc:895
+#: YQPkgSelector.cc:909
 msgid "Install All Matching -debugsource Packages"
 msgstr "安裝所有相符的 -debugsource 套件"
 
-#: YQPkgSelector.cc:897
+#: YQPkgSelector.cc:911
 msgid "Install All Matching Recommended Packages"
 msgstr "安裝所有相符的推薦套件"
 
-#: YQPkgSelector.cc:903
+#: YQPkgSelector.cc:917
 msgid "Generate Dependency Resolver &Test Case"
 msgstr "產生相依性解析程式測試個案(&T)"
 
-#: YQPkgSelector.cc:916
+#: YQPkgSelector.cc:930
 msgid "H&elp"
 msgstr "說明(&E)"
 
-#: YQPkgSelector.cc:921
+#: YQPkgSelector.cc:935
 msgid "About &Myrlyn"
 msgstr "關於 &Myrlyn"
 
-#: YQPkgSelector.cc:922
+#: YQPkgSelector.cc:936
 msgid "About &Qt"
 msgstr "關於 &Qt"
 
-#: YQPkgSelector.cc:926
+#: YQPkgSelector.cc:940
 msgid "Myrlyn Home &Page"
 msgstr "Myrlyn 首頁(&P)"
 
-#: YQPkgSelector.cc:928
+#: YQPkgSelector.cc:942
 msgid "&Help Center"
 msgstr "說明中心(&H)"
 
-#: YQPkgSelector.cc:930
+#: YQPkgSelector.cc:944
 msgid "Customization FAQs"
 msgstr "自訂常見問題"
 
-#: YQPkgSelector.cc:932
+#: YQPkgSelector.cc:946
 msgid "Font Si&ze"
 msgstr "字型大小(&Z)"
 
-#: YQPkgSelector.cc:933
+#: YQPkgSelector.cc:947
 msgid "&GUI Scaling (HiDPI)"
 msgstr "圖形使用者介面縮放 (HiDPI)(&G)"
 
-#: YQPkgSelector.cc:934
+#: YQPkgSelector.cc:948
 msgid "&Dark Theme"
 msgstr "暗色主題(&D)"
 
-#: YQPkgSelector.cc:936
+#: YQPkgSelector.cc:950
 msgid "Root &Authentication"
 msgstr "Root 認證(&A)"
 
-#: YQPkgSelector.cc:937
+#: YQPkgSelector.cc:951
 msgid "Rep&ository Configuration"
 msgstr "套件庫設定(&O)"
 
-#: YQPkgSelector.cc:940
+#: YQPkgSelector.cc:954
 msgid "&Development Status"
 msgstr "開發狀態(&D)"
 
-#: YQPkgSelector.cc:941
+#: YQPkgSelector.cc:955
 msgid "&Latest Release"
 msgstr "最新發行版本(&L)"
 
-#: YQPkgSelector.cc:1183
+#: YQPkgSelector.cc:1198
 msgid "All package dependencies are OK."
 msgstr "所有的套件相依項均沒有問題。"
 
-#: YQPkgSelector.cc:1291
+#: YQPkgSelector.cc:1306
 msgid ""
 "There are pending changes.\n"
 "\n"
@@ -1069,20 +1079,20 @@ msgstr ""
 "重新啟動程式，而所有套件\n"
 "變更將會遺失。\n"
 
-#: YQPkgSelector.cc:1349
+#: YQPkgSelector.cc:1364
 #, qt-format
 msgid "%1 packages will be updated"
 msgstr "將更新 %1 個套件"
 
-#: YQPkgSelector.cc:1379
+#: YQPkgSelector.cc:1394
 msgid "Dist-Upgrade Mode"
 msgstr "發行版本升級模式"
 
-#: YQPkgSelector.cc:1380
+#: YQPkgSelector.cc:1395
 msgid "Package Update Mode"
 msgstr "套件更新模式"
 
-#: YQPkgSelector.cc:1419
+#: YQPkgSelector.cc:1434
 #, fuzzy, qt-format
 msgid ""
 "<p><a href=\"%1\">Switch system packages</a> to the versions in this "
@@ -1091,7 +1101,7 @@ msgstr ""
 "<p><a href=\"repoupgradeadd:///%1\">將系統套件切換</a>至此套件庫 (%2) 中的版"
 "本</p>"
 
-#: YQPkgSelector.cc:1445
+#: YQPkgSelector.cc:1460
 #, fuzzy, qt-format
 msgid ""
 "<p><a href=\"%1\">Cancel switching</a> system packages to versions in "
@@ -1100,7 +1110,7 @@ msgstr ""
 "<p><a href=\"repoupgraderemove:///%1\">取消</a>將系統套件切換至套件庫 %2 中的"
 "版本</p>"
 
-#: YQPkgSelector.cc:1534
+#: YQPkgSelector.cc:1549
 #, qt-format
 msgid ""
 "Can't open zypp history file\n"
@@ -1113,7 +1123,7 @@ msgstr ""
 "\n"
 "沒有權限？"
 
-#: YQPkgSelector.cc:1546
+#: YQPkgSelector.cc:1561
 #, qt-format
 msgid ""
 "Parse error in zypp history file\n"
@@ -1126,7 +1136,7 @@ msgstr ""
 "\n"
 "請檢查記錄檔！"
 
-#: YQPkgSelector.cc:1589 YQPkgSelector.cc:1758
+#: YQPkgSelector.cc:1604 YQPkgSelector.cc:1773
 msgid "Added Subpackages:"
 msgstr "新增的子套件："
 
