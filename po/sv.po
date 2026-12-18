@@ -1,3 +1,20 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: bittin@opensuse.org\n"
+"POT-Creation-Date: 2026-01-24 04:33+0000\n"
+"PO-Revision-Date: 2026-12-19 08:26+0000\n"
+"Last-Translator: bittin <bittin@noreply.codeberg.org>\n"
+"Language-Team: Swedish <https://translate.codeberg.org/projects/myrlyn-lang/"
+"myrlyn-lang/sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
+"X-Qt-Contexts: true\n"
+
 #: MyrlynApp.cc:211
 msgid " [root]"
 msgstr " [root]"
@@ -80,35 +97,35 @@ msgstr "Varning"
 
 #: PkgCategory.cc:324
 msgid "Lib"
-msgstr ""
+msgstr "Lib"
 
 #: PkgCategory.cc:333
 msgid "Graphics Game"
-msgstr ""
+msgstr "Grafikspel"
 
 #: PkgCategory.cc:334
 msgid "Text Mode Game"
-msgstr ""
+msgstr "Textläge spel"
 
 #: PkgCategory.cc:335
 msgid "Game"
-msgstr ""
+msgstr "Spel"
 
 #: PkgCategory.cc:339
 msgid "GUI App"
-msgstr ""
+msgstr "GUI program"
 
 #: PkgCategory.cc:340
 msgid "Desktop App"
-msgstr ""
+msgstr "Skrivbordsprogram"
 
 #: PkgCategory.cc:341
 msgid "TUI App"
-msgstr ""
+msgstr "TUI program"
 
 #: PkgCategory.cc:342
 msgid "App"
-msgstr ""
+msgstr "Program"
 
 #: PkgCommitPage.cc:145 pkg-commit-page.ui:113
 msgid "To Do"
@@ -318,9 +335,8 @@ msgid "Reboot recommended."
 msgstr "Omstart rekommenderas."
 
 #: YQPkgAppFilterView.cc:125
-#, fuzzy
 msgid "Analyzing Packages..."
-msgstr "Alla paket"
+msgstr "Analyserar paket..."
 
 #: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
@@ -559,7 +575,7 @@ msgstr "%1 filer totalt"
 
 #: YQPkgFileListView.cc:179
 msgid "Open package in QDirStat"
-msgstr ""
+msgstr "Öppna paket i QDirStat"
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"
@@ -857,9 +873,8 @@ msgid "Pa&tterns"
 msgstr "Mö&nster"
 
 #: YQPkgSelector.cc:414
-#, fuzzy
 msgid "App &Explorer"
-msgstr "&Expert"
+msgstr "Program &utforskare"
 
 #: YQPkgSelector.cc:424
 msgid "Package Classi&fication"
@@ -1105,8 +1120,8 @@ msgid ""
 "<p><a href=\"%1\">Cancel switching</a> system packages to versions in "
 "repository %2</p>"
 msgstr ""
-"<a href=\"%1\">Avbryt ändringen</a> av system paket till versioner i detta "
-"förådd%2</p>"
+"<p><a href=\"%1\">Avbryt ändringen</a> av system paket till versioner i "
+"detta förådd%2</p>"
 
 #: YQPkgSelector.cc:1549
 #, qt-format
@@ -1359,23 +1374,6 @@ msgstr "Endast paketinstallation/uppdatering"
 #: ZyppHistoryFilterDialog.cc:160
 msgid "Only package removal"
 msgstr "Endast borttagning av paket"
-
-msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: bittin@opensuse.org\n"
-"POT-Creation-Date: 2026-01-24 04:33+0000\n"
-"PO-Revision-Date: 2026-11-28 18:48+0000\n"
-"Last-Translator: bittin <bittin@noreply.codeberg.org>\n"
-"Language-Team: Swedish <https://translate.codeberg.org/projects/myrlyn-lang/"
-"myrlyn-lang/sv/>\n"
-"Language: sv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
-"X-Qt-Contexts: true\n"
 
 #: about-dialog.ui:14
 msgid "About Myrlyn"
