@@ -1,3 +1,42 @@
+# translation of qt-pkg.fi.po to suomi
+# translation of qt-pkg.po to
+# translation of qt-pkg.fi.po to
+# translation of packages-qt.po to
+# translation of packages-qt.fi.po to
+# Finnish message file for YaST2 (@memory@).
+# Copyright (C) 2002 SuSE Linux AG.
+# Copyright (C) 2000, 2001 SuSE GmbH.
+#
+# Michael Hintsala <mhintsa@fi.ibm.com>, 2003. 2001.
+# Jyri Palokangas <jmp@netti.fi>, 2005, 2006, 2007.
+# Ilkka Pirskanen <ilkka.pirskanen@kolumbus.fi>, 2005.
+# Jyri Palokangas <jyri.palokangas@netikka.fi>, 2005.
+# Jouni Hätinen <jounihat@iki.fi>, 2006.
+# Jami Saarikoski <jami.saarikoski@gmail.com>, 2006.
+# Jyri Palokangas <jmp@opensuse.fi>, 2007, 2008.
+# Mikko Piippo <piippo@opensuse.fi>, 2008.
+# Jyri Palokangas <jyri.palokangas@opensuse.org>, 2008, 2009, 2010.
+# Mikko Piippo <mikko.piippo@opensuse.fi>, 2008.
+# Mikko Piippo <piippo@cc.helsinki.fi>, 2008.
+# Jyri Palokangas <jmp@opensuse.org>, 2008, 2010, 2012, 2013, 2014.
+# Katariina Kemppainen <katariina@opensuse.fi>, 2010, 2012.
+# Harri Miettinen <harmie@opensuse.fi>, 2011, 2014.
+msgid ""
+msgstr ""
+"Project-Id-Version: qt-pkg.fi\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-30 02:28+0000\n"
+"PO-Revision-Date: 2026-12-19 08:26+0000\n"
+"Last-Translator: bhasic <bhasic@noreply.codeberg.org>\n"
+"Language-Team: Finnish <https://translate.codeberg.org/projects/myrlyn-lang/"
+"myrlyn-lang/fi/>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
+
 #: MyrlynApp.cc:211
 msgid " [root]"
 msgstr " [root]"
@@ -80,38 +119,35 @@ msgstr "Varoitus"
 
 #: PkgCategory.cc:324
 msgid "Lib"
-msgstr ""
+msgstr "Kirjasto"
 
 #: PkgCategory.cc:333
-#, fuzzy
 msgid "Graphics Game"
-msgstr "Grafiikka"
+msgstr "Graafinen peli"
 
 #: PkgCategory.cc:334
 msgid "Text Mode Game"
-msgstr ""
+msgstr "Tekstipohjainen peli"
 
 #: PkgCategory.cc:335
-#, fuzzy
 msgid "Game"
-msgstr "Pelit"
+msgstr "Peli"
 
 #: PkgCategory.cc:339
 msgid "GUI App"
-msgstr ""
+msgstr "Graafinen sovellus"
 
 #: PkgCategory.cc:340
-#, fuzzy
 msgid "Desktop App"
-msgstr "KDE-työpöytä"
+msgstr "Työpöytäsovellus"
 
 #: PkgCategory.cc:341
 msgid "TUI App"
-msgstr ""
+msgstr "Päätesovellus"
 
 #: PkgCategory.cc:342
 msgid "App"
-msgstr ""
+msgstr "Sovellus"
 
 #: PkgCommitPage.cc:145 pkg-commit-page.ui:113
 msgid "To Do"
@@ -127,11 +163,11 @@ msgstr "Tehty"
 
 #: PkgCommitPage.cc:298 pkg-commit-page.ui:61
 msgid "Hide &Details"
-msgstr "Piilota &Tiedot"
+msgstr "Piilota &tiedot"
 
 #: PkgCommitPage.cc:298
 msgid "Show &Details"
-msgstr "Näytä &Tiedot"
+msgstr "Näytä &tiedot"
 
 #: PkgCommitPage.cc:343
 msgid "Really cancel the current package actions?"
@@ -139,7 +175,7 @@ msgstr "Haluatko todella peruuttaa nykyiset pakettitoiminnot?"
 
 #: PkgCommitPage.cc:544
 msgid "Checking File Conflicts..."
-msgstr "Tarkistetaan Ristiriitoja..."
+msgstr "Tarkistetaan ristiriitoja..."
 
 #: PkgCommitPage.cc:713
 #, qt-format
@@ -153,11 +189,11 @@ msgstr "Virhe asennettaessa pakettia %1"
 
 #: PkgCommitPage.cc:978
 msgid "[Post-transaction scripts]"
-msgstr "[Transaktion jälkeiset skriptit]"
+msgstr "[Transaktion jälkeiset komentosarjat]"
 
 #: PkgCommitPage.cc:1128
 msgid "File Conflict"
-msgstr "Tiedostojen Ristiriita"
+msgstr "Tiedostoristiriita"
 
 #: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgRepoList.cc:48
 #: YQPkgServiceList.cc:46 zypp-history-browser.ui:157
@@ -166,7 +202,7 @@ msgstr "Nimi"
 
 #: QY2DiskUsageList.cc:164
 msgid "Disk Usage"
-msgstr "Levyn Käyttö"
+msgstr "Levytilan käyttö"
 
 #: QY2DiskUsageList.cc:165
 msgid "Free"
@@ -210,15 +246,15 @@ msgstr "Katso myös  'man zypper'"
 
 #: RepoEditDialog.cc:113
 msgid "Add Repository"
-msgstr "Lisää Asennuslähde"
+msgstr "Lisää asennuslähde"
 
 #: RepoEditDialog.cc:113
 msgid "Edit Repository"
-msgstr "Muokkaa Asennuslähdettä"
+msgstr "Muokkaa asennuslähdettä"
 
 #: RepoEditDialog.cc:247
 msgid "Invalid URL: "
-msgstr "Virheellinen Verkko-osoite: "
+msgstr "Virheellinen verkko-osoite: "
 
 #: RepoEditDialog.cc:252
 msgid "Invalid input: "
@@ -239,7 +275,7 @@ msgstr "Käytössä"
 
 #: RepoTable.cc:42
 msgid "Auto-Refresh"
-msgstr "Autom. Virkistys"
+msgstr "Autom. virkistys"
 
 #: RepoTable.cc:43
 msgid "Service"
@@ -321,9 +357,8 @@ msgid "Reboot recommended."
 msgstr "Suositellaan käynnistämään uudelleen."
 
 #: YQPkgAppFilterView.cc:125
-#, fuzzy
 msgid "Analyzing Packages..."
-msgstr "Kaikki Paketit"
+msgstr "Analysoidaan paketteja..."
 
 #: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
@@ -336,7 +371,7 @@ msgstr "(%1 lisää; suorita komento ”%2” nähdäksesi täydellisen muutoslo
 
 #: YQPkgChangesDialog.cc:48
 msgid "Changed Packages"
-msgstr "Muutetut Paketit"
+msgstr "Muutetut paketit"
 
 #: YQPkgChangesDialog.cc:85
 msgid "All"
@@ -348,52 +383,52 @@ msgstr "Käyttäjän valitsema"
 
 #: YQPkgChangesDialog.cc:87 YQPkgSelectorBase.cc:261
 msgid "Automatic Changes"
-msgstr "Automaattiset Muutokset"
+msgstr "Automaattiset muutokset"
 
 #: YQPkgClassificationFilterView.cc:45
 msgid "No Packages"
-msgstr "Ei Paketteja"
+msgstr "Ei paketteja"
 
 #: YQPkgClassificationFilterView.cc:46
 msgid "Recommended Packages"
-msgstr "Suositellut Paketit"
+msgstr "Suositellut paketit"
 
 #: YQPkgClassificationFilterView.cc:47
 msgid "Suggested Packages"
-msgstr "Ehdotetut Paketit"
+msgstr "Ehdotetut paketit"
 
 #: YQPkgClassificationFilterView.cc:48
 msgid "Orphaned Packages"
-msgstr "Orvot Paketit"
+msgstr "Orvot paketit"
 
 #: YQPkgClassificationFilterView.cc:49
 msgid "Unneeded Packages"
-msgstr "Tarpeettomat Paketit"
+msgstr "Tarpeettomat paketit"
 
 #: YQPkgClassificationFilterView.cc:50
 msgid "Multiversion Packages"
-msgstr "Moniversioiset Paketit"
+msgstr "Moniversioiset paketit"
 
 #: YQPkgClassificationFilterView.cc:51
 msgid "Retracted Packages"
-msgstr "Takaisinvedetyt Paketit"
+msgstr "Takaisinvedetyt paketit"
 
 #: YQPkgClassificationFilterView.cc:52
 msgid "Retracted Installed Packages"
-msgstr "Takaisinvedetyt Asennetut Paketit"
+msgstr "Takaisinvedetyt asennetut paketit"
 
 #: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:111
 #: YQPkgSelector.cc:764
 msgid "All Packages"
-msgstr "Kaikki Paketit"
+msgstr "Kaikki paketit"
 
 #: YQPkgClassificationFilterView.cc:82
 msgid "Package Classification"
-msgstr "Pakettiluokka"
+msgstr "Pakettiluokitus"
 
 #: YQPkgConflictDialog.cc:104
 msgid "&OK -- Try Again"
-msgstr "&OK -- Yritä Uudelleen"
+msgstr "&OK -- Yritä uudelleen"
 
 #: YQPkgConflictDialog.cc:116
 msgid "&Expert"
@@ -401,7 +436,7 @@ msgstr "&Asiantuntijatila"
 
 #: YQPkgConflictDialog.cc:129
 msgid "&Save This List to a File..."
-msgstr "&Tallenna Tämä Luettelo Tiedostoon..."
+msgstr "&Tallenna tämä luettelo tiedostoon..."
 
 #: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:673 YQPkgSelector.cc:1315
 #: YQPkgSelectorBase.cc:148 YQPkgSelectorBase.cc:271 YQPkgTextDialog.cc:235
@@ -413,11 +448,11 @@ msgstr "&Peruuta"
 
 #: YQPkgConflictDialog.cc:190
 msgid "Verifying System Dependencies"
-msgstr "Tarkistetaan Järjestelmän Riippuvuudet"
+msgstr "Tarkistetaan järjestelmän riippuvuudet"
 
 #: YQPkgConflictDialog.cc:321
 msgid "Create Dependency Resolver Test Case"
-msgstr "Luo Riippuvuuksien Ratkaisijan Testitapaus"
+msgstr "Luo riippuvuuksien ratkaisijan testitapaus"
 
 #: YQPkgConflictDialog.cc:325
 msgid "You need to run the dependency resolver first."
@@ -454,8 +489,8 @@ msgid ""
 "<p><b>Error</b> creating dependency resolver test case</p><p>Please check "
 "disk space and permissions for <tt>%1</tt></p>"
 msgstr ""
-"<p><b>Virhe</b> luotaessa riippuvuuksien ratkaisijan testitapausta</"
-"p><p>Tarkista levytila ja<tt>%1</tt> oikeudet</p>"
+"<p><b>Virhe</b> luotaessa riippuvuuksien ratkaisijan testitapausta</p><p>"
+"Tarkista levytila ja<tt>%1</tt>:n oikeudet</p>"
 
 #: YQPkgConflictList.cc:138
 msgid "Save conflicts list"
@@ -468,7 +503,7 @@ msgstr "Ei voi avata tiedostoa %1"
 
 #: YQPkgConflictList.cc:247
 msgid "Conflict Resolution:"
-msgstr "Ristiriidan Ratkaisu:"
+msgstr "Ristiriidan ratkaisu:"
 
 #: YQPkgConflictList.cc:287
 #, qt-format
@@ -518,15 +553,15 @@ msgstr "Täydentää:"
 
 #: YQPkgDependenciesView.cc:105 YQPkgTechnicalDetailsView.cc:168
 msgid "<b>Alternate Version</b>"
-msgstr "<b>Vaihtoehtoiset Versiot</b>"
+msgstr "<b>Vaihtoehtoinen versio</b>"
 
 #: YQPkgDependenciesView.cc:106 YQPkgTechnicalDetailsView.cc:169
 msgid "<b>Installed Version</b>"
-msgstr "<b>Asennettu Versio</b>"
+msgstr "<b>Asennettu versio</b>"
 
 #: YQPkgDescriptionDialog.cc:45
 msgid "Package Description"
-msgstr "Paketin Kuvaus"
+msgstr "Paketin kuvaus"
 
 #: YQPkgDescriptionDialog.cc:93 YQPkgDiskUsageList.cc:124
 #: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1605
@@ -554,7 +589,7 @@ msgstr "<b>Varoitus:</b> Levytila on loppumassa!"
 
 #: YQPkgDiskUsageWarningDialog.cc:41
 msgid "Disk Space Warning"
-msgstr "Levytilan Varoitus"
+msgstr "Varoitus levytilasta"
 
 #: YQPkgFileListView.cc:119
 #, qt-format
@@ -563,7 +598,7 @@ msgstr "%1 tiedostoa yhteensä"
 
 #: YQPkgFileListView.cc:179
 msgid "Open package in QDirStat"
-msgstr ""
+msgstr "Avaa paketti QDirStatissa"
 
 #: YQPkgFilterTab.cc:124
 msgid "&View"
@@ -600,15 +635,15 @@ msgstr "Yhteenveto"
 
 #: YQPkgList.cc:54
 msgid "Installed (Available)"
-msgstr "Asennettu (Saatavilla)"
+msgstr "Asennettu (saatavilla)"
 
 #: YQPkgList.cc:58
 msgid "Avail. Ver."
-msgstr "Saatavilla oleva Versio"
+msgstr "Saatavilla ver."
 
 #: YQPkgList.cc:61
 msgid "Inst. Ver."
-msgstr "Asennettu Versio"
+msgstr "Asennettu ver."
 
 #: YQPkgList.cc:67 YQPkgProductList.cc:37 YQPkgVersionsView.cc:268
 #: zypp-history-browser.ui:162
@@ -621,12 +656,12 @@ msgstr "Koko"
 
 #: YQPkgList.cc:436 YQPkgObjList.cc:477 YQPkgPatchList.cc:387
 msgid "&All in This List"
-msgstr "&Kaikki Tästä Luettelosta"
+msgstr "&Kaikki tästä luettelosta"
 
 #: YQPkgList.cc:575
 #, qt-format
 msgid "Installed Version: %1"
-msgstr "Asennettu Versio: %1"
+msgstr "Asennettu versio: %1"
 
 #: YQPkgList.cc:593
 msgid "same"
@@ -643,7 +678,7 @@ msgstr "vanhempi"
 #: YQPkgList.cc:599
 #, qt-format
 msgid "Available Version: %1 (%2)"
-msgstr "Saatavilla oleva Versio: %1 (%2)"
+msgstr "Saatavilla versio: %1 (%2)"
 
 #: YQPkgList.cc:603
 msgid "Not available for installation"
@@ -663,15 +698,15 @@ msgstr "Pidä"
 
 #: YQPkgObjList.cc:229 status-filter-view.ui:210
 msgid "Do Not Install"
-msgstr "Älä Asenna"
+msgstr "Älä asenna"
 
 #: YQPkgObjList.cc:230
 msgid "Protected -- Do Not Modify"
-msgstr "Suojattu -- Älä Muokkaa"
+msgstr "Suojattu --älä muokkaa"
 
 #: YQPkgObjList.cc:231
 msgid "Taboo -- Never Install"
-msgstr "Tabu -- Älä Asenna Koskaan"
+msgstr "Tabu -- älä asenna koskaan"
 
 #: YQPkgObjList.cc:232 status-filter-view.ui:83
 msgid "Update"
@@ -679,7 +714,7 @@ msgstr "Päivitä"
 
 #: YQPkgObjList.cc:234
 msgid "Autodelete"
-msgstr "Automaattinen poisto"
+msgstr "Automaattinen poistaminen"
 
 #: YQPkgObjList.cc:235
 msgid "Autoinstall"
@@ -707,23 +742,23 @@ msgstr "(riippuvuusvaatimuksista)"
 
 #: YQPkgPatchFilterView.cc:59
 msgid "&Show Patch Category:"
-msgstr "&Näytä Korjauksen Luokka:"
+msgstr "&Näytä paikkauksen luokitus:"
 
 #: YQPkgPatchFilterView.cc:65
 msgid "Needed Patches"
-msgstr "Tarvittavat Korjaukset"
+msgstr "Tarvittavat paikkaukset"
 
 #: YQPkgPatchFilterView.cc:66
 msgid "Unneeded Patches"
-msgstr "Tarpeettomat Korjaukset"
+msgstr "Tarpeettomat paikkaukset"
 
 #: YQPkgPatchFilterView.cc:67
 msgid "All Patches"
-msgstr "Kaikki Korjaukset"
+msgstr "Kaikki paikkaukset"
 
 #: YQPkgPatchFilterView.cc:79
 msgid "Patch Description"
-msgstr "Korjauksen Kuvaus"
+msgstr "Paikkauksen kuvaus"
 
 #: YQPkgPatchList.cc:589
 msgid "YaST"
@@ -779,11 +814,11 @@ msgstr "Valmistaja"
 
 #: YQPkgRepoFilterView.cc:92
 msgid "Protect All"
-msgstr "Suojaa Kaikki"
+msgstr "Suojaa kaikki"
 
 #: YQPkgRepoFilterView.cc:99
 msgid "Un-Protect All"
-msgstr "Poista Suojaukset Kaikista"
+msgstr "Poista suojaukset kaikista"
 
 #: YQPkgRpmGroupsFilterView.cc:32
 msgid "RPM Groups"
@@ -806,7 +841,7 @@ msgstr "Havaittu: %1"
 
 #: YQPkgSearchFilterView.cc:444
 msgid "No Results."
-msgstr "Ei Tuloksia."
+msgstr "Ei tuloksia."
 
 #: YQPkgSearchFilterView.cc:459
 msgid "Query Error"
@@ -814,15 +849,15 @@ msgstr "Kyselyvirhe"
 
 #: YQPkgSecondaryFilterView.cc:83
 msgid "&Secondary Filter:"
-msgstr "&Toissijainen Suodin:"
+msgstr "&Toissijainen suodatin:"
 
 #: YQPkgSecondaryFilterView.cc:122
 msgid "Installed Packages"
-msgstr "Asennetut Paketit"
+msgstr "Asennetut paketit"
 
 #: YQPkgSecondaryFilterView.cc:133
 msgid "Not Installed Packages"
-msgstr "Asentamattomat Paketit"
+msgstr "Asentamattomat paketit"
 
 #: YQPkgSecondaryFilterView.cc:149
 msgid "Search"
@@ -838,7 +873,7 @@ msgstr "&Etsi"
 
 #: YQPkgSelector.cc:345 YQPkgSelector.cc:1331
 msgid "Patc&hes"
-msgstr "&Korjaukset"
+msgstr "&Paikkaukset"
 
 #: YQPkgSelector.cc:357 YQPkgSelector.cc:1332
 msgid "&Updates"
@@ -854,20 +889,19 @@ msgstr "&RPM-ryhmät"
 
 #: YQPkgSelector.cc:390
 msgid "Repository Index Ser&vices"
-msgstr "A&sennuslähteiden Hakemistopalvelut"
+msgstr "A&sennuslähteiden hakemistopalvelut"
 
 #: YQPkgSelector.cc:403
 msgid "Pa&tterns"
 msgstr "&Ohjelmistoryhmät"
 
 #: YQPkgSelector.cc:414
-#, fuzzy
 msgid "App &Explorer"
-msgstr "&Asiantuntijatila"
+msgstr "Sovelluss&elain"
 
 #: YQPkgSelector.cc:424
 msgid "Package Classi&fication"
-msgstr "Pakettiluokat"
+msgstr "Pakettien luokittelu"
 
 #: YQPkgSelector.cc:435
 msgid "&Languages"
@@ -875,7 +909,7 @@ msgstr "Ki&elet"
 
 #: YQPkgSelector.cc:445
 msgid "Installation Su&mmary"
-msgstr "&Yhteenveto Asennuksesta"
+msgstr "Asennuksen &yhteenveto"
 
 #: YQPkgSelector.cc:573
 msgid "Description"
@@ -883,7 +917,7 @@ msgstr "Kuvaus"
 
 #: YQPkgSelector.cc:585
 msgid "Technical Data"
-msgstr "Tekniset Tiedot"
+msgstr "Tekniset tiedot"
 
 #: YQPkgSelector.cc:612
 msgid "Versions"
@@ -911,11 +945,11 @@ msgstr "&Tiedosto"
 
 #: YQPkgSelector.cc:725
 msgid "&Accept Changes"
-msgstr "&Hyväksy Muutokset"
+msgstr "&Hyväksy muutokset"
 
 #: YQPkgSelector.cc:727
 msgid "&Quit - Discard Changes"
-msgstr "&Lopeta - Hylkää Muutokset"
+msgstr "&Lopeta - hylkää muutokset"
 
 #: YQPkgSelector.cc:739
 msgid "&Package"
@@ -923,7 +957,7 @@ msgstr "&Paketti"
 
 #: YQPkgSelector.cc:788
 msgid "Patch"
-msgstr "Korjaus"
+msgstr "Paikkaus"
 
 #: YQPkgSelector.cc:814
 msgid "&Dependencies"
@@ -931,15 +965,15 @@ msgstr "&Riippuvuudet"
 
 #: YQPkgSelector.cc:816
 msgid "&Check Now"
-msgstr "Tar&kista Heti"
+msgstr "Tar&kista heti"
 
 #: YQPkgSelector.cc:818
 msgid "&Autocheck"
-msgstr "A&utomaattinen Tarkistus"
+msgstr "A&utomaattinen tarkistus"
 
 #: YQPkgSelector.cc:822
 msgid "Install &Recommended Packages"
-msgstr "Asenna &Suositellut Paketit"
+msgstr "Asenna &suositellut paketit"
 
 #: YQPkgSelector.cc:835
 msgid "&Options"
@@ -955,7 +989,7 @@ msgstr "Näytä -&debuginfo/-debugsource-paketit"
 
 #: YQPkgSelector.cc:858
 msgid "&System Verification Mode"
-msgstr "&Järjestelmän Varmistamistila"
+msgstr "&Järjestelmän varmistamistila"
 
 #: YQPkgSelector.cc:865
 msgid "Options for this run only"
@@ -975,39 +1009,39 @@ msgstr "&Lisäasetukset"
 
 #: YQPkgSelector.cc:887
 msgid "C&onfigure Repositories..."
-msgstr "M&ääritä Asennuslähteet..."
+msgstr "M&ääritä asennuslähteet..."
 
 #: YQPkgSelector.cc:893
 msgid "Show &Products"
-msgstr "Näytä &Tuotteet"
+msgstr "Näytä &tuotteet"
 
 #: YQPkgSelector.cc:894
 msgid "Show Package &Changes"
-msgstr "Näytä Pakettien &Muutokset"
+msgstr "Näytä pakettien &muutokset"
 
 #: YQPkgSelector.cc:896
 msgid "Show &History"
-msgstr "Näytä &Historiatiedot"
+msgstr "Näytä &historiatiedot"
 
 #: YQPkgSelector.cc:903
 msgid "Install All Matching -devel Packages"
-msgstr "Asenna Kaikki Sopivat -devel-paketit"
+msgstr "Asenna kaikki vastaavat -devel-paketit"
 
 #: YQPkgSelector.cc:906
 msgid "Install All Matching -debuginfo Packages"
-msgstr "Asenna Kaikki Sopivat -debuginfo-paketit"
+msgstr "Asenna kaikki vastaavat -debuginfo-paketit"
 
 #: YQPkgSelector.cc:909
 msgid "Install All Matching -debugsource Packages"
-msgstr "Asenna Kaikki Sopivat -debugsource-paketit"
+msgstr "Asenna kaikki vastaavat -debugsource-paketit"
 
 #: YQPkgSelector.cc:911
 msgid "Install All Matching Recommended Packages"
-msgstr "Asenna Kaikki Sopivat Suositellut Paketit"
+msgstr "Asenna kaikki vastaavat suositellut paketit"
 
 #: YQPkgSelector.cc:917
 msgid "Generate Dependency Resolver &Test Case"
-msgstr "Luo &Riippuvuuksien Ratkaisijan Testitapaus"
+msgstr "Luo &riippuvuuksien ratkaisijan testitapaus"
 
 #: YQPkgSelector.cc:930
 msgid "H&elp"
@@ -1023,7 +1057,7 @@ msgstr "Tietoa &Qt:stä"
 
 #: YQPkgSelector.cc:940
 msgid "Myrlyn Home &Page"
-msgstr "Myrlynin &Kotisivu"
+msgstr "Myrlynin &kotisivu"
 
 #: YQPkgSelector.cc:942
 msgid "&Help Center"
@@ -1031,7 +1065,7 @@ msgstr "&Tukikeskus"
 
 #: YQPkgSelector.cc:944
 msgid "Customization FAQs"
-msgstr "UKK Kustomoinnista"
+msgstr "UKK kustomoinnista"
 
 #: YQPkgSelector.cc:946
 msgid "Font Si&ze"
@@ -1039,27 +1073,27 @@ msgstr "&Fonttikoko"
 
 #: YQPkgSelector.cc:947
 msgid "&GUI Scaling (HiDPI)"
-msgstr "Käyttöliittymän &Skaalaus (HiDPI)"
+msgstr "Käyttöliittymän &skaalaus (HiDPI)"
 
 #: YQPkgSelector.cc:948
 msgid "&Dark Theme"
-msgstr "Tumma T&eema"
+msgstr "Tumma t&eema"
 
 #: YQPkgSelector.cc:950
 msgid "Root &Authentication"
-msgstr "&Root Todennus"
+msgstr "&Root-todennus"
 
 #: YQPkgSelector.cc:951
 msgid "Rep&ository Configuration"
-msgstr "Asennuslähteiden M&ääritys"
+msgstr "Asennuslähteiden m&ääritys"
 
 #: YQPkgSelector.cc:954
 msgid "&Development Status"
-msgstr "Ke&hityksen Tilanne"
+msgstr "Ke&hityksen tilanne"
 
 #: YQPkgSelector.cc:955
 msgid "&Latest Release"
-msgstr "&Uusin Julkaisu"
+msgstr "&Uusin julkaisu"
 
 #: YQPkgSelector.cc:1198
 msgid "All package dependencies are OK."
@@ -1088,29 +1122,29 @@ msgstr "%1 pakettia päivitetään"
 
 #: YQPkgSelector.cc:1394
 msgid "Dist-Upgrade Mode"
-msgstr "Jakelun Päivitystila"
+msgstr "Jakelupäivitystila"
 
 #: YQPkgSelector.cc:1395
 msgid "Package Update Mode"
-msgstr "Pakettien Päivitystila"
+msgstr "Pakettien päivitystila"
 
 #: YQPkgSelector.cc:1434
-#, fuzzy, qt-format
+#, qt-format
 msgid ""
 "<p><a href=\"%1\">Switch system packages</a> to the versions in this "
 "repository (%2)</p>"
 msgstr ""
-"<p><a href=\"repoupgradeadd:///%1\">Vaihda järjestelmäpaketit</a> tämän "
-"asennuslähteen versioihin (%2)</p>"
+"<p><a href=\"%1\">Vaihda järjestelmäpaketit</a> tämän asennuslähteen "
+"versioihin (%2)</p>"
 
 #: YQPkgSelector.cc:1460
-#, fuzzy, qt-format
+#, qt-format
 msgid ""
 "<p><a href=\"%1\">Cancel switching</a> system packages to versions in "
 "repository %2</p>"
 msgstr ""
-"<p><a href=\"repoupgraderemove:///%1\">Keskeytä järjestelmäpakettien "
-"vaihtaminen</a> asennuslähteen%2 versioihin</p>"
+"<p><a href=\"%1\">Peruuta järjestelmäpakettien vaihtamineng</a> "
+"asennuslähteen versioihin%2</p>"
 
 #: YQPkgSelector.cc:1549
 #, qt-format
@@ -1140,7 +1174,7 @@ msgstr ""
 
 #: YQPkgSelector.cc:1604 YQPkgSelector.cc:1773
 msgid "Added Subpackages:"
-msgstr "Lisätyt Alipaketit:"
+msgstr "Lisätyt alipaketit:"
 
 #: YQPkgSelectorBase.cc:120
 msgid "System dependencies verify OK."
@@ -1165,7 +1199,7 @@ msgstr ""
 
 #: YQPkgSelectorBase.cc:148
 msgid "C&ontinue Anyway"
-msgstr "&Jatka Tästä Huolimatta"
+msgstr "&Jatka tästä huolimatta"
 
 #: YQPkgSelectorBase.cc:160
 msgid "The following items will be changed: "
@@ -1307,7 +1341,7 @@ msgstr ""
 
 #: YQPkgVersionsView.cc:652
 msgid "Incompatible Package Versions"
-msgstr "Yhteensopimattomat Paketin Versiot"
+msgstr "Yhteensopimattomat pakettiversiot"
 
 #: ZyppHistoryBrowser.cc:467
 #, qt-format
@@ -1332,20 +1366,20 @@ msgstr "As.lähteen Alias  %1 -> %2"
 #: ZyppHistoryBrowser.cc:504
 #, qt-format
 msgid "Patch %1"
-msgstr "Korjaus %1"
+msgstr "Paikkaus %1"
 
 #: ZyppHistoryBrowser.cc:628
 #, qt-format
 msgid "<b>Filter:</b> %1"
-msgstr "<b>Suodin:</b> %1"
+msgstr "<b>Suodatin:</b> %1"
 
 #: ZyppHistoryBrowser.cc:630
 msgid "<i>No Filter</i>"
-msgstr "<i>Ei Suodinta</i>"
+msgstr "<i>Ei suodatinta</i>"
 
 #: ZyppHistoryFilter.cc:26
 msgid "Only repo events"
-msgstr "Vain as.lähde-tapahtumat"
+msgstr "Vain as.lähdetapahtumat"
 
 #: ZyppHistoryFilter.cc:57
 #, qt-format
@@ -1363,46 +1397,7 @@ msgstr "Vain paketin asennus / päivitys"
 
 #: ZyppHistoryFilterDialog.cc:160
 msgid "Only package removal"
-msgstr "Vain paketin poisto"
-
-# translation of qt-pkg.fi.po to suomi
-# translation of qt-pkg.po to
-# translation of qt-pkg.fi.po to
-# translation of packages-qt.po to
-# translation of packages-qt.fi.po to
-# Finnish message file for YaST2 (@memory@).
-# Copyright (C) 2002 SuSE Linux AG.
-# Copyright (C) 2000, 2001 SuSE GmbH.
-#
-# Michael Hintsala <mhintsa@fi.ibm.com>, 2003. 2001.
-# Jyri Palokangas <jmp@netti.fi>, 2005, 2006, 2007.
-# Ilkka Pirskanen <ilkka.pirskanen@kolumbus.fi>, 2005.
-# Jyri Palokangas <jyri.palokangas@netikka.fi>, 2005.
-# Jouni Hätinen <jounihat@iki.fi>, 2006.
-# Jami Saarikoski <jami.saarikoski@gmail.com>, 2006.
-# Jyri Palokangas <jmp@opensuse.fi>, 2007, 2008.
-# Mikko Piippo <piippo@opensuse.fi>, 2008.
-# Jyri Palokangas <jyri.palokangas@opensuse.org>, 2008, 2009, 2010.
-# Mikko Piippo <mikko.piippo@opensuse.fi>, 2008.
-# Mikko Piippo <piippo@cc.helsinki.fi>, 2008.
-# Jyri Palokangas <jmp@opensuse.org>, 2008, 2010, 2012, 2013, 2014.
-# Katariina Kemppainen <katariina@opensuse.fi>, 2010, 2012.
-# Harri Miettinen <harmie@opensuse.fi>, 2011, 2014.
-msgid ""
-msgstr ""
-"Project-Id-Version: qt-pkg.fi\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-30 02:28+0000\n"
-"PO-Revision-Date: 2026-11-25 11:27+0000\n"
-"Last-Translator: Sauerlandlinux <Sauerlandlinux@gmx.de>\n"
-"Language-Team: Finnish <https://translate.codeberg.org/projects/myrlyn-lang/"
-"myrlyn-lang/fi/>\n"
-"Language: fi\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+msgstr "Vain paketin poistaminen"
 
 #: about-dialog.ui:14
 msgid "About Myrlyn"
@@ -1427,7 +1422,7 @@ msgid ""
 "dependencies."
 msgstr ""
 "Myrlyn on graafinen pakettienhallintaohjelma, jolla voi valita\n"
-"ohjelmistopaketteja ja -kaavoja asennusta,\n"
+"ohjelmistopaketteja ja -ryhmiä asennusta,\n"
 "päivitystä ja poistamista varten.\n"
 "\n"
 "Se käyttää libzypp:tä taustapalvelimena ja Qt:tä\n"
@@ -1458,7 +1453,7 @@ msgstr "GPG-avain"
 
 #: expired-gpg-key-dialog.ui:41
 msgid "## Expired Repository GPG Key"
-msgstr "## Asennuslähteen GPG-avaimen Voimassaolo Päättynyt"
+msgstr "## Asennuslähteen GPG-avaimen voimassaolo päättynyt"
 
 #: expired-gpg-key-dialog.ui:81 repo-gpg-key-import-dialog.ui:133
 msgid "**Fingerprint:**"
@@ -1474,11 +1469,11 @@ msgstr "**Luotu:**"
 
 #: expired-gpg-key-dialog.ui:169
 msgid "**Expired:**"
-msgstr "**Voimassaolo Päättynyt:**"
+msgstr "**Voimassaolo päättynyt:**"
 
 #: expired-gpg-key-dialog.ui:195 repo-gpg-key-import-dialog.ui:159
 msgid "**Key Name:**"
-msgstr "**Avaimen Nimi:**"
+msgstr "**Avaimen nimi:**"
 
 #: expired-gpg-key-dialog.ui:229
 msgid ""
@@ -1494,7 +1489,7 @@ msgstr ""
 
 #: expired-gpg-key-dialog.ui:275
 msgid "&Delete Key"
-msgstr "&Poista Avain"
+msgstr "&Poista avain"
 
 #: init-repos-page.ui:15 pkg-commit-page.ui:15 search-filter-view.ui:14
 #: status-filter-view.ui:14 summary-page.ui:15 updates-filter-view.ui:14
@@ -1503,11 +1498,11 @@ msgstr "Lomake"
 
 #: init-repos-page.ui:36
 msgid "Initializing Repositories"
-msgstr "Alustetaan Asennuslähteitä"
+msgstr "Alustetaan asennuslähteitä"
 
 #: ../aux/myrlyn-askpass.ui:14
 msgid "Myrlyn-Password"
-msgstr "Myrlyn-Salasana"
+msgstr "Myrlyn-salasana"
 
 #: ../aux/myrlyn-askpass.ui:35
 msgid "### Authentication for Myrlyn"
@@ -1523,7 +1518,7 @@ msgstr "Salasana"
 
 #: pkg-commit-page.ui:41
 msgid "Installing / Removing Packages"
-msgstr "Asennetaan / Poistetaan Paketteja"
+msgstr "Asennetaan / poistetaan paketteja"
 
 #: pkg-commit-page.ui:282
 msgid "Doing"
@@ -1531,7 +1526,7 @@ msgstr "Tekeillä"
 
 #: pkg-commit-page.ui:548
 msgid "Show &Summary Page"
-msgstr "Näytä &Yhteenvetosivu"
+msgstr "Näytä &yhteenvetosivu"
 
 #: progress-dialog.ui:14
 msgid "Working..."
@@ -1543,11 +1538,11 @@ msgstr "&Sulje"
 
 #: repo-config.ui:14
 msgid "Repository Configuration"
-msgstr "Asennuslähteiden Määritys"
+msgstr "Asennuslähteiden määritys"
 
 #: repo-config.ui:41
 msgid "**Repository Configuration**"
-msgstr "**Asennuslähteiden Määritys**"
+msgstr "**Asennuslähteiden määritys**"
 
 #: repo-config.ui:94
 msgid "**PackMan**"
@@ -1555,7 +1550,7 @@ msgstr "**PackMan**"
 
 #: repo-config.ui:154
 msgid "Raw URL:"
-msgstr "Raaka Verkko-osoite:"
+msgstr "Raaka verkko-osoite:"
 
 #: repo-config.ui:208
 msgid "&Priority:"
@@ -1567,7 +1562,7 @@ msgstr "&Käytössä"
 
 #: repo-config.ui:258
 msgid "Auto-Re&fresh"
-msgstr "&Autom. Päivitys"
+msgstr "&Autom. virkistys"
 
 #: repo-config.ui:281
 msgid "1: highest; 200: lowest"
@@ -1591,11 +1586,11 @@ msgstr "<i>Uudelleenkäynnistys tarvitaan!</i>"
 
 #: repo-edit-add.ui:98
 msgid "Custom &Repository"
-msgstr "&Mukautettu Asennuslähde"
+msgstr "&Mukautettu asennuslähde"
 
 #: repo-edit-add.ui:108
 msgid "Co&mmunity Repository"
-msgstr "&Yhteisön Asennuslähde"
+msgstr "&Yhteisön asennuslähde"
 
 #: repo-edit-add.ui:254 search-filter-view.ui:87
 msgid "&Name"
@@ -1603,15 +1598,15 @@ msgstr "&Nimi"
 
 #: repo-edit-add.ui:270
 msgid "Repository Name"
-msgstr "Asennuslähteen Nimi"
+msgstr "Asennuslähteen nimi"
 
 #: repo-edit-add.ui:302
 msgid "Raw &URL"
-msgstr "Raaka &Verkko-osoite"
+msgstr "Raaka &verkko-osoite"
 
 #: repo-gpg-key-import-dialog.ui:41
 msgid "## Import Untrusted GPG Key"
-msgstr "## Tuo Epäluotettava GPG-avain"
+msgstr "## Tuo epäluotettava GPG-avain"
 
 #: repo-gpg-key-import-dialog.ui:81
 msgid "**Repository:**"
@@ -1623,11 +1618,11 @@ msgstr "**Verkko-osoite:**"
 
 #: repo-gpg-key-import-dialog.ui:185
 msgid "**Key Algorithm:**"
-msgstr "**Avaimen Algoritmi:**"
+msgstr "**Avaimen algoritmi:**"
 
 #: repo-gpg-key-import-dialog.ui:263
 msgid "**Expires:**"
-msgstr "**Voimassaolo Päättyy:**"
+msgstr "**Voimassaolo päättyy:**"
 
 #: repo-gpg-key-import-dialog.ui:322
 msgid "&Trust"
@@ -1635,11 +1630,11 @@ msgstr "&Luota"
 
 #: search-filter-view.ui:43
 msgid "Search Text or Pattern"
-msgstr "Hae Tekstiä tai Ohjelmistoryhmää"
+msgstr "Hae tekstiä tai ohjelmistoryhmää"
 
 #: search-filter-view.ui:78
 msgid "Search In"
-msgstr "Sisällytä Hakuun"
+msgstr "Sisällytä hakuun"
 
 #: search-filter-view.ui:97
 msgid "Su&mmary"
@@ -1651,15 +1646,15 @@ msgstr "K&uvaus"
 
 #: search-filter-view.ui:127
 msgid "RPM P&rovides"
-msgstr "RPM Tar&joaa"
+msgstr "RPM tar&joaa"
 
 #: search-filter-view.ui:134
 msgid "RPM Re&quires"
-msgstr "RPM &Vaatii"
+msgstr "RPM &vaatii"
 
 #: search-filter-view.ui:141
 msgid "RPM Recommends"
-msgstr "RPM Suosittelee"
+msgstr "RPM suosittelee"
 
 #: search-filter-view.ui:164
 msgid "File &List"
@@ -1667,7 +1662,7 @@ msgstr "Tiedosto&luettelo"
 
 #: search-filter-view.ui:198
 msgid "Searc&h Mode:"
-msgstr "&Hakutapa:"
+msgstr "&Hakutila:"
 
 #: search-filter-view.ui:209 zypp-history-filter-dialog.ui:93
 #: zypp-history-filter-dialog.ui:184
@@ -1687,17 +1682,17 @@ msgstr "Alkaa"
 #: search-filter-view.ui:224 zypp-history-filter-dialog.ui:108
 #: zypp-history-filter-dialog.ui:199
 msgid "Exact Match"
-msgstr "Tarkka Vastaavuus"
+msgstr "Tarkka vastaavuus"
 
 #: search-filter-view.ui:229 zypp-history-filter-dialog.ui:113
 #: zypp-history-filter-dialog.ui:204
 msgid "Wildcards"
-msgstr "Käytä Jokerimerkkejä"
+msgstr "Käytä jokerimerkkejä"
 
 #: search-filter-view.ui:234 zypp-history-filter-dialog.ui:118
 #: zypp-history-filter-dialog.ui:209
 msgid "Regular Expression"
-msgstr "Käytä Säännöllisiä Lausekkeita"
+msgstr "Käytä säännöllisiä lausekkeita"
 
 #: search-filter-view.ui:244
 msgid "Detected:"
@@ -1713,19 +1708,19 @@ msgstr "..."
 
 #: search-filter-view.ui:295
 msgid "Case Sens&itive"
-msgstr "&Kirjainkoon Huomioiva"
+msgstr "&Kirjainkoon huomioiva"
 
 #: status-filter-view.ui:32
 msgid "Show Packages with Status"
-msgstr "Näytä Paketit, joiden Tila"
+msgstr "Näytä paketit, joiden tila on"
 
 #: status-filter-view.ui:103
 msgid "Auto-Install"
-msgstr "Autom. Asennus"
+msgstr "Autom. asennus"
 
 #: status-filter-view.ui:123
 msgid "Auto-Update"
-msgstr "Autom. Päivitys"
+msgstr "Autom. päivitys"
 
 #: status-filter-view.ui:143
 msgid "Taboo"
@@ -1737,7 +1732,7 @@ msgstr "Suojattu"
 
 #: status-filter-view.ui:279
 msgid "Auto-Delete"
-msgstr "Autom. Poisto"
+msgstr "Autom. poistaminen"
 
 #: status-filter-view.ui:302
 msgid "<i>Middle-click on a status to show only this one</i>"
@@ -1750,7 +1745,7 @@ msgstr "Oletukset"
 
 #: status-filter-view.ui:361 updates-filter-view.ui:242
 msgid "Refresh List"
-msgstr "Virkistä Luettelo"
+msgstr "Virkistä luettelo"
 
 #: summary-page.ui:95
 msgid "Automatically closing in"
@@ -1782,7 +1777,7 @@ msgstr ""
 
 #: updates-filter-view.ui:98
 msgid "Pac&kage Update"
-msgstr "Pakett&ien Päivitys"
+msgstr "Pakett&ien päivitys"
 
 #: updates-filter-view.ui:120
 msgid ""
@@ -1798,7 +1793,7 @@ msgstr ""
 
 #: updates-filter-view.ui:172
 msgid "D&ist-Upgrade"
-msgstr "&Jakelun Päivitys"
+msgstr "&Jakelupäivitys"
 
 #: updates-filter-view.ui:194
 msgid ""
@@ -1814,25 +1809,26 @@ msgstr ""
 "voidaan päivittää ilman riippuvuusongelmia.\n"
 "\n"
 "Tässä otetaan huomioon pakettien jakautumiset, pakettien "
-"uudelleennimeämiset, kaavojen päivitykset ja muut vastaavat seikat.\n"
+"uudelleennimeämiset, ohjelmistoryhmien päivitykset ja muut vastaavat "
+"seikat.\n"
 "\n"
 "Tämä vastaa ”zypper dup” -komentoa."
 
 #: zypp-history-browser.ui:14
 msgid "Zypp History"
-msgstr "Zypp Historia"
+msgstr "Zypp-historia"
 
 #: zypp-history-browser.ui:66
 msgid "**Zypp History**"
-msgstr "**Zypp Historia**"
+msgstr "**Zypp-historia**"
 
 #: zypp-history-browser.ui:92
 msgid "No Filter"
-msgstr "Ei Suodinta"
+msgstr "Ei suodatinta"
 
 #: zypp-history-browser.ui:108
 msgid "Cl&ear Filter"
-msgstr "&Tyhjennä Suodin"
+msgstr "&Tyhjennä suodatin"
 
 #: zypp-history-browser.ui:115
 msgid "&Filter..."
@@ -1852,43 +1848,45 @@ msgstr "As.lähde"
 
 #: zypp-history-browser.ui:199
 msgid "Sho&w (+/-) Count"
-msgstr "&Näytä (+/-) Lukumäärä"
+msgstr "&Näytä (+/-) lukumäärä"
 
 #: zypp-history-filter-dialog.ui:14
 msgid "Zypp History Filter"
-msgstr "Zypp Historian Suodatin"
+msgstr "Zypp-historian suodatin"
 
 #: zypp-history-filter-dialog.ui:38
 msgid "**Zypp History Filter**"
-msgstr "**Zypp Historian Suodatin**"
+msgstr "**Zypp-historian suodatin**"
 
 #: zypp-history-filter-dialog.ui:51
 msgid "Package by &Name"
-msgstr "Paketti &Nimen mukaan"
+msgstr "Paketti &nimen mukaan"
 
 #: zypp-history-filter-dialog.ui:76
 msgid "Package Name or Pattern"
-msgstr "Paketin Nimi tai Ohjelmistoryhmä"
+msgstr "Paketin nimi tai ohjelmistoryhmä"
 
 #: zypp-history-filter-dialog.ui:142
 msgid "Package by &Repository"
-msgstr "Paketti A&sennuslähteen mukaan"
+msgstr "Paketti a&sennuslähteen mukaan"
 
 #: zypp-history-filter-dialog.ui:167
 msgid "Repo Alias or Pattern"
-msgstr "Asennuslähteen Alias tai Ohjelmistoryhmä"
+msgstr "Asennuslähteen alias tai ohjelmistoryhmä"
 
 #: zypp-history-filter-dialog.ui:233
 msgid "Package &Install / Update"
-msgstr "Paketin &Asennus / Päivitys"
+msgstr "Paketin &asennus / päivitys"
 
 #: zypp-history-filter-dialog.ui:240
 msgid "Package Re&move"
-msgstr "Paketin &Poisto"
+msgstr "Paketin &poistaminen"
 
 #: zypp-history-filter-dialog.ui:247
 msgid "Repository &Add / Remove / Change URL / Change Alias"
-msgstr "Asennuslähteen &Lisäys / Poisto / URL:n Muutos / Aliaksen Muutos"
+msgstr ""
+"Asennuslähteen &lisääminen / poistaminen / URL:n muuttaminen / aliaksen "
+"muuttaminen"
 
 #~ msgid "&Update Problems"
 #~ msgstr "&Päivitysongelmat"
