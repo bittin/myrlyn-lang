@@ -78,35 +78,35 @@ msgstr ""
 msgid "Warning"
 msgstr "Varning"
 
-#: PkgCategory.cc:324
+#: PkgCategory.cc:325
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:333
+#: PkgCategory.cc:334
 msgid "Graphics Game"
 msgstr ""
 
-#: PkgCategory.cc:334
+#: PkgCategory.cc:335
 msgid "Text Mode Game"
 msgstr ""
 
-#: PkgCategory.cc:335
+#: PkgCategory.cc:336
 msgid "Game"
 msgstr ""
 
-#: PkgCategory.cc:339
+#: PkgCategory.cc:340
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:340
+#: PkgCategory.cc:341
 msgid "Desktop App"
 msgstr ""
 
-#: PkgCategory.cc:341
+#: PkgCategory.cc:342
 msgid "TUI App"
 msgstr ""
 
-#: PkgCategory.cc:342
+#: PkgCategory.cc:343
 msgid "App"
 msgstr ""
 
@@ -156,8 +156,8 @@ msgstr "[Skript efter transaktioner]"
 msgid "File Conflict"
 msgstr "Filkonflikt"
 
-#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgRepoList.cc:48
-#: YQPkgServiceList.cc:46 zypp-history-browser.ui:157
+#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:210
+#: YQPkgRepoList.cc:48 YQPkgServiceList.cc:46 zypp-history-browser.ui:157
 msgid "Name"
 msgstr "Namn"
 
@@ -317,10 +317,94 @@ msgstr "(%1 mer)"
 msgid "Reboot recommended."
 msgstr "Omstart rekommenderas."
 
-#: YQPkgAppFilterView.cc:125
+#: YQPkgAppFilterView.cc:237
 #, fuzzy
 msgid "Analyzing Packages..."
 msgstr "Alla paket"
+
+#: YQPkgAppFilterView.cc:275
+msgid "Apps"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:276
+msgid "GUI Apps"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:277 YQPkgAppFilterView.cc:302
+msgid "Qt / KDE"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:278 YQPkgAppFilterView.cc:303
+msgid "KDE"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:279 YQPkgAppFilterView.cc:304
+msgid "Pure Qt"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:280 YQPkgAppFilterView.cc:305
+msgid "Gtk"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:282
+msgid "Legacy GUI"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:283
+msgid "Athena 3D"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:284
+msgid "Athena"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:285
+msgid "Tk"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:287
+msgid "Low-Level Graphics"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:288 YQPkgAppFilterView.cc:298
+msgid "SDL"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:289 YQPkgAppFilterView.cc:299
+msgid "OpenGL"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:290 YQPkgAppFilterView.cc:300
+msgid "libX11"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:292
+msgid "TUI Apps (NCurses)"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:293
+msgid "Desktop Apps"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:294
+msgid "Other Apps"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:296
+msgid "Games"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:297
+msgid "Graphics"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:307
+msgid "Text Mode"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:308
+msgid "Unknown"
+msgstr ""
 
 #: YQPkgChangeLogView.cc:75 YQPkgFileListView.cc:80
 msgid "Information only available for installed packages."
@@ -379,8 +463,8 @@ msgstr "Tillbakadragna paket"
 msgid "Retracted Installed Packages"
 msgstr "Tillbakadragna installerade paket"
 
-#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:111
-#: YQPkgSelector.cc:764
+#: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:116
+#: YQPkgSelector.cc:774
 msgid "All Packages"
 msgstr "Alla paket"
 
@@ -400,7 +484,7 @@ msgstr "&Expert"
 msgid "&Save This List to a File..."
 msgstr "&Spara den här listan till en fil..."
 
-#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:673 YQPkgSelector.cc:1315
+#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:683 YQPkgSelector.cc:1341
 #: YQPkgSelectorBase.cc:148 YQPkgSelectorBase.cc:271 YQPkgTextDialog.cc:235
 #: expired-gpg-key-dialog.ui:298 ../aux/myrlyn-askpass.ui:165
 #: pkg-commit-page.ui:489 repo-edit-add.ui:362
@@ -430,7 +514,7 @@ msgstr ""
 "spåra buggar i beroendeupplösaren. Loggarna kommer att lagras i katalogen "
 "<br><tt>%1</tt></p>"
 
-#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1314 YQPkgSelector.cc:1366
+#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1340 YQPkgSelector.cc:1392
 #: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "F&ortsätt"
@@ -525,8 +609,8 @@ msgid "Package Description"
 msgstr "Paketbeskrivning"
 
 #: YQPkgDescriptionDialog.cc:93 YQPkgDiskUsageList.cc:124
-#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1605
-#: YQPkgSelector.cc:1775 YQPkgSelectorBase.cc:166 YQPkgTextDialog.cc:43
+#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1631
+#: YQPkgSelector.cc:1801 YQPkgSelectorBase.cc:166 YQPkgTextDialog.cc:43
 #: ../aux/myrlyn-askpass.ui:188 repo-edit-add.ui:369
 #: zypp-history-filter-dialog.ui:298
 msgid "&OK"
@@ -685,11 +769,11 @@ msgstr "Automatisk installation"
 msgid "Autoupdate"
 msgstr "Automatisk uppdatering"
 
-#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:769
+#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:779
 msgid "Update unconditionally"
 msgstr "Uppdatera villkorslöst"
 
-#: YQPkgObjList.cc:368 YQPkgSelector.cc:766
+#: YQPkgObjList.cc:368 YQPkgSelector.cc:776
 msgid "Update if newer version available"
 msgstr "Uppdatera om en nyare version finns tillgänglig"
 
@@ -790,41 +874,41 @@ msgstr "RPM grupper"
 msgid "zzz Unspecified (%1)"
 msgstr "zzz Ospecificerad (%1)"
 
-#: YQPkgSearchFilterView.cc:161
+#: YQPkgSearchFilterView.cc:165
 #, qt-format
 msgid "Default: %1"
 msgstr "Standard: %1"
 
-#: YQPkgSearchFilterView.cc:168
+#: YQPkgSearchFilterView.cc:172
 #, qt-format
 msgid "Detected: %1"
 msgstr "Upptäckt: %1"
 
-#: YQPkgSearchFilterView.cc:444
+#: YQPkgSearchFilterView.cc:448
 msgid "No Results."
 msgstr "Inga resultat."
 
-#: YQPkgSearchFilterView.cc:459
+#: YQPkgSearchFilterView.cc:463
 msgid "Query Error"
 msgstr "Frågefel"
 
-#: YQPkgSecondaryFilterView.cc:83
+#: YQPkgSecondaryFilterView.cc:88
 msgid "&Secondary Filter:"
 msgstr "&Sekundärt filter:"
 
-#: YQPkgSecondaryFilterView.cc:122
+#: YQPkgSecondaryFilterView.cc:127
 msgid "Installed Packages"
 msgstr "Installerade paket"
 
-#: YQPkgSecondaryFilterView.cc:133
+#: YQPkgSecondaryFilterView.cc:138
 msgid "Not Installed Packages"
 msgstr "Inte installerade paket"
 
-#: YQPkgSecondaryFilterView.cc:149
+#: YQPkgSecondaryFilterView.cc:154
 msgid "Search"
 msgstr "Sök"
 
-#: YQPkgSecondaryFilterView.cc:164
+#: YQPkgSecondaryFilterView.cc:169
 msgid "Status"
 msgstr "Status"
 
@@ -832,11 +916,11 @@ msgstr "Status"
 msgid "&Search"
 msgstr "&Sök"
 
-#: YQPkgSelector.cc:345 YQPkgSelector.cc:1331
+#: YQPkgSelector.cc:345 YQPkgSelector.cc:1357
 msgid "Patc&hes"
 msgstr "Patc&har"
 
-#: YQPkgSelector.cc:357 YQPkgSelector.cc:1332
+#: YQPkgSelector.cc:357 YQPkgSelector.cc:1358
 msgid "&Updates"
 msgstr "&Uppdateringar"
 
@@ -893,175 +977,190 @@ msgstr "Fil lista"
 msgid "Change Log"
 msgstr "Ändringslogg"
 
-#: YQPkgSelector.cc:667
+#: YQPkgSelector.cc:657
+#, fuzzy
+msgid "0 Results"
+msgstr "Inga resultat."
+
+#: YQPkgSelector.cc:677
 msgid "Resolver: ??"
 msgstr "Lösare: ??"
 
-#: YQPkgSelector.cc:683 YQPkgTextDialog.cc:235
+#: YQPkgSelector.cc:693 YQPkgTextDialog.cc:235
 msgid "&Accept"
 msgstr "&Acceptera"
 
-#: YQPkgSelector.cc:722
+#: YQPkgSelector.cc:732
 msgid "&File"
 msgstr "&Fil"
 
-#: YQPkgSelector.cc:725
+#: YQPkgSelector.cc:735
 msgid "&Accept Changes"
 msgstr "&Acceptera ändringar"
 
-#: YQPkgSelector.cc:727
+#: YQPkgSelector.cc:737
 msgid "&Quit - Discard Changes"
 msgstr "&Avsluta - Ignorera ändringar"
 
-#: YQPkgSelector.cc:739
+#: YQPkgSelector.cc:749
 msgid "&Package"
 msgstr "&Paket"
 
-#: YQPkgSelector.cc:788
+#: YQPkgSelector.cc:798
 msgid "Patch"
 msgstr "Patch"
 
-#: YQPkgSelector.cc:814
+#: YQPkgSelector.cc:824
 msgid "&Dependencies"
 msgstr "&Beroenden"
 
-#: YQPkgSelector.cc:816
+#: YQPkgSelector.cc:826
 msgid "&Check Now"
 msgstr "&Kontrollera nu"
 
-#: YQPkgSelector.cc:818
+#: YQPkgSelector.cc:828
 msgid "&Autocheck"
 msgstr "&Autokontroll"
 
-#: YQPkgSelector.cc:822
+#: YQPkgSelector.cc:832
 msgid "Install &Recommended Packages"
 msgstr "Installera &rekommenderade paket"
 
-#: YQPkgSelector.cc:835
+#: YQPkgSelector.cc:845
 msgid "&Options"
 msgstr "&Alternativ"
 
-#: YQPkgSelector.cc:838
+#: YQPkgSelector.cc:848
 msgid "Show -de&vel Packages"
 msgstr "Visa - ut&vecklings paket"
 
-#: YQPkgSelector.cc:848
+#: YQPkgSelector.cc:858
 msgid "Show -&debuginfo/-debugsource Packages"
 msgstr "Visa -&debuginfo/-debugsource Packages -&debuginfo/-debugsource paket"
 
-#: YQPkgSelector.cc:858
+#: YQPkgSelector.cc:868
 msgid "&System Verification Mode"
 msgstr "&Systemverifieringsläge"
 
-#: YQPkgSelector.cc:865
+#: YQPkgSelector.cc:875
 msgid "Options for this run only"
 msgstr "Alternativ endast för den här körningen"
 
-#: YQPkgSelector.cc:867
+#: YQPkgSelector.cc:877
 msgid "&Cleanup when deleting packages"
 msgstr "&Rensa vid borttagning av paket"
 
-#: YQPkgSelector.cc:871
+#: YQPkgSelector.cc:881
 msgid "&Allow vendor change"
 msgstr "&Tillåt leverantörs-förändring"
 
-#: YQPkgSelector.cc:883
+#: YQPkgSelector.cc:893
 msgid "E&xtras"
 msgstr "E&xtra"
 
-#: YQPkgSelector.cc:887
+#: YQPkgSelector.cc:897
 msgid "C&onfigure Repositories..."
 msgstr "K&onfigurera förråd..."
 
-#: YQPkgSelector.cc:893
+#: YQPkgSelector.cc:903
 msgid "Show &Products"
 msgstr "Visa &produkter"
 
-#: YQPkgSelector.cc:894
+#: YQPkgSelector.cc:904
 msgid "Show Package &Changes"
 msgstr "Visa paket &ändringar"
 
-#: YQPkgSelector.cc:896
+#: YQPkgSelector.cc:906
 msgid "Show &History"
 msgstr "Visa &historik"
 
-#: YQPkgSelector.cc:903
+#: YQPkgSelector.cc:913
 msgid "Install All Matching -devel Packages"
 msgstr "Installerade alla matchande -devel paket"
 
-#: YQPkgSelector.cc:906
+#: YQPkgSelector.cc:916
 msgid "Install All Matching -debuginfo Packages"
 msgstr "Installerade alla matchande -debuginfo paket"
 
-#: YQPkgSelector.cc:909
+#: YQPkgSelector.cc:919
 msgid "Install All Matching -debugsource Packages"
 msgstr "Installerade alla matchande -debugsource paket"
 
-#: YQPkgSelector.cc:911
+#: YQPkgSelector.cc:921
 msgid "Install All Matching Recommended Packages"
 msgstr "Installera alla matchande rekommenderade paket"
 
-#: YQPkgSelector.cc:917
+#: YQPkgSelector.cc:927
 msgid "Generate Dependency Resolver &Test Case"
 msgstr "Generera beroendelösning och &testfall"
 
-#: YQPkgSelector.cc:930
+#: YQPkgSelector.cc:940
 msgid "H&elp"
 msgstr "H&jälp"
 
-#: YQPkgSelector.cc:935
+#: YQPkgSelector.cc:945
 msgid "About &Myrlyn"
 msgstr "Om &Myrlyn"
 
-#: YQPkgSelector.cc:936
+#: YQPkgSelector.cc:946
 msgid "About &Qt"
 msgstr "Om &Qt"
 
-#: YQPkgSelector.cc:940
+#: YQPkgSelector.cc:950
 msgid "Myrlyn Home &Page"
 msgstr "Myrlyn Hem &sida"
 
-#: YQPkgSelector.cc:942
+#: YQPkgSelector.cc:952
 msgid "&Help Center"
 msgstr "&Hjälpcenter"
 
-#: YQPkgSelector.cc:944
+#: YQPkgSelector.cc:954
 msgid "Customization FAQs"
 msgstr "Vanliga frågor om anpassning"
 
-#: YQPkgSelector.cc:946
+#: YQPkgSelector.cc:956
 msgid "Font Si&ze"
 msgstr "Tecken st&orlek"
 
-#: YQPkgSelector.cc:947
+#: YQPkgSelector.cc:957
 msgid "&GUI Scaling (HiDPI)"
 msgstr "&GUI-skalning (HiDPI)"
 
-#: YQPkgSelector.cc:948
+#: YQPkgSelector.cc:958
 msgid "&Dark Theme"
 msgstr "&Mörkt tema"
 
-#: YQPkgSelector.cc:950
+#: YQPkgSelector.cc:960
 msgid "Root &Authentication"
 msgstr "Root &autentisering"
 
-#: YQPkgSelector.cc:951
+#: YQPkgSelector.cc:961
 msgid "Rep&ository Configuration"
 msgstr "För&råds konfiguration"
 
-#: YQPkgSelector.cc:954
+#: YQPkgSelector.cc:964
 msgid "&Development Status"
 msgstr "&Utvecklingsstatus"
 
-#: YQPkgSelector.cc:955
+#: YQPkgSelector.cc:965
 msgid "&Latest Release"
 msgstr "&Senaste utgåvan"
 
-#: YQPkgSelector.cc:1198
+#: YQPkgSelector.cc:1211
 msgid "All package dependencies are OK."
 msgstr "Alla paketberoenden är OK."
 
-#: YQPkgSelector.cc:1306
+#: YQPkgSelector.cc:1287
+#, fuzzy
+msgid "1 Result"
+msgstr "Inga resultat."
+
+#: YQPkgSelector.cc:1288
+#, fuzzy, qt-format
+msgid "%1 Results"
+msgstr "Inga resultat."
+
+#: YQPkgSelector.cc:1332
 msgid ""
 "There are pending changes.\n"
 "\n"
@@ -1077,20 +1176,20 @@ msgstr ""
 "starta om programmet och alla paketändringar\n"
 "kommer at gå förlorade.\n"
 
-#: YQPkgSelector.cc:1364
+#: YQPkgSelector.cc:1390
 #, qt-format
 msgid "%1 packages will be updated"
 msgstr "%1 paket kommer att uppdateras"
 
-#: YQPkgSelector.cc:1394
+#: YQPkgSelector.cc:1420
 msgid "Dist-Upgrade Mode"
 msgstr "Dist-uppgraderings läge"
 
-#: YQPkgSelector.cc:1395
+#: YQPkgSelector.cc:1421
 msgid "Package Update Mode"
 msgstr "Paket uppdaterings läge"
 
-#: YQPkgSelector.cc:1434
+#: YQPkgSelector.cc:1460
 #, qt-format
 msgid ""
 "<p><a href=\"%1\">Switch system packages</a> to the versions in this "
@@ -1099,7 +1198,7 @@ msgstr ""
 "<p><a href=\"%1\">Ändra systempaket</a> till versionerna i detta förådd "
 "(%2)</p>"
 
-#: YQPkgSelector.cc:1460
+#: YQPkgSelector.cc:1486
 #, qt-format
 msgid ""
 "<p><a href=\"%1\">Cancel switching</a> system packages to versions in "
@@ -1108,7 +1207,7 @@ msgstr ""
 "<a href=\"%1\">Avbryt ändringen</a> av system paket till versioner i detta "
 "förådd%2</p>"
 
-#: YQPkgSelector.cc:1549
+#: YQPkgSelector.cc:1575
 #, qt-format
 msgid ""
 "Can't open zypp history file\n"
@@ -1121,7 +1220,7 @@ msgstr ""
 "\n"
 "Inga behörigheter?"
 
-#: YQPkgSelector.cc:1561
+#: YQPkgSelector.cc:1587
 #, qt-format
 msgid ""
 "Parse error in zypp history file\n"
@@ -1134,7 +1233,7 @@ msgstr ""
 "\n"
 "Kolla loggen!"
 
-#: YQPkgSelector.cc:1604 YQPkgSelector.cc:1773
+#: YQPkgSelector.cc:1630 YQPkgSelector.cc:1799
 msgid "Added Subpackages:"
 msgstr "Tillagda delpaket:"
 
