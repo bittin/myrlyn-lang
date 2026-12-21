@@ -78,38 +78,38 @@ msgstr ""
 msgid "Warning"
 msgstr "警告"
 
-#: PkgCategory.cc:325
+#: PkgCategory.cc:453
 msgid "Lib"
 msgstr ""
 
-#: PkgCategory.cc:334
+#: PkgCategory.cc:462
 #, fuzzy
 msgid "Graphics Game"
 msgstr "グラフィクス"
 
-#: PkgCategory.cc:335
+#: PkgCategory.cc:463
 msgid "Text Mode Game"
 msgstr ""
 
-#: PkgCategory.cc:336
+#: PkgCategory.cc:464
 #, fuzzy
 msgid "Game"
 msgstr "ゲーム"
 
-#: PkgCategory.cc:340
+#: PkgCategory.cc:468
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:341
+#: PkgCategory.cc:469
 #, fuzzy
 msgid "Desktop App"
 msgstr "KDE デスクトップ"
 
-#: PkgCategory.cc:342
+#: PkgCategory.cc:470
 msgid "TUI App"
 msgstr ""
 
-#: PkgCategory.cc:343
+#: PkgCategory.cc:471
 msgid "App"
 msgstr ""
 
@@ -159,7 +159,7 @@ msgstr "[トランザクション後スクリプト]"
 msgid "File Conflict"
 msgstr "ファイルの競合"
 
-#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:210
+#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:226
 #: YQPkgRepoList.cc:48 YQPkgServiceList.cc:46 zypp-history-browser.ui:157
 msgid "Name"
 msgstr "名前"
@@ -320,98 +320,106 @@ msgstr "(さらに %1 件)"
 msgid "Reboot recommended."
 msgstr "再起動をお勧めします。"
 
-#: YQPkgAppFilterView.cc:237
+#: YQPkgAppFilterView.cc:253
 #, fuzzy
 msgid "Analyzing Packages..."
 msgstr "すべてのパッケージ"
 
-#: YQPkgAppFilterView.cc:275
+#: YQPkgAppFilterView.cc:359
 msgid "Apps"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:276
+#: YQPkgAppFilterView.cc:360
 msgid "GUI Apps"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:277 YQPkgAppFilterView.cc:302
+#: YQPkgAppFilterView.cc:361 YQPkgAppFilterView.cc:390
 msgid "Qt / KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:278 YQPkgAppFilterView.cc:303
+#: YQPkgAppFilterView.cc:362 YQPkgAppFilterView.cc:391
 msgid "KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:279 YQPkgAppFilterView.cc:304
+#: YQPkgAppFilterView.cc:363 YQPkgAppFilterView.cc:392
 msgid "Pure Qt"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:280 YQPkgAppFilterView.cc:305
+#: YQPkgAppFilterView.cc:364 YQPkgAppFilterView.cc:393
 msgid "Gtk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:282
+#: YQPkgAppFilterView.cc:366
 #, fuzzy
 msgid "Legacy GUI"
 msgstr "過去のもの"
 
-#: YQPkgAppFilterView.cc:283
+#: YQPkgAppFilterView.cc:367
 msgid "Athena 3D"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:284
+#: YQPkgAppFilterView.cc:368
 msgid "Athena"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:285
+#: YQPkgAppFilterView.cc:369
 msgid "Tk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:287
+#: YQPkgAppFilterView.cc:371
 msgid "Low-Level Graphics"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:288 YQPkgAppFilterView.cc:298
+#: YQPkgAppFilterView.cc:372 YQPkgAppFilterView.cc:384
 msgid "SDL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:289 YQPkgAppFilterView.cc:299
+#: YQPkgAppFilterView.cc:373 YQPkgAppFilterView.cc:385
+msgid "Cairo"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:374 YQPkgAppFilterView.cc:386
+msgid "Vulkan"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:375 YQPkgAppFilterView.cc:387
 msgid "OpenGL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:290 YQPkgAppFilterView.cc:300
+#: YQPkgAppFilterView.cc:376 YQPkgAppFilterView.cc:388
 msgid "libX11"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:292
+#: YQPkgAppFilterView.cc:378
 msgid "TUI Apps (NCurses)"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:293
+#: YQPkgAppFilterView.cc:379
 #, fuzzy
 msgid "Desktop Apps"
 msgstr "KDE デスクトップ"
 
 # button label for other/more options
-#: YQPkgAppFilterView.cc:294
+#: YQPkgAppFilterView.cc:380
 #, fuzzy
 msgid "Other Apps"
 msgstr "その他のデスクトップ"
 
-#: YQPkgAppFilterView.cc:296
+#: YQPkgAppFilterView.cc:382
 #, fuzzy
 msgid "Games"
 msgstr "ゲーム"
 
-#: YQPkgAppFilterView.cc:297
+#: YQPkgAppFilterView.cc:383
 #, fuzzy
 msgid "Graphics"
 msgstr "グラフィクス"
 
-#: YQPkgAppFilterView.cc:307
+#: YQPkgAppFilterView.cc:395
 msgid "Text Mode"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:308
+#: YQPkgAppFilterView.cc:396
 #, fuzzy
 msgid "Unknown"
 msgstr "不明なグループ"

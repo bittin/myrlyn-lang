@@ -78,35 +78,35 @@ msgstr ""
 msgid "Warning"
 msgstr "Varoitus"
 
-#: PkgCategory.cc:325
+#: PkgCategory.cc:453
 msgid "Lib"
 msgstr "Kirjasto"
 
-#: PkgCategory.cc:334
+#: PkgCategory.cc:462
 msgid "Graphics Game"
 msgstr "Graafinen peli"
 
-#: PkgCategory.cc:335
+#: PkgCategory.cc:463
 msgid "Text Mode Game"
 msgstr "Tekstipohjainen peli"
 
-#: PkgCategory.cc:336
+#: PkgCategory.cc:464
 msgid "Game"
 msgstr "Peli"
 
-#: PkgCategory.cc:340
+#: PkgCategory.cc:468
 msgid "GUI App"
 msgstr "Graafinen sovellus"
 
-#: PkgCategory.cc:341
+#: PkgCategory.cc:469
 msgid "Desktop App"
 msgstr "Työpöytäsovellus"
 
-#: PkgCategory.cc:342
+#: PkgCategory.cc:470
 msgid "TUI App"
 msgstr "Päätesovellus"
 
-#: PkgCategory.cc:343
+#: PkgCategory.cc:471
 msgid "App"
 msgstr "Sovellus"
 
@@ -156,7 +156,7 @@ msgstr "[Transaktion jälkeiset komentosarjat]"
 msgid "File Conflict"
 msgstr "Tiedostoristiriita"
 
-#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:210
+#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:226
 #: YQPkgRepoList.cc:48 YQPkgServiceList.cc:46 zypp-history-browser.ui:157
 msgid "Name"
 msgstr "Nimi"
@@ -317,98 +317,106 @@ msgstr "(%1 lisää)"
 msgid "Reboot recommended."
 msgstr "Suositellaan käynnistämään uudelleen."
 
-#: YQPkgAppFilterView.cc:237
+#: YQPkgAppFilterView.cc:253
 msgid "Analyzing Packages..."
 msgstr "Analysoidaan paketteja..."
 
-#: YQPkgAppFilterView.cc:275
+#: YQPkgAppFilterView.cc:359
 msgid "Apps"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:276
+#: YQPkgAppFilterView.cc:360
 #, fuzzy
 msgid "GUI Apps"
 msgstr "Graafinen sovellus"
 
-#: YQPkgAppFilterView.cc:277 YQPkgAppFilterView.cc:302
+#: YQPkgAppFilterView.cc:361 YQPkgAppFilterView.cc:390
 msgid "Qt / KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:278 YQPkgAppFilterView.cc:303
+#: YQPkgAppFilterView.cc:362 YQPkgAppFilterView.cc:391
 msgid "KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:279 YQPkgAppFilterView.cc:304
+#: YQPkgAppFilterView.cc:363 YQPkgAppFilterView.cc:392
 msgid "Pure Qt"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:280 YQPkgAppFilterView.cc:305
+#: YQPkgAppFilterView.cc:364 YQPkgAppFilterView.cc:393
 msgid "Gtk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:282
+#: YQPkgAppFilterView.cc:366
 #, fuzzy
 msgid "Legacy GUI"
 msgstr "Vanhojen ohjelmistojen tuki"
 
-#: YQPkgAppFilterView.cc:283
+#: YQPkgAppFilterView.cc:367
 msgid "Athena 3D"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:284
+#: YQPkgAppFilterView.cc:368
 msgid "Athena"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:285
+#: YQPkgAppFilterView.cc:369
 msgid "Tk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:287
+#: YQPkgAppFilterView.cc:371
 msgid "Low-Level Graphics"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:288 YQPkgAppFilterView.cc:298
+#: YQPkgAppFilterView.cc:372 YQPkgAppFilterView.cc:384
 msgid "SDL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:289 YQPkgAppFilterView.cc:299
+#: YQPkgAppFilterView.cc:373 YQPkgAppFilterView.cc:385
+msgid "Cairo"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:374 YQPkgAppFilterView.cc:386
+msgid "Vulkan"
+msgstr ""
+
+#: YQPkgAppFilterView.cc:375 YQPkgAppFilterView.cc:387
 msgid "OpenGL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:290 YQPkgAppFilterView.cc:300
+#: YQPkgAppFilterView.cc:376 YQPkgAppFilterView.cc:388
 msgid "libX11"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:292
+#: YQPkgAppFilterView.cc:378
 msgid "TUI Apps (NCurses)"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:293
+#: YQPkgAppFilterView.cc:379
 #, fuzzy
 msgid "Desktop Apps"
 msgstr "Työpöytäsovellus"
 
-#: YQPkgAppFilterView.cc:294
+#: YQPkgAppFilterView.cc:380
 #, fuzzy
 msgid "Other Apps"
 msgstr "Muut työpöydät"
 
-#: YQPkgAppFilterView.cc:296
+#: YQPkgAppFilterView.cc:382
 #, fuzzy
 msgid "Games"
 msgstr "Peli"
 
-#: YQPkgAppFilterView.cc:297
+#: YQPkgAppFilterView.cc:383
 #, fuzzy
 msgid "Graphics"
 msgstr "Graafinen peli"
 
-#: YQPkgAppFilterView.cc:307
+#: YQPkgAppFilterView.cc:395
 #, fuzzy
 msgid "Text Mode"
 msgstr "Tekstipohjainen peli"
 
-#: YQPkgAppFilterView.cc:308
+#: YQPkgAppFilterView.cc:396
 #, fuzzy
 msgid "Unknown"
 msgstr "Tuntematon ryhmä"
