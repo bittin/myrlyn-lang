@@ -62,38 +62,34 @@ msgstr ""
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: PkgCategory.cc:453
-msgid "Lib"
-msgstr ""
-
-#: PkgCategory.cc:462
+#: PkgCategory.cc:478
 #, fuzzy
 msgid "Graphics Game"
 msgstr "Графика"
 
-#: PkgCategory.cc:463
+#: PkgCategory.cc:479
 msgid "Text Mode Game"
 msgstr ""
 
-#: PkgCategory.cc:464
+#: PkgCategory.cc:480
 #, fuzzy
 msgid "Game"
 msgstr "Игры"
 
-#: PkgCategory.cc:468
+#: PkgCategory.cc:484
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:469
+#: PkgCategory.cc:485
 #, fuzzy
 msgid "Desktop App"
 msgstr "Рабочий стол KDE"
 
-#: PkgCategory.cc:470
+#: PkgCategory.cc:486
 msgid "TUI App"
 msgstr ""
 
-#: PkgCategory.cc:471
+#: PkgCategory.cc:487
 msgid "App"
 msgstr ""
 
@@ -148,7 +144,7 @@ msgstr ""
 msgid "File Conflict"
 msgstr "Список файлов"
 
-#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:226
+#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:224
 #: YQPkgRepoList.cc:48 YQPkgServiceList.cc:46 zypp-history-browser.ui:157
 msgid "Name"
 msgstr "Название"
@@ -308,105 +304,100 @@ msgstr ""
 msgid "Reboot recommended."
 msgstr "рекомендуемое"
 
-#: YQPkgAppFilterView.cc:253
+#: YQPkgAppFilterView.cc:251
 #, fuzzy
 msgid "Analyzing Packages..."
 msgstr "Все пакеты"
 
-#: YQPkgAppFilterView.cc:359
+#: YQPkgAppFilterView.cc:357
 msgid "Apps"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:360
+#: YQPkgAppFilterView.cc:358
 msgid "GUI Apps"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:361 YQPkgAppFilterView.cc:390
+#: YQPkgAppFilterView.cc:359 YQPkgAppFilterView.cc:387
 msgid "Qt / KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:362 YQPkgAppFilterView.cc:391
+#: YQPkgAppFilterView.cc:360 YQPkgAppFilterView.cc:388
 msgid "KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:363 YQPkgAppFilterView.cc:392
+#: YQPkgAppFilterView.cc:361 YQPkgAppFilterView.cc:389
 msgid "Pure Qt"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:364 YQPkgAppFilterView.cc:393
+#: YQPkgAppFilterView.cc:362 YQPkgAppFilterView.cc:390
 msgid "Gtk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:366
+#: YQPkgAppFilterView.cc:364
 #, fuzzy
 msgid "Legacy GUI"
 msgstr "Устаревшее"
 
-#: YQPkgAppFilterView.cc:367
+#: YQPkgAppFilterView.cc:365
 msgid "Athena 3D"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:368
+#: YQPkgAppFilterView.cc:366
 msgid "Athena"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:369
+#: YQPkgAppFilterView.cc:367
 msgid "Tk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:371
+#: YQPkgAppFilterView.cc:369
 msgid "Low-Level Graphics"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:372 YQPkgAppFilterView.cc:384
+#: YQPkgAppFilterView.cc:370 YQPkgAppFilterView.cc:381
 msgid "SDL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:373 YQPkgAppFilterView.cc:385
+#: YQPkgAppFilterView.cc:371 YQPkgAppFilterView.cc:382
 msgid "Cairo"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:374 YQPkgAppFilterView.cc:386
+#: YQPkgAppFilterView.cc:372 YQPkgAppFilterView.cc:383
 msgid "Vulkan"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:375 YQPkgAppFilterView.cc:387
+#: YQPkgAppFilterView.cc:373 YQPkgAppFilterView.cc:384
 msgid "OpenGL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:376 YQPkgAppFilterView.cc:388
+#: YQPkgAppFilterView.cc:374 YQPkgAppFilterView.cc:385
 msgid "libX11"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:378
+#: YQPkgAppFilterView.cc:376
 msgid "TUI Apps (NCurses)"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:379
+#: YQPkgAppFilterView.cc:377
 #, fuzzy
-msgid "Desktop Apps"
+msgid "Other Desktop Apps"
 msgstr "Рабочий стол KDE"
 
-#: YQPkgAppFilterView.cc:380
-#, fuzzy
-msgid "Other Apps"
-msgstr "Другие рабочие столы"
-
-#: YQPkgAppFilterView.cc:382
+#: YQPkgAppFilterView.cc:379
 #, fuzzy
 msgid "Games"
 msgstr "Игры"
 
-#: YQPkgAppFilterView.cc:383
+#: YQPkgAppFilterView.cc:380
 #, fuzzy
 msgid "Graphics"
 msgstr "Графика"
 
-#: YQPkgAppFilterView.cc:395
+#: YQPkgAppFilterView.cc:392
 msgid "Text Mode"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:396
+#: YQPkgAppFilterView.cc:393
 #, fuzzy
 msgid "Unknown"
 msgstr "Неизвестная группа"
@@ -890,21 +881,21 @@ msgstr "&Группы RPM"
 msgid "zzz Unspecified (%1)"
 msgstr ""
 
-#: YQPkgSearchFilterView.cc:165
+#: YQPkgSearchFilterView.cc:167
 #, qt-format
 msgid "Default: %1"
 msgstr ""
 
-#: YQPkgSearchFilterView.cc:172
+#: YQPkgSearchFilterView.cc:174
 #, qt-format
 msgid "Detected: %1"
 msgstr ""
 
-#: YQPkgSearchFilterView.cc:448
+#: YQPkgSearchFilterView.cc:450
 msgid "No Results."
 msgstr "Результаты отсутствуют."
 
-#: YQPkgSearchFilterView.cc:463
+#: YQPkgSearchFilterView.cc:465
 msgid "Query Error"
 msgstr "Ошибка запроса"
 
@@ -2011,6 +2002,10 @@ msgstr "Группы &пакетов"
 #: zypp-history-filter-dialog.ui:247
 msgid "Repository &Add / Remove / Change URL / Change Alias"
 msgstr ""
+
+#, fuzzy
+#~ msgid "Other Apps"
+#~ msgstr "Другие рабочие столы"
 
 #, fuzzy
 #~ msgid "_Repository:_"
