@@ -427,7 +427,7 @@ msgstr "Tots"
 msgid "Selected by the user"
 msgstr "Seleccionat per l'usuari"
 
-#: YQPkgChangesDialog.cc:87 YQPkgSelectorBase.cc:261
+#: YQPkgChangesDialog.cc:87 YQPkgSelectorBase.cc:299
 msgid "Automatic Changes"
 msgstr "Canvis automàtics"
 
@@ -485,7 +485,7 @@ msgid "&Save This List to a File..."
 msgstr "&Desa aquesta llista en un fitxer..."
 
 #: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:683 YQPkgSelector.cc:1341
-#: YQPkgSelectorBase.cc:148 YQPkgSelectorBase.cc:271 YQPkgTextDialog.cc:235
+#: YQPkgSelectorBase.cc:149 YQPkgSelectorBase.cc:309 YQPkgTextDialog.cc:235
 #: expired-gpg-key-dialog.ui:298 ../aux/myrlyn-askpass.ui:165
 #: pkg-commit-page.ui:489 repo-edit-add.ui:362
 #: repo-gpg-key-import-dialog.ui:345 zypp-history-filter-dialog.ui:288
@@ -515,7 +515,7 @@ msgstr ""
 "directori <br><tt>%1</tt></p>"
 
 #: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1340 YQPkgSelector.cc:1392
-#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:654
+#: YQPkgSelectorBase.cc:309 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "Continua"
 
@@ -610,8 +610,8 @@ msgid "Package Description"
 msgstr "Descripció del paquet"
 
 #: YQPkgDescriptionDialog.cc:93 YQPkgDiskUsageList.cc:124
-#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1631
-#: YQPkgSelector.cc:1801 YQPkgSelectorBase.cc:166 YQPkgTextDialog.cc:43
+#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1630
+#: YQPkgSelector.cc:1800 YQPkgSelectorBase.cc:167 YQPkgTextDialog.cc:43
 #: ../aux/myrlyn-askpass.ui:188 repo-edit-add.ui:369
 #: zypp-history-filter-dialog.ui:298
 msgid "&OK"
@@ -1208,7 +1208,7 @@ msgstr ""
 "<p><a href=\"repoupgraderemove:///%1\">Cancel·la el canvi dels</a> paquets "
 "del sistema a versions del repositori %2</p>"
 
-#: YQPkgSelector.cc:1575
+#: YQPkgSelector.cc:1574
 #, qt-format
 msgid ""
 "Can't open zypp history file\n"
@@ -1221,7 +1221,7 @@ msgstr ""
 "\n"
 "Manca de permisos?"
 
-#: YQPkgSelector.cc:1587
+#: YQPkgSelector.cc:1586
 #, qt-format
 msgid ""
 "Parse error in zypp history file\n"
@@ -1234,19 +1234,19 @@ msgstr ""
 "\n"
 "Comproveu el registre!"
 
-#: YQPkgSelector.cc:1630 YQPkgSelector.cc:1799
+#: YQPkgSelector.cc:1629 YQPkgSelector.cc:1798
 msgid "Added Subpackages:"
 msgstr "Subpaquets afegits:"
 
-#: YQPkgSelectorBase.cc:120
+#: YQPkgSelectorBase.cc:121
 msgid "System dependencies verify OK."
 msgstr "Verificació correcta de les dependències del sistema."
 
-#: YQPkgSelectorBase.cc:139
+#: YQPkgSelectorBase.cc:140
 msgid "Error: Out of disk space!"
 msgstr "Error: sense espai de disc!"
 
-#: YQPkgSelectorBase.cc:140
+#: YQPkgSelectorBase.cc:141
 msgid ""
 "<p>You can choose to install anyway if you know what you are doing, but you "
 "risk getting a corrupted system that requires manual repairs. If you are not "
@@ -1258,19 +1258,19 @@ msgstr ""
 "manuals. Si no teniu totalment clar com gestionar aquest cas, premeu "
 "<b>Cancel·la</b> ara i desmarqueu alguns paquets.</p>"
 
-#: YQPkgSelectorBase.cc:148
+#: YQPkgSelectorBase.cc:149
 msgid "C&ontinue Anyway"
 msgstr "C&ontinua tanmateix"
 
-#: YQPkgSelectorBase.cc:160
+#: YQPkgSelectorBase.cc:161
 msgid "The following items will be changed: "
 msgstr "Es canviaran els elements següents: "
 
-#: YQPkgSelectorBase.cc:210
+#: YQPkgSelectorBase.cc:212
 msgid "Really abandon all changes and exit?"
 msgstr "De debò voleu abandonar tots els canvis i sortir-ne?"
 
-#: YQPkgSelectorBase.cc:265
+#: YQPkgSelectorBase.cc:303
 msgid ""
 "In addition to your manual selections, the following packages have been "
 "changed to resolve dependencies:"
@@ -1278,7 +1278,7 @@ msgstr ""
 "A més de les seleccions manuals, s'han canviat els paquets següents per "
 "resoldre dependències:"
 
-#: YQPkgSelectorBase.cc:367
+#: YQPkgSelectorBase.cc:368
 msgid "Not implemented yet"
 msgstr "Encara no implementat"
 
@@ -1405,37 +1405,37 @@ msgstr ""
 msgid "Incompatible Package Versions"
 msgstr "Versions de paquets incompatibles"
 
-#: ZyppHistoryBrowser.cc:467
+#: ZyppHistoryBrowser.cc:499
 #, qt-format
 msgid "Repo+  %1  %2"
 msgstr "Repositori+ %1 %2"
 
-#: ZyppHistoryBrowser.cc:473
+#: ZyppHistoryBrowser.cc:505
 #, qt-format
 msgid "Repo-  %1"
 msgstr "Repositori- %1"
 
-#: ZyppHistoryBrowser.cc:478
+#: ZyppHistoryBrowser.cc:510
 #, qt-format
 msgid "Repo-URL  %1 -> %2"
 msgstr "URL del repositori %1 -> %2"
 
-#: ZyppHistoryBrowser.cc:484
+#: ZyppHistoryBrowser.cc:516
 #, qt-format
 msgid "Repo-Alias  %1 -> %2"
 msgstr "Àlies del repositori %1 -> %2"
 
-#: ZyppHistoryBrowser.cc:504
+#: ZyppHistoryBrowser.cc:536
 #, qt-format
 msgid "Patch %1"
 msgstr "Pedaç %1"
 
-#: ZyppHistoryBrowser.cc:628
+#: ZyppHistoryBrowser.cc:660
 #, qt-format
 msgid "<b>Filter:</b> %1"
 msgstr "<b>Filtre:</b> %1"
 
-#: ZyppHistoryBrowser.cc:630
+#: ZyppHistoryBrowser.cc:662
 msgid "<i>No Filter</i>"
 msgstr "<i>Sense filtre</i>"
 

@@ -436,7 +436,7 @@ msgstr "Alle"
 msgid "Selected by the user"
 msgstr "Door de gebruiker gekozen"
 
-#: YQPkgChangesDialog.cc:87 YQPkgSelectorBase.cc:261
+#: YQPkgChangesDialog.cc:87 YQPkgSelectorBase.cc:299
 msgid "Automatic Changes"
 msgstr "Automatische aanpassingen"
 
@@ -494,7 +494,7 @@ msgid "&Save This List to a File..."
 msgstr "Lijst op&slaan als bestand…"
 
 #: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:683 YQPkgSelector.cc:1341
-#: YQPkgSelectorBase.cc:148 YQPkgSelectorBase.cc:271 YQPkgTextDialog.cc:235
+#: YQPkgSelectorBase.cc:149 YQPkgSelectorBase.cc:309 YQPkgTextDialog.cc:235
 #: expired-gpg-key-dialog.ui:298 ../aux/myrlyn-askpass.ui:165
 #: pkg-commit-page.ui:489 repo-edit-add.ui:362
 #: repo-gpg-key-import-dialog.ui:345 zypp-history-filter-dialog.ui:288
@@ -524,7 +524,7 @@ msgstr ""
 "worden in map <br><tt>%1</tt></p>"
 
 #: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1340 YQPkgSelector.cc:1392
-#: YQPkgSelectorBase.cc:271 YQPkgVersionsView.cc:654
+#: YQPkgSelectorBase.cc:309 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "D&oorgaan"
 
@@ -619,8 +619,8 @@ msgid "Package Description"
 msgstr "Packetbeschrijving"
 
 #: YQPkgDescriptionDialog.cc:93 YQPkgDiskUsageList.cc:124
-#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1631
-#: YQPkgSelector.cc:1801 YQPkgSelectorBase.cc:166 YQPkgTextDialog.cc:43
+#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1630
+#: YQPkgSelector.cc:1800 YQPkgSelectorBase.cc:167 YQPkgTextDialog.cc:43
 #: ../aux/myrlyn-askpass.ui:188 repo-edit-add.ui:369
 #: zypp-history-filter-dialog.ui:298
 msgid "&OK"
@@ -1220,7 +1220,7 @@ msgstr ""
 "<p><a href=\"repoupgraderemove:///%1\">Omschakelen annuleren</a> "
 "systeempakketten naar versies in opslagruimte %2</p>"
 
-#: YQPkgSelector.cc:1575
+#: YQPkgSelector.cc:1574
 #, qt-format
 msgid ""
 "Can't open zypp history file\n"
@@ -1233,7 +1233,7 @@ msgstr ""
 "\n"
 "Geen rechten?"
 
-#: YQPkgSelector.cc:1587
+#: YQPkgSelector.cc:1586
 #, qt-format
 msgid ""
 "Parse error in zypp history file\n"
@@ -1246,19 +1246,19 @@ msgstr ""
 "\n"
 "Controleer het logboek!"
 
-#: YQPkgSelector.cc:1630 YQPkgSelector.cc:1799
+#: YQPkgSelector.cc:1629 YQPkgSelector.cc:1798
 msgid "Added Subpackages:"
 msgstr "Toegevoegde aanvullende pakketten:"
 
-#: YQPkgSelectorBase.cc:120
+#: YQPkgSelectorBase.cc:121
 msgid "System dependencies verify OK."
 msgstr "De systeemafhankelijkheden zijn in orde."
 
-#: YQPkgSelectorBase.cc:139
+#: YQPkgSelectorBase.cc:140
 msgid "Error: Out of disk space!"
 msgstr "Foutmelding: geen vrije schijfruimte meer!"
 
-#: YQPkgSelectorBase.cc:140
+#: YQPkgSelectorBase.cc:141
 msgid ""
 "<p>You can choose to install anyway if you know what you are doing, but you "
 "risk getting a corrupted system that requires manual repairs. If you are not "
@@ -1270,19 +1270,19 @@ msgstr ""
 "absoluut zeker bent hoe te handelen in zo'n geval, druk nu op <b>Annuleren</"
 "b> en maak selectie van sommige pakketten ongedaan.</p>"
 
-#: YQPkgSelectorBase.cc:148
+#: YQPkgSelectorBase.cc:149
 msgid "C&ontinue Anyway"
 msgstr "T&óch doorgaan"
 
-#: YQPkgSelectorBase.cc:160
+#: YQPkgSelectorBase.cc:161
 msgid "The following items will be changed: "
 msgstr "De volgende items worden aangepast: "
 
-#: YQPkgSelectorBase.cc:210
+#: YQPkgSelectorBase.cc:212
 msgid "Really abandon all changes and exit?"
 msgstr "Wilt u alle wijzigingen ongedaan maken en afsluiten?"
 
-#: YQPkgSelectorBase.cc:265
+#: YQPkgSelectorBase.cc:303
 msgid ""
 "In addition to your manual selections, the following packages have been "
 "changed to resolve dependencies:"
@@ -1290,7 +1290,7 @@ msgstr ""
 "Naast uw eigen keuzes, zijn de volgende beslissingen genomen om "
 "afhankelijkheden op te lossen:"
 
-#: YQPkgSelectorBase.cc:367
+#: YQPkgSelectorBase.cc:368
 msgid "Not implemented yet"
 msgstr "Nog niet geïmplementeerd"
 
@@ -1419,37 +1419,37 @@ msgstr ""
 msgid "Incompatible Package Versions"
 msgstr "Incompatibele pakketversies"
 
-#: ZyppHistoryBrowser.cc:467
+#: ZyppHistoryBrowser.cc:499
 #, qt-format
 msgid "Repo+  %1  %2"
 msgstr "Repo+  %1  %2"
 
-#: ZyppHistoryBrowser.cc:473
+#: ZyppHistoryBrowser.cc:505
 #, qt-format
 msgid "Repo-  %1"
 msgstr "Repo-  %1"
 
-#: ZyppHistoryBrowser.cc:478
+#: ZyppHistoryBrowser.cc:510
 #, qt-format
 msgid "Repo-URL  %1 -> %2"
 msgstr "Repo-URL  %1 -> %2"
 
-#: ZyppHistoryBrowser.cc:484
+#: ZyppHistoryBrowser.cc:516
 #, qt-format
 msgid "Repo-Alias  %1 -> %2"
 msgstr "Repo-alias  %1 -> %2"
 
-#: ZyppHistoryBrowser.cc:504
+#: ZyppHistoryBrowser.cc:536
 #, qt-format
 msgid "Patch %1"
 msgstr "Patch %1"
 
-#: ZyppHistoryBrowser.cc:628
+#: ZyppHistoryBrowser.cc:660
 #, qt-format
 msgid "<b>Filter:</b> %1"
 msgstr "<b>Filter:</b> %1"
 
-#: ZyppHistoryBrowser.cc:630
+#: ZyppHistoryBrowser.cc:662
 msgid "<i>No Filter</i>"
 msgstr "<i>Geen filter</i>"
 
