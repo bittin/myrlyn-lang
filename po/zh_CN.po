@@ -460,7 +460,7 @@ msgid "Retracted Installed Packages"
 msgstr "已安装且已撤回的软件包"
 
 #: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:116
-#: YQPkgSelector.cc:774
+#: YQPkgSelector.cc:775
 msgid "All Packages"
 msgstr "所有软件包"
 
@@ -480,7 +480,7 @@ msgstr "高级(&E)"
 msgid "&Save This List to a File..."
 msgstr "将列表保存为文件(&S)..."
 
-#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:683 YQPkgSelector.cc:1341
+#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:684 YQPkgSelector.cc:1342
 #: YQPkgSelectorBase.cc:149 YQPkgSelectorBase.cc:309 YQPkgTextDialog.cc:235
 #: expired-gpg-key-dialog.ui:298 ../aux/myrlyn-askpass.ui:165
 #: pkg-commit-page.ui:489 repo-edit-add.ui:362
@@ -511,7 +511,7 @@ msgstr ""
 "<p>使用此功能可以生成详细日志，以便追踪依赖解析器中的错误。日志将存储在目录："
 "<br><tt>%1</tt></p>"
 
-#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1340 YQPkgSelector.cc:1392
+#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1341 YQPkgSelector.cc:1393
 #: YQPkgSelectorBase.cc:309 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "继续(&o)"
@@ -609,8 +609,8 @@ msgid "Package Description"
 msgstr "软件包描述"
 
 #: YQPkgDescriptionDialog.cc:93 YQPkgDiskUsageList.cc:124
-#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1630
-#: YQPkgSelector.cc:1800 YQPkgSelectorBase.cc:167 YQPkgTextDialog.cc:43
+#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1631
+#: YQPkgSelector.cc:1801 YQPkgSelectorBase.cc:167 YQPkgTextDialog.cc:43
 #: ../aux/myrlyn-askpass.ui:188 repo-edit-add.ui:369
 #: zypp-history-filter-dialog.ui:298
 msgid "&OK"
@@ -769,11 +769,11 @@ msgstr "自动安装"
 msgid "Autoupdate"
 msgstr "自动升级"
 
-#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:779
+#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:780
 msgid "Update unconditionally"
 msgstr "立即更新"
 
-#: YQPkgObjList.cc:368 YQPkgSelector.cc:776
+#: YQPkgObjList.cc:368 YQPkgSelector.cc:777
 msgid "Update if newer version available"
 msgstr "在新版本时更新"
 
@@ -845,7 +845,7 @@ msgstr "隐藏"
 msgid "Products"
 msgstr "产品"
 
-#: YQPkgProductDialog.cc:80 YQPkgSelector.cc:598
+#: YQPkgProductDialog.cc:80 YQPkgSelector.cc:599
 msgid "Dependencies"
 msgstr "依赖"
 
@@ -917,277 +917,277 @@ msgstr "搜索"
 msgid "Status"
 msgstr "状态"
 
-#: YQPkgSelector.cc:331 search-filter-view.ui:53
+#: YQPkgSelector.cc:332 search-filter-view.ui:53
 msgid "&Search"
 msgstr "搜索(&S)"
 
-#: YQPkgSelector.cc:345 YQPkgSelector.cc:1357
+#: YQPkgSelector.cc:346 YQPkgSelector.cc:1358
 #, fuzzy
 msgid "Patc&hes"
 msgstr "所有补丁"
 
-#: YQPkgSelector.cc:357 YQPkgSelector.cc:1358
+#: YQPkgSelector.cc:358 YQPkgSelector.cc:1359
 #, fuzzy
 msgid "&Updates"
 msgstr "升级"
 
-#: YQPkgSelector.cc:367
+#: YQPkgSelector.cc:368
 msgid "&Repositories"
 msgstr "软件源(&R)"
 
-#: YQPkgSelector.cc:377
+#: YQPkgSelector.cc:378
 #, fuzzy
 msgid "RPM &Groups"
 msgstr "RPM 组(&R)"
 
-#: YQPkgSelector.cc:390
+#: YQPkgSelector.cc:391
 #, fuzzy
 msgid "Repository Index Ser&vices"
 msgstr "软件源(&R)"
 
-#: YQPkgSelector.cc:403
+#: YQPkgSelector.cc:404
 #, fuzzy
 msgid "Pa&tterns"
 msgstr "模式(&P)"
 
-#: YQPkgSelector.cc:414
+#: YQPkgSelector.cc:415
 #, fuzzy
 msgid "App &Explorer"
 msgstr "高级(&E)"
 
-#: YQPkgSelector.cc:424
+#: YQPkgSelector.cc:425
 #, fuzzy
 msgid "Package Classi&fication"
 msgstr "软件包分类"
 
-#: YQPkgSelector.cc:435
+#: YQPkgSelector.cc:436
 msgid "&Languages"
 msgstr "语言(&L)"
 
-#: YQPkgSelector.cc:445
+#: YQPkgSelector.cc:446
 #, fuzzy
 msgid "Installation Su&mmary"
 msgstr "安装摘要"
 
-#: YQPkgSelector.cc:573
+#: YQPkgSelector.cc:574
 #, fuzzy
 msgid "Description"
 msgstr "描述(&e)"
 
-#: YQPkgSelector.cc:585
+#: YQPkgSelector.cc:586
 #, fuzzy
 msgid "Technical Data"
 msgstr "技术数据(&T)"
 
-#: YQPkgSelector.cc:612
+#: YQPkgSelector.cc:613
 #, fuzzy
 msgid "Versions"
 msgstr "版本(&V)"
 
-#: YQPkgSelector.cc:630
+#: YQPkgSelector.cc:631
 msgid "File List"
 msgstr "文件列表"
 
-#: YQPkgSelector.cc:646
+#: YQPkgSelector.cc:647
 msgid "Change Log"
 msgstr "更新日志"
 
-#: YQPkgSelector.cc:657
+#: YQPkgSelector.cc:658
 #, fuzzy
 msgid "0 Results"
 msgstr "无结果。"
 
-#: YQPkgSelector.cc:677
+#: YQPkgSelector.cc:678
 msgid "Resolver: ??"
 msgstr ""
 
-#: YQPkgSelector.cc:693 YQPkgTextDialog.cc:235
+#: YQPkgSelector.cc:694 YQPkgTextDialog.cc:235
 msgid "&Accept"
 msgstr "接受(&A)"
 
-#: YQPkgSelector.cc:732
+#: YQPkgSelector.cc:733
 msgid "&File"
 msgstr "文件(&F)"
 
-#: YQPkgSelector.cc:735
+#: YQPkgSelector.cc:736
 #, fuzzy
 msgid "&Accept Changes"
 msgstr "接受(&A)"
 
-#: YQPkgSelector.cc:737
+#: YQPkgSelector.cc:738
 #, fuzzy
 msgid "&Quit - Discard Changes"
 msgstr "退出 -- 放弃更改(&x)"
 
-#: YQPkgSelector.cc:749
+#: YQPkgSelector.cc:750
 msgid "&Package"
 msgstr "软件包(&P)"
 
-#: YQPkgSelector.cc:798
+#: YQPkgSelector.cc:799
 #, fuzzy
 msgid "Patch"
 msgstr "补丁(&P)"
 
-#: YQPkgSelector.cc:824
+#: YQPkgSelector.cc:825
 msgid "&Dependencies"
 msgstr "依赖项(&D)"
 
-#: YQPkgSelector.cc:826
+#: YQPkgSelector.cc:827
 msgid "&Check Now"
 msgstr "立即检查(&C)"
 
-#: YQPkgSelector.cc:828
+#: YQPkgSelector.cc:829
 msgid "&Autocheck"
 msgstr "自动检查(&A)"
 
-#: YQPkgSelector.cc:832
+#: YQPkgSelector.cc:833
 msgid "Install &Recommended Packages"
 msgstr "安装推荐的软件包(&R)"
 
-#: YQPkgSelector.cc:845
+#: YQPkgSelector.cc:846
 msgid "&Options"
 msgstr "设置(&O)"
 
-#: YQPkgSelector.cc:848
+#: YQPkgSelector.cc:849
 msgid "Show -de&vel Packages"
 msgstr "显示 -devel 软件包(&v)"
 
-#: YQPkgSelector.cc:858
+#: YQPkgSelector.cc:859
 msgid "Show -&debuginfo/-debugsource Packages"
 msgstr "显示 -debuginfo/-debugsource 软件包(&D)"
 
-#: YQPkgSelector.cc:868
+#: YQPkgSelector.cc:869
 msgid "&System Verification Mode"
 msgstr "系统验证模式(&S)"
 
-#: YQPkgSelector.cc:875
+#: YQPkgSelector.cc:876
 #, fuzzy
 msgid "Options for this run only"
 msgstr "仅应用于这次的选项..."
 
-#: YQPkgSelector.cc:877
+#: YQPkgSelector.cc:878
 msgid "&Cleanup when deleting packages"
 msgstr "删除软件包并清理相关文件"
 
-#: YQPkgSelector.cc:881
+#: YQPkgSelector.cc:882
 msgid "&Allow vendor change"
 msgstr "允许切换来源(&A)"
 
-#: YQPkgSelector.cc:893
+#: YQPkgSelector.cc:894
 msgid "E&xtras"
 msgstr "扩展功能(&x)"
 
-#: YQPkgSelector.cc:897
+#: YQPkgSelector.cc:898
 #, fuzzy
 msgid "C&onfigure Repositories..."
 msgstr "软件源(&R)..."
 
-#: YQPkgSelector.cc:903
+#: YQPkgSelector.cc:904
 msgid "Show &Products"
 msgstr "显示软件包(&P)"
 
-#: YQPkgSelector.cc:904
+#: YQPkgSelector.cc:905
 #, fuzzy
 msgid "Show Package &Changes"
 msgstr "显示软件包变动(&a)"
 
-#: YQPkgSelector.cc:906
+#: YQPkgSelector.cc:907
 msgid "Show &History"
 msgstr "显示历史记录(&H)"
 
-#: YQPkgSelector.cc:913
+#: YQPkgSelector.cc:914
 #, fuzzy
 msgid "Install All Matching -devel Packages"
 msgstr "安装所有匹配的 -&devel 软件包(&d)"
 
-#: YQPkgSelector.cc:916
+#: YQPkgSelector.cc:917
 #, fuzzy
 msgid "Install All Matching -debuginfo Packages"
 msgstr "安装所有匹配的 -de&buginfo 软件包(&b)"
 
-#: YQPkgSelector.cc:919
+#: YQPkgSelector.cc:920
 #, fuzzy
 msgid "Install All Matching -debugsource Packages"
 msgstr "安装所有匹配的 -debug&source 软件包(&s)"
 
-#: YQPkgSelector.cc:921
+#: YQPkgSelector.cc:922
 #, fuzzy
 msgid "Install All Matching Recommended Packages"
 msgstr "安装所有匹配的被推荐软件包(&R)"
 
-#: YQPkgSelector.cc:927
+#: YQPkgSelector.cc:928
 msgid "Generate Dependency Resolver &Test Case"
 msgstr "生成依赖解析器(测试用例) (&T)"
 
-#: YQPkgSelector.cc:940
+#: YQPkgSelector.cc:941
 msgid "H&elp"
 msgstr ""
 
-#: YQPkgSelector.cc:945
+#: YQPkgSelector.cc:946
 msgid "About &Myrlyn"
 msgstr ""
 
-#: YQPkgSelector.cc:946
+#: YQPkgSelector.cc:947
 msgid "About &Qt"
 msgstr ""
 
-#: YQPkgSelector.cc:950
+#: YQPkgSelector.cc:951
 msgid "Myrlyn Home &Page"
 msgstr ""
 
-#: YQPkgSelector.cc:952
+#: YQPkgSelector.cc:953
 msgid "&Help Center"
 msgstr ""
 
-#: YQPkgSelector.cc:954
+#: YQPkgSelector.cc:955
 msgid "Customization FAQs"
 msgstr ""
 
-#: YQPkgSelector.cc:956
+#: YQPkgSelector.cc:957
 msgid "Font Si&ze"
 msgstr ""
 
-#: YQPkgSelector.cc:957
+#: YQPkgSelector.cc:958
 msgid "&GUI Scaling (HiDPI)"
 msgstr ""
 
-#: YQPkgSelector.cc:958
+#: YQPkgSelector.cc:959
 msgid "&Dark Theme"
 msgstr ""
 
-#: YQPkgSelector.cc:960
+#: YQPkgSelector.cc:961
 #, fuzzy
 msgid "Root &Authentication"
 msgstr "通讯"
 
-#: YQPkgSelector.cc:961
+#: YQPkgSelector.cc:962
 #, fuzzy
 msgid "Rep&ository Configuration"
 msgstr "配置(&C)"
 
-#: YQPkgSelector.cc:964
+#: YQPkgSelector.cc:965
 msgid "&Development Status"
 msgstr ""
 
-#: YQPkgSelector.cc:965
-msgid "&Latest Release"
+#: YQPkgSelector.cc:966
+msgid "&This Release"
 msgstr ""
 
-#: YQPkgSelector.cc:1211
+#: YQPkgSelector.cc:1212
 msgid "All package dependencies are OK."
 msgstr "所有软件包依赖关系正常。"
 
-#: YQPkgSelector.cc:1287
+#: YQPkgSelector.cc:1288
 #, fuzzy
 msgid "1 Result"
 msgstr "无结果。"
 
-#: YQPkgSelector.cc:1288
+#: YQPkgSelector.cc:1289
 #, fuzzy, qt-format
 msgid "%1 Results"
 msgstr "无结果。"
 
-#: YQPkgSelector.cc:1332
+#: YQPkgSelector.cc:1333
 msgid ""
 "There are pending changes.\n"
 "\n"
@@ -1197,21 +1197,21 @@ msgid ""
 "will be lost.\n"
 msgstr ""
 
-#: YQPkgSelector.cc:1390
+#: YQPkgSelector.cc:1391
 #, qt-format
 msgid "%1 packages will be updated"
 msgstr "%1 个软件包将被更新"
 
-#: YQPkgSelector.cc:1420
+#: YQPkgSelector.cc:1421
 msgid "Dist-Upgrade Mode"
 msgstr ""
 
-#: YQPkgSelector.cc:1421
+#: YQPkgSelector.cc:1422
 #, fuzzy
 msgid "Package Update Mode"
 msgstr "软件包"
 
-#: YQPkgSelector.cc:1460
+#: YQPkgSelector.cc:1461
 #, fuzzy, qt-format
 msgid ""
 "<p><a href=\"%1\">Switch system packages</a> to the versions in this "
@@ -1220,7 +1220,7 @@ msgstr ""
 "<p><a href=\"repoupgradeadd:///%1\">将系统软件包切换</a>到此仓库 (%2) 中的版"
 "本</p>"
 
-#: YQPkgSelector.cc:1486
+#: YQPkgSelector.cc:1487
 #, fuzzy, qt-format
 msgid ""
 "<p><a href=\"%1\">Cancel switching</a> system packages to versions in "
@@ -1229,7 +1229,7 @@ msgstr ""
 "<p><small><a href=\"repoupgraderemove:///%1\">取消将</a>系统软件包切换为软件"
 "源 %2 中的版本</small></p>"
 
-#: YQPkgSelector.cc:1574
+#: YQPkgSelector.cc:1575
 #, qt-format
 msgid ""
 "Can't open zypp history file\n"
@@ -1238,7 +1238,7 @@ msgid ""
 "No permissions?"
 msgstr ""
 
-#: YQPkgSelector.cc:1586
+#: YQPkgSelector.cc:1587
 #, qt-format
 msgid ""
 "Parse error in zypp history file\n"
@@ -1247,7 +1247,7 @@ msgid ""
 "Check the log!"
 msgstr ""
 
-#: YQPkgSelector.cc:1629 YQPkgSelector.cc:1798
+#: YQPkgSelector.cc:1630 YQPkgSelector.cc:1799
 msgid "Added Subpackages:"
 msgstr "已添加的子包："
 
