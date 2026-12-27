@@ -494,7 +494,7 @@ msgid "Retracted Installed Packages"
 msgstr "Paquetes instalados retirados"
 
 #: YQPkgClassificationFilterView.cc:53 YQPkgSecondaryFilterView.cc:116
-#: YQPkgSelector.cc:774
+#: YQPkgSelector.cc:775
 msgid "All Packages"
 msgstr "Todos los paquetes"
 
@@ -514,7 +514,7 @@ msgstr "&Experto"
 msgid "&Save This List to a File..."
 msgstr "&Guardar este listado en un archivo..."
 
-#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:683 YQPkgSelector.cc:1341
+#: YQPkgConflictDialog.cc:135 YQPkgSelector.cc:684 YQPkgSelector.cc:1342
 #: YQPkgSelectorBase.cc:149 YQPkgSelectorBase.cc:309 YQPkgTextDialog.cc:235
 #: expired-gpg-key-dialog.ui:298 ../aux/myrlyn-askpass.ui:165
 #: pkg-commit-page.ui:489 repo-edit-add.ui:362
@@ -544,7 +544,7 @@ msgstr ""
 "errores en el solucionador de dependencias. Los registros se almacenarán en "
 "el directorio <br><tt>%1</tt></p>"
 
-#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1340 YQPkgSelector.cc:1392
+#: YQPkgConflictDialog.cc:337 YQPkgSelector.cc:1341 YQPkgSelector.cc:1393
 #: YQPkgSelectorBase.cc:309 YQPkgVersionsView.cc:654
 msgid "C&ontinue"
 msgstr "C&ontinuar"
@@ -643,8 +643,8 @@ msgid "Package Description"
 msgstr "Descripción del paquete"
 
 #: YQPkgDescriptionDialog.cc:93 YQPkgDiskUsageList.cc:124
-#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1630
-#: YQPkgSelector.cc:1800 YQPkgSelectorBase.cc:167 YQPkgTextDialog.cc:43
+#: YQPkgDiskUsageList.cc:133 YQPkgProductDialog.cc:99 YQPkgSelector.cc:1631
+#: YQPkgSelector.cc:1801 YQPkgSelectorBase.cc:167 YQPkgTextDialog.cc:43
 #: ../aux/myrlyn-askpass.ui:188 repo-edit-add.ui:369
 #: zypp-history-filter-dialog.ui:298
 msgid "&OK"
@@ -803,11 +803,11 @@ msgstr "Autoinstalación"
 msgid "Autoupdate"
 msgstr "Actualización automática"
 
-#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:779
+#: YQPkgObjList.cc:353 YQPkgObjList.cc:373 YQPkgSelector.cc:780
 msgid "Update unconditionally"
 msgstr "Actualizar incondicionalmente"
 
-#: YQPkgObjList.cc:368 YQPkgSelector.cc:776
+#: YQPkgObjList.cc:368 YQPkgSelector.cc:777
 msgid "Update if newer version available"
 msgstr "Actualizar si hay una nueva versión disponible"
 
@@ -879,7 +879,7 @@ msgstr "No visible"
 msgid "Products"
 msgstr "Productos"
 
-#: YQPkgProductDialog.cc:80 YQPkgSelector.cc:598
+#: YQPkgProductDialog.cc:80 YQPkgSelector.cc:599
 msgid "Dependencies"
 msgstr "Dependencias"
 
@@ -955,257 +955,258 @@ msgstr "Buscar"
 msgid "Status"
 msgstr "Estado"
 
-#: YQPkgSelector.cc:331 search-filter-view.ui:53
+#: YQPkgSelector.cc:332 search-filter-view.ui:53
 msgid "&Search"
 msgstr "&Buscar"
 
-#: YQPkgSelector.cc:345 YQPkgSelector.cc:1357
+#: YQPkgSelector.cc:346 YQPkgSelector.cc:1358
 msgid "Patc&hes"
 msgstr "Parc&hes"
 
-#: YQPkgSelector.cc:357 YQPkgSelector.cc:1358
+#: YQPkgSelector.cc:358 YQPkgSelector.cc:1359
 msgid "&Updates"
 msgstr "Act&ualizaciones"
 
-#: YQPkgSelector.cc:367
+#: YQPkgSelector.cc:368
 msgid "&Repositories"
 msgstr "&Repositorios"
 
-#: YQPkgSelector.cc:377
+#: YQPkgSelector.cc:378
 msgid "RPM &Groups"
 msgstr "&Grupos RPM"
 
-#: YQPkgSelector.cc:390
+#: YQPkgSelector.cc:391
 msgid "Repository Index Ser&vices"
 msgstr "Ser&vicios de indexado de repositorio"
 
-#: YQPkgSelector.cc:403
+#: YQPkgSelector.cc:404
 msgid "Pa&tterns"
 msgstr "Pa&trones"
 
-#: YQPkgSelector.cc:414
+#: YQPkgSelector.cc:415
 #, fuzzy
 msgid "App &Explorer"
 msgstr "&Experto"
 
-#: YQPkgSelector.cc:424
+#: YQPkgSelector.cc:425
 msgid "Package Classi&fication"
 msgstr "Clasi&ficación de paquetes"
 
-#: YQPkgSelector.cc:435
+#: YQPkgSelector.cc:436
 msgid "&Languages"
 msgstr "&Idiomas"
 
-#: YQPkgSelector.cc:445
+#: YQPkgSelector.cc:446
 msgid "Installation Su&mmary"
 msgstr "Resu&men de instalación"
 
-#: YQPkgSelector.cc:573
+#: YQPkgSelector.cc:574
 msgid "Description"
 msgstr "Descripción"
 
-#: YQPkgSelector.cc:585
+#: YQPkgSelector.cc:586
 msgid "Technical Data"
 msgstr "Datos técnicos"
 
-#: YQPkgSelector.cc:612
+#: YQPkgSelector.cc:613
 msgid "Versions"
 msgstr "Versiones"
 
-#: YQPkgSelector.cc:630
+#: YQPkgSelector.cc:631
 msgid "File List"
 msgstr "Lista de archivos"
 
-#: YQPkgSelector.cc:646
+#: YQPkgSelector.cc:647
 msgid "Change Log"
 msgstr "Registro de cambios"
 
-#: YQPkgSelector.cc:657
+#: YQPkgSelector.cc:658
 #, fuzzy
 msgid "0 Results"
 msgstr "Sin resultados."
 
-#: YQPkgSelector.cc:677
+#: YQPkgSelector.cc:678
 msgid "Resolver: ??"
 msgstr "Resolución de conflictos:??"
 
-#: YQPkgSelector.cc:693 YQPkgTextDialog.cc:235
+#: YQPkgSelector.cc:694 YQPkgTextDialog.cc:235
 msgid "&Accept"
 msgstr "&Aceptar"
 
-#: YQPkgSelector.cc:732
+#: YQPkgSelector.cc:733
 msgid "&File"
 msgstr "&Archivo"
 
-#: YQPkgSelector.cc:735
+#: YQPkgSelector.cc:736
 msgid "&Accept Changes"
 msgstr "&Aceptar cambios"
 
-#: YQPkgSelector.cc:737
+#: YQPkgSelector.cc:738
 msgid "&Quit - Discard Changes"
 msgstr "Sa&lir - descartar cambios"
 
-#: YQPkgSelector.cc:749
+#: YQPkgSelector.cc:750
 msgid "&Package"
 msgstr "&Paquete"
 
-#: YQPkgSelector.cc:798
+#: YQPkgSelector.cc:799
 msgid "Patch"
 msgstr "Parche"
 
-#: YQPkgSelector.cc:824
+#: YQPkgSelector.cc:825
 msgid "&Dependencies"
 msgstr "&Dependencias"
 
-#: YQPkgSelector.cc:826
+#: YQPkgSelector.cc:827
 msgid "&Check Now"
 msgstr "&Comprobar ahora"
 
-#: YQPkgSelector.cc:828
+#: YQPkgSelector.cc:829
 msgid "&Autocheck"
 msgstr "&Autocomprobación"
 
-#: YQPkgSelector.cc:832
+#: YQPkgSelector.cc:833
 msgid "Install &Recommended Packages"
 msgstr "Instalar paquetes &recomendados"
 
-#: YQPkgSelector.cc:845
+#: YQPkgSelector.cc:846
 msgid "&Options"
 msgstr "&Opciones"
 
-#: YQPkgSelector.cc:848
+#: YQPkgSelector.cc:849
 msgid "Show -de&vel Packages"
 msgstr "Mostrar paquetes -de&vel"
 
-#: YQPkgSelector.cc:858
+#: YQPkgSelector.cc:859
 msgid "Show -&debuginfo/-debugsource Packages"
 msgstr "Mostrar paquetes -&debuginfo/-debugsource"
 
-#: YQPkgSelector.cc:868
+#: YQPkgSelector.cc:869
 msgid "&System Verification Mode"
 msgstr "Modo de verificación del &sistema"
 
-#: YQPkgSelector.cc:875
+#: YQPkgSelector.cc:876
 msgid "Options for this run only"
 msgstr "Opciones sólo para esta ejecución"
 
-#: YQPkgSelector.cc:877
+#: YQPkgSelector.cc:878
 msgid "&Cleanup when deleting packages"
 msgstr "Hacer limpieza &cuando se borren paquetes"
 
-#: YQPkgSelector.cc:881
+#: YQPkgSelector.cc:882
 msgid "&Allow vendor change"
 msgstr "Permitir c&ambio de proveedor"
 
-#: YQPkgSelector.cc:893
+#: YQPkgSelector.cc:894
 msgid "E&xtras"
 msgstr "E&xtras"
 
-#: YQPkgSelector.cc:897
+#: YQPkgSelector.cc:898
 msgid "C&onfigure Repositories..."
 msgstr "C&onfigurar repositorios..."
 
-#: YQPkgSelector.cc:903
+#: YQPkgSelector.cc:904
 msgid "Show &Products"
 msgstr "Mostrar &productos"
 
 # clients/inst_sw_single.ycp:1391
 # clients/inst_sw_single.ycp:1506
-#: YQPkgSelector.cc:904
+#: YQPkgSelector.cc:905
 msgid "Show Package &Changes"
 msgstr "Mostrar &cambios de paquetes"
 
-#: YQPkgSelector.cc:906
+#: YQPkgSelector.cc:907
 msgid "Show &History"
 msgstr "Mostrar &histórico"
 
-#: YQPkgSelector.cc:913
+#: YQPkgSelector.cc:914
 msgid "Install All Matching -devel Packages"
 msgstr "Instalar todos los paquetes -devel correspondientes"
 
-#: YQPkgSelector.cc:916
+#: YQPkgSelector.cc:917
 msgid "Install All Matching -debuginfo Packages"
 msgstr "Instalar todos los paquetes -debuginfo correspondientes"
 
-#: YQPkgSelector.cc:919
+#: YQPkgSelector.cc:920
 msgid "Install All Matching -debugsource Packages"
 msgstr "Instalar todos los paquetes -debugsource correspondientes"
 
-#: YQPkgSelector.cc:921
+#: YQPkgSelector.cc:922
 msgid "Install All Matching Recommended Packages"
 msgstr "Instalar todos los paquetes recomendados correspondientes"
 
-#: YQPkgSelector.cc:927
+#: YQPkgSelector.cc:928
 msgid "Generate Dependency Resolver &Test Case"
 msgstr "Generar caso de &prueba para el solucionador de dependencias"
 
-#: YQPkgSelector.cc:940
+#: YQPkgSelector.cc:941
 msgid "H&elp"
 msgstr "Ayuda"
 
-#: YQPkgSelector.cc:945
+#: YQPkgSelector.cc:946
 msgid "About &Myrlyn"
 msgstr "Acerca de &Myrlyn"
 
-#: YQPkgSelector.cc:946
+#: YQPkgSelector.cc:947
 msgid "About &Qt"
 msgstr "Acerca de &Qt"
 
-#: YQPkgSelector.cc:950
+#: YQPkgSelector.cc:951
 msgid "Myrlyn Home &Page"
 msgstr "&Página de inicio de Myrlyn"
 
-#: YQPkgSelector.cc:952
+#: YQPkgSelector.cc:953
 msgid "&Help Center"
 msgstr "Centro de &ayuda"
 
-#: YQPkgSelector.cc:954
+#: YQPkgSelector.cc:955
 msgid "Customization FAQs"
 msgstr "Preguntas frecuentes sobre personalización"
 
-#: YQPkgSelector.cc:956
+#: YQPkgSelector.cc:957
 msgid "Font Si&ze"
 msgstr "&Tamaño de fuente"
 
-#: YQPkgSelector.cc:957
+#: YQPkgSelector.cc:958
 msgid "&GUI Scaling (HiDPI)"
 msgstr "Escalado de la interfaz gráfica de usuario (HiDPI)"
 
-#: YQPkgSelector.cc:958
+#: YQPkgSelector.cc:959
 msgid "&Dark Theme"
 msgstr "Tema &oscuro"
 
-#: YQPkgSelector.cc:960
+#: YQPkgSelector.cc:961
 msgid "Root &Authentication"
 msgstr "Autenticación de root"
 
-#: YQPkgSelector.cc:961
+#: YQPkgSelector.cc:962
 msgid "Rep&ository Configuration"
 msgstr "Configuración de rep&ositorio"
 
-#: YQPkgSelector.cc:964
+#: YQPkgSelector.cc:965
 msgid "&Development Status"
 msgstr "Estado del proyecto"
 
-#: YQPkgSelector.cc:965
-msgid "&Latest Release"
+#: YQPkgSelector.cc:966
+#, fuzzy
+msgid "&This Release"
 msgstr "Última versión"
 
-#: YQPkgSelector.cc:1211
+#: YQPkgSelector.cc:1212
 msgid "All package dependencies are OK."
 msgstr "Todas las dependencias de paquetes son correctas."
 
-#: YQPkgSelector.cc:1287
+#: YQPkgSelector.cc:1288
 #, fuzzy
 msgid "1 Result"
 msgstr "Sin resultados."
 
-#: YQPkgSelector.cc:1288
+#: YQPkgSelector.cc:1289
 #, fuzzy, qt-format
 msgid "%1 Results"
 msgstr "Sin resultados."
 
-#: YQPkgSelector.cc:1332
+#: YQPkgSelector.cc:1333
 msgid ""
 "There are pending changes.\n"
 "\n"
@@ -1221,20 +1222,20 @@ msgstr ""
 "reiniciar el programa y todos los cambios de paquetes\n"
 "se perderán.\n"
 
-#: YQPkgSelector.cc:1390
+#: YQPkgSelector.cc:1391
 #, qt-format
 msgid "%1 packages will be updated"
 msgstr "Se actualizarán %1 paquetes"
 
-#: YQPkgSelector.cc:1420
+#: YQPkgSelector.cc:1421
 msgid "Dist-Upgrade Mode"
 msgstr "Modo actualización de distribución"
 
-#: YQPkgSelector.cc:1421
+#: YQPkgSelector.cc:1422
 msgid "Package Update Mode"
 msgstr "Modo actualización de paquete"
 
-#: YQPkgSelector.cc:1460
+#: YQPkgSelector.cc:1461
 #, qt-format
 msgid ""
 "<p><a href=\"%1\">Switch system packages</a> to the versions in this "
@@ -1243,7 +1244,7 @@ msgstr ""
 "<p><a href=\"%1\">Cambiar los paquetes del sistema</a> a las versiones de "
 "este repositorio (%2)</p>"
 
-#: YQPkgSelector.cc:1486
+#: YQPkgSelector.cc:1487
 #, qt-format
 msgid ""
 "<p><a href=\"%1\">Cancel switching</a> system packages to versions in "
@@ -1252,7 +1253,7 @@ msgstr ""
 "<p><a href=\"%1\">Cancelar el cambio</a> de los paquetes del sistema a las "
 "versiones del repositorio %2</p>"
 
-#: YQPkgSelector.cc:1574
+#: YQPkgSelector.cc:1575
 #, qt-format
 msgid ""
 "Can't open zypp history file\n"
@@ -1265,7 +1266,7 @@ msgstr ""
 "\n"
 "¿Tal vez no tenga permisos suficientes?"
 
-#: YQPkgSelector.cc:1586
+#: YQPkgSelector.cc:1587
 #, qt-format
 msgid ""
 "Parse error in zypp history file\n"
@@ -1278,7 +1279,7 @@ msgstr ""
 "\n"
 "¡Revise la traza!"
 
-#: YQPkgSelector.cc:1629 YQPkgSelector.cc:1798
+#: YQPkgSelector.cc:1630 YQPkgSelector.cc:1799
 msgid "Added Subpackages:"
 msgstr "Subpaquetes añadidos:"
 
