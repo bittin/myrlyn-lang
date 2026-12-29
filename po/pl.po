@@ -79,34 +79,34 @@ msgstr ""
 msgid "Warning"
 msgstr "Ostrzeżenie"
 
-#: PkgCategory.cc:478
+#: PkgCategory.cc:534
 #, fuzzy
 msgid "Graphics Game"
 msgstr "Grafika"
 
-#: PkgCategory.cc:479
+#: PkgCategory.cc:535
 msgid "Text Mode Game"
 msgstr ""
 
-#: PkgCategory.cc:480
+#: PkgCategory.cc:536
 #, fuzzy
 msgid "Game"
 msgstr "Gry"
 
-#: PkgCategory.cc:484
+#: PkgCategory.cc:540
 msgid "GUI App"
 msgstr ""
 
-#: PkgCategory.cc:485
+#: PkgCategory.cc:541
 #, fuzzy
 msgid "Desktop App"
 msgstr "Środowisko KDE"
 
-#: PkgCategory.cc:486
+#: PkgCategory.cc:542
 msgid "TUI App"
 msgstr ""
 
-#: PkgCategory.cc:487
+#: PkgCategory.cc:543
 msgid "App"
 msgstr ""
 

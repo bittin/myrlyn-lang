@@ -78,31 +78,31 @@ msgstr ""
 msgid "Warning"
 msgstr "Warnung"
 
-#: PkgCategory.cc:478
+#: PkgCategory.cc:534
 msgid "Graphics Game"
 msgstr "Grafisches Spiel"
 
-#: PkgCategory.cc:479
+#: PkgCategory.cc:535
 msgid "Text Mode Game"
 msgstr "Spiel im Textmodus"
 
-#: PkgCategory.cc:480
+#: PkgCategory.cc:536
 msgid "Game"
 msgstr "Spiele"
 
-#: PkgCategory.cc:484
+#: PkgCategory.cc:540
 msgid "GUI App"
 msgstr "GUI App"
 
-#: PkgCategory.cc:485
+#: PkgCategory.cc:541
 msgid "Desktop App"
 msgstr "Desktop App"
 
-#: PkgCategory.cc:486
+#: PkgCategory.cc:542
 msgid "TUI App"
 msgstr "TUI App"
 
-#: PkgCategory.cc:487
+#: PkgCategory.cc:543
 msgid "App"
 msgstr "App"
 
