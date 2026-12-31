@@ -1,3 +1,20 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-10-11 02:29+0000\n"
+"PO-Revision-Date: 2026-12-31 12:04+0000\n"
+"Last-Translator: slothsnow <slothsnow@noreply.codeberg.org>\n"
+"Language-Team: German <https://translate.codeberg.org/projects/myrlyn-lang/"
+"myrlyn-lang/de/>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
+"X-Qt-Contexts: true\n"
+
 #: MyrlynApp.cc:211
 msgid " [root]"
 msgstr " [root]"
@@ -323,7 +340,7 @@ msgstr "Anwendungen"
 
 #: YQPkgAppFilterView.cc:366
 msgid "GUI Apps"
-msgstr "Anwendungen mit Grafische Benutzeroberfläche"
+msgstr "Grafische Anwendungen"
 
 #: YQPkgAppFilterView.cc:367 YQPkgAppFilterView.cc:395
 msgid "Qt / KDE"
@@ -339,7 +356,7 @@ msgstr "nur Qt"
 
 #: YQPkgAppFilterView.cc:370 YQPkgAppFilterView.cc:398
 msgid "Gtk"
-msgstr "Grk"
+msgstr "Gtk"
 
 #: YQPkgAppFilterView.cc:372
 msgid "Legacy GUI"
@@ -1463,23 +1480,6 @@ msgstr "Nur installierte/aktualisierte Pakete"
 #: ZyppHistoryFilterDialog.cc:160
 msgid "Only package removal"
 msgstr "Nur deinstallierte Pakete"
-
-msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-10-11 02:29+0000\n"
-"PO-Revision-Date: 2026-12-19 11:09+0000\n"
-"Last-Translator: Sauerlandlinux <Sauerlandlinux@gmx.de>\n"
-"Language-Team: German <https://translate.codeberg.org/projects/myrlyn-lang/"
-"myrlyn-lang/de/>\n"
-"Language: de\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.2\n"
-"X-Qt-Contexts: true\n"
 
 #: about-dialog.ui:14
 msgid "About Myrlyn"
