@@ -31,12 +31,12 @@ msgstr ""
 "Blockierender Prozess:\n"
 "PID %1   %2"
 
-#: MyrlynApp.cc:530 MyrlynRepoManager.cc:341 YQPkgConflictDialog.cc:363
+#: MyrlynApp.cc:530 MyrlynRepoManager.cc:347 YQPkgConflictDialog.cc:363
 #: YQPkgConflictList.cc:160
 msgid "Error"
 msgstr "Fehler"
 
-#: MyrlynRepoManager.cc:335
+#: MyrlynRepoManager.cc:341
 msgid ""
 "Error loading the repos. Run\n"
 "\n"
@@ -50,7 +50,7 @@ msgstr ""
 "\n"
 "aus und starten Sie das Programm neu."
 
-#: MyrlynRepoManager.cc:357
+#: MyrlynRepoManager.cc:363
 #, qt-format
 msgid ""
 "Refreshing repository \"%1\" failed.\n"
@@ -61,7 +61,7 @@ msgstr ""
 "\n"
 "Dieses Repository ist nun temporär deaktiviert."
 
-#: MyrlynRepoManager.cc:368
+#: MyrlynRepoManager.cc:374
 #, qt-format
 msgid ""
 "Refreshing failed for repositories\n"
@@ -74,35 +74,35 @@ msgstr ""
 "%1\n"
 "Diese Repositories sind nun temporär deaktiviert."
 
-#: MyrlynRepoManager.cc:376 YQPkgConflictDialog.cc:63
+#: MyrlynRepoManager.cc:382 YQPkgConflictDialog.cc:63
 msgid "Warning"
 msgstr "Warnung"
 
-#: PkgCategory.cc:534
+#: PkgCategory.cc:535
 msgid "Graphics Game"
 msgstr "Grafisches Spiel"
 
-#: PkgCategory.cc:535
+#: PkgCategory.cc:536
 msgid "Text Mode Game"
 msgstr "Spiel im Textmodus"
 
-#: PkgCategory.cc:536
+#: PkgCategory.cc:537
 msgid "Game"
 msgstr "Spiele"
 
-#: PkgCategory.cc:540
+#: PkgCategory.cc:541
 msgid "GUI App"
 msgstr "GUI App"
 
-#: PkgCategory.cc:541
+#: PkgCategory.cc:542
 msgid "Desktop App"
 msgstr "Desktop App"
 
-#: PkgCategory.cc:542
+#: PkgCategory.cc:543
 msgid "TUI App"
 msgstr "TUI App"
 
-#: PkgCategory.cc:543
+#: PkgCategory.cc:544
 msgid "App"
 msgstr "App"
 
@@ -152,7 +152,7 @@ msgstr "[Post-Transaktions-Skripte]"
 msgid "File Conflict"
 msgstr "Datei-Konflikt"
 
-#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:224
+#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:227
 #: YQPkgRepoList.cc:48 YQPkgServiceList.cc:46 zypp-history-browser.ui:157
 msgid "Name"
 msgstr "Name"
@@ -313,96 +313,96 @@ msgstr "(%1 mehr)"
 msgid "Reboot recommended."
 msgstr "Neustart empfohlen."
 
-#: YQPkgAppFilterView.cc:251
+#: YQPkgAppFilterView.cc:254
 msgid "Analyzing Packages..."
 msgstr "Pakete analysieren"
 
-#: YQPkgAppFilterView.cc:357
+#: YQPkgAppFilterView.cc:365
 msgid "Apps"
 msgstr "Anwendungen"
 
-#: YQPkgAppFilterView.cc:358
+#: YQPkgAppFilterView.cc:366
 msgid "GUI Apps"
 msgstr "Anwendungen mit Grafische Benutzeroberfläche"
 
-#: YQPkgAppFilterView.cc:359 YQPkgAppFilterView.cc:387
+#: YQPkgAppFilterView.cc:367 YQPkgAppFilterView.cc:395
 msgid "Qt / KDE"
 msgstr "Qt/KDE"
 
-#: YQPkgAppFilterView.cc:360 YQPkgAppFilterView.cc:388
+#: YQPkgAppFilterView.cc:368 YQPkgAppFilterView.cc:396
 msgid "KDE"
 msgstr "KDE"
 
-#: YQPkgAppFilterView.cc:361 YQPkgAppFilterView.cc:389
+#: YQPkgAppFilterView.cc:369 YQPkgAppFilterView.cc:397
 msgid "Pure Qt"
 msgstr "nur Qt"
 
-#: YQPkgAppFilterView.cc:362 YQPkgAppFilterView.cc:390
+#: YQPkgAppFilterView.cc:370 YQPkgAppFilterView.cc:398
 msgid "Gtk"
 msgstr "Grk"
 
-#: YQPkgAppFilterView.cc:364
+#: YQPkgAppFilterView.cc:372
 msgid "Legacy GUI"
 msgstr "ältere Anwendungen"
 
-#: YQPkgAppFilterView.cc:365
+#: YQPkgAppFilterView.cc:373
 msgid "Athena 3D"
 msgstr "Athena 3D"
 
-#: YQPkgAppFilterView.cc:366
+#: YQPkgAppFilterView.cc:374
 msgid "Athena"
 msgstr "Athena"
 
-#: YQPkgAppFilterView.cc:367
+#: YQPkgAppFilterView.cc:375
 msgid "Tk"
 msgstr "Tk"
 
-#: YQPkgAppFilterView.cc:369
+#: YQPkgAppFilterView.cc:377
 msgid "Low-Level Graphics"
 msgstr "niedrige Grafik"
 
-#: YQPkgAppFilterView.cc:370 YQPkgAppFilterView.cc:381
+#: YQPkgAppFilterView.cc:378 YQPkgAppFilterView.cc:389
 msgid "SDL"
 msgstr "SDL"
 
-#: YQPkgAppFilterView.cc:371 YQPkgAppFilterView.cc:382
+#: YQPkgAppFilterView.cc:379 YQPkgAppFilterView.cc:390
 msgid "Cairo"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:372 YQPkgAppFilterView.cc:383
+#: YQPkgAppFilterView.cc:380 YQPkgAppFilterView.cc:391
 msgid "Vulkan"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:373 YQPkgAppFilterView.cc:384
+#: YQPkgAppFilterView.cc:381 YQPkgAppFilterView.cc:392
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: YQPkgAppFilterView.cc:374 YQPkgAppFilterView.cc:385
+#: YQPkgAppFilterView.cc:382 YQPkgAppFilterView.cc:393
 msgid "libX11"
 msgstr "libX11"
 
-#: YQPkgAppFilterView.cc:376
+#: YQPkgAppFilterView.cc:384
 msgid "TUI Apps (NCurses)"
 msgstr "Zeichenorientierte Anwendungen (NCurses)"
 
-#: YQPkgAppFilterView.cc:377
+#: YQPkgAppFilterView.cc:385
 #, fuzzy
 msgid "Other Desktop Apps"
 msgstr "Desktop-Anwendungen"
 
-#: YQPkgAppFilterView.cc:379
+#: YQPkgAppFilterView.cc:387
 msgid "Games"
 msgstr "Spiele"
 
-#: YQPkgAppFilterView.cc:380
+#: YQPkgAppFilterView.cc:388
 msgid "Graphics"
 msgstr "Grafik"
 
-#: YQPkgAppFilterView.cc:392
+#: YQPkgAppFilterView.cc:400
 msgid "Text Mode"
 msgstr "Spiele im Textmodus"
 
-#: YQPkgAppFilterView.cc:393
+#: YQPkgAppFilterView.cc:401
 msgid "Unknown"
 msgstr "Unbekannt"
 

@@ -31,12 +31,12 @@ msgstr ""
 "Lukitseva prosessi:\n"
 "PID %1   %2"
 
-#: MyrlynApp.cc:530 MyrlynRepoManager.cc:341 YQPkgConflictDialog.cc:363
+#: MyrlynApp.cc:530 MyrlynRepoManager.cc:347 YQPkgConflictDialog.cc:363
 #: YQPkgConflictList.cc:160
 msgid "Error"
 msgstr "Virhe"
 
-#: MyrlynRepoManager.cc:335
+#: MyrlynRepoManager.cc:341
 msgid ""
 "Error loading the repos. Run\n"
 "\n"
@@ -50,7 +50,7 @@ msgstr ""
 "\n"
 "ja käynnistä ohjelma uudelleen."
 
-#: MyrlynRepoManager.cc:357
+#: MyrlynRepoManager.cc:363
 #, qt-format
 msgid ""
 "Refreshing repository \"%1\" failed.\n"
@@ -61,7 +61,7 @@ msgstr ""
 "\n"
 "Tämä asennuslähde on nyt poistettu käytöstä tämän suorituskerran ajaksi."
 
-#: MyrlynRepoManager.cc:368
+#: MyrlynRepoManager.cc:374
 #, qt-format
 msgid ""
 "Refreshing failed for repositories\n"
@@ -74,35 +74,35 @@ msgstr ""
 "%1\n"
 "Nämä asennuslähteet on nyt poistettu käytöstä tämän suorituskerran ajaksi."
 
-#: MyrlynRepoManager.cc:376 YQPkgConflictDialog.cc:63
+#: MyrlynRepoManager.cc:382 YQPkgConflictDialog.cc:63
 msgid "Warning"
 msgstr "Varoitus"
 
-#: PkgCategory.cc:534
+#: PkgCategory.cc:535
 msgid "Graphics Game"
 msgstr "Graafinen peli"
 
-#: PkgCategory.cc:535
+#: PkgCategory.cc:536
 msgid "Text Mode Game"
 msgstr "Tekstipohjainen peli"
 
-#: PkgCategory.cc:536
+#: PkgCategory.cc:537
 msgid "Game"
 msgstr "Peli"
 
-#: PkgCategory.cc:540
+#: PkgCategory.cc:541
 msgid "GUI App"
 msgstr "Graafinen sovellus"
 
-#: PkgCategory.cc:541
+#: PkgCategory.cc:542
 msgid "Desktop App"
 msgstr "Työpöytäsovellus"
 
-#: PkgCategory.cc:542
+#: PkgCategory.cc:543
 msgid "TUI App"
 msgstr "Päätesovellus"
 
-#: PkgCategory.cc:543
+#: PkgCategory.cc:544
 msgid "App"
 msgstr "Sovellus"
 
@@ -152,7 +152,7 @@ msgstr "[Transaktion jälkeiset komentosarjat]"
 msgid "File Conflict"
 msgstr "Tiedostoristiriita"
 
-#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:224
+#: QY2DiskUsageList.cc:162 RepoTable.cc:39 YQPkgAppFilterView.cc:227
 #: YQPkgRepoList.cc:48 YQPkgServiceList.cc:46 zypp-history-browser.ui:157
 msgid "Name"
 msgstr "Nimi"
@@ -313,101 +313,101 @@ msgstr "(%1 lisää)"
 msgid "Reboot recommended."
 msgstr "Suositellaan käynnistämään uudelleen."
 
-#: YQPkgAppFilterView.cc:251
+#: YQPkgAppFilterView.cc:254
 msgid "Analyzing Packages..."
 msgstr "Analysoidaan paketteja..."
 
-#: YQPkgAppFilterView.cc:357
+#: YQPkgAppFilterView.cc:365
 msgid "Apps"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:358
+#: YQPkgAppFilterView.cc:366
 #, fuzzy
 msgid "GUI Apps"
 msgstr "Graafinen sovellus"
 
-#: YQPkgAppFilterView.cc:359 YQPkgAppFilterView.cc:387
+#: YQPkgAppFilterView.cc:367 YQPkgAppFilterView.cc:395
 msgid "Qt / KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:360 YQPkgAppFilterView.cc:388
+#: YQPkgAppFilterView.cc:368 YQPkgAppFilterView.cc:396
 msgid "KDE"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:361 YQPkgAppFilterView.cc:389
+#: YQPkgAppFilterView.cc:369 YQPkgAppFilterView.cc:397
 msgid "Pure Qt"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:362 YQPkgAppFilterView.cc:390
+#: YQPkgAppFilterView.cc:370 YQPkgAppFilterView.cc:398
 msgid "Gtk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:364
+#: YQPkgAppFilterView.cc:372
 #, fuzzy
 msgid "Legacy GUI"
 msgstr "Vanhojen ohjelmistojen tuki"
 
-#: YQPkgAppFilterView.cc:365
+#: YQPkgAppFilterView.cc:373
 msgid "Athena 3D"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:366
+#: YQPkgAppFilterView.cc:374
 msgid "Athena"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:367
+#: YQPkgAppFilterView.cc:375
 msgid "Tk"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:369
+#: YQPkgAppFilterView.cc:377
 msgid "Low-Level Graphics"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:370 YQPkgAppFilterView.cc:381
+#: YQPkgAppFilterView.cc:378 YQPkgAppFilterView.cc:389
 msgid "SDL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:371 YQPkgAppFilterView.cc:382
+#: YQPkgAppFilterView.cc:379 YQPkgAppFilterView.cc:390
 msgid "Cairo"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:372 YQPkgAppFilterView.cc:383
+#: YQPkgAppFilterView.cc:380 YQPkgAppFilterView.cc:391
 msgid "Vulkan"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:373 YQPkgAppFilterView.cc:384
+#: YQPkgAppFilterView.cc:381 YQPkgAppFilterView.cc:392
 msgid "OpenGL"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:374 YQPkgAppFilterView.cc:385
+#: YQPkgAppFilterView.cc:382 YQPkgAppFilterView.cc:393
 msgid "libX11"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:376
+#: YQPkgAppFilterView.cc:384
 msgid "TUI Apps (NCurses)"
 msgstr ""
 
-#: YQPkgAppFilterView.cc:377
+#: YQPkgAppFilterView.cc:385
 #, fuzzy
 msgid "Other Desktop Apps"
 msgstr "Työpöytäsovellus"
 
-#: YQPkgAppFilterView.cc:379
+#: YQPkgAppFilterView.cc:387
 #, fuzzy
 msgid "Games"
 msgstr "Peli"
 
-#: YQPkgAppFilterView.cc:380
+#: YQPkgAppFilterView.cc:388
 #, fuzzy
 msgid "Graphics"
 msgstr "Graafinen peli"
 
-#: YQPkgAppFilterView.cc:392
+#: YQPkgAppFilterView.cc:400
 #, fuzzy
 msgid "Text Mode"
 msgstr "Tekstipohjainen peli"
 
-#: YQPkgAppFilterView.cc:393
+#: YQPkgAppFilterView.cc:401
 #, fuzzy
 msgid "Unknown"
 msgstr "Tuntematon ryhmä"
